@@ -1,7 +1,133 @@
-// 자동 생성 파일 — 2026-11-28
+// 자동 생성 파일 — 2026-11-29
 const NEWS_DATA = {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "articles": [
+    {
+      "id": "DB저축은행-a0f7b5",
+      "title": "최고 금리 연 8%…잠깐 맡겨도 이자 쏠쏠한 파킹통장 ‘주목’",
+      "description": "DB저축은행의 DB행복파킹통장의 경우 최대 300만원까지 연 5.0%의 최고 금리가 적용된다. 기본금리는 연 3.0%며 가입일 직전 1개월간 DB저축은행의 보통예금 미보유, 마케팅 전체 동의 등의 우대 조건을 충족할 경우 최고...",
+      "url": "https://n.news.naver.com/mnews/article/029/0003061637?sid=101",
+      "source": "www.dt.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-11-29T06:51:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0dce5b",
+      "title": "[취업걱정 없는 명품학교] 〈525〉 대전여자상업고등학교",
+      "description": "특히 한국은행 합격자를 5년 연속(2명) 배출한 것을 비롯해 한국자산관리공사 3명, 신용보증기금 2명, 하나은행 5명 등 공공·금융기관에 31명이 진출했으며, 지역인재 9급 공무원 3명과 삼성전자 DS·DB하이텍·KT m&s 등...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003490877?sid=101",
+      "source": "www.etnews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-28T18:28:00+09:00"
+    },
+    {
+      "id": "DB증권-a9e90b",
+      "title": "거래대금 살아나자 증권주 폭발…미래에셋·한국금융지주도 폭등랠리",
+      "description": "중소형 증권사에서는 대신증권과 유진투자증권, 유안타증권, DB증권, 교보증권, 현대차증권, LS증권, 한화투자증권, SK증권 등이 일제히 올랐다. 거래대금 증가에 따른 브로커리지 수익 개선과 함께 부동산...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509188",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-28T17:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-598db9",
+      "title": "차기 생·손보협회장 선임 절차 본격화…민간 출신 유력",
+      "description": "정종표 DB손해보험 사장의 임기 만료가 다가오고 있지만, 포테그라 인수 등 해외사업 진출이 진행 중인 가운데 수장을 교체할 가능성은 높지 않다는 분석이다. 반면 구본욱 KB손해보험 대표와 배성완 하나손해보험 대표는...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261128024166033",
+      "source": "www.ekn.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T17:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5be941",
+      "title": "미국 금융서비스 업종 상승 확산…미래에셋증권·한국금융지주에 시선",
+      "description": "보험업종에서는 삼성생명과 한화생명, 삼성화재, DB손해보험 등이 관련 흐름을 살펴볼 종목으로 꼽힌다. 보험사의 경우 금리 변화에 따른 투자자산 평가와 보험손익, 자본건전성 등을 함께 고려해야 한다. 미국 보험...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509158",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T15:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-113698",
+      "title": "[인사] DB손해보험",
+      "description": "◆ 부서장 승진 △프로젝트지원파트 김재형 △시스템기획파트 이성재 △시스템운영파트 엄태오 △경영관리파트 류일현 △자금파트 정진경 △자산RM파트 서완주 △장기심사파트 문성철 △장기보상관리파트 나현준...",
+      "url": "https://www.apnews.kr/news/articleView.html?idxno=3053671",
+      "source": "www.apnews.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T14:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-15dece",
+      "title": "“내 아내는 9만5천원 받고 나는 왜 5만원?”…실손 세대 따라 보험금 달...",
+      "description": "27일 보험업계에 따르면 삼성화재·현대해상·DB손해보험·메리츠화재 등 손해보험사 4곳이 지난해 비급여 주사료가 5만원 이상 발생한 독감 통원 진료에 지급한 실손보험금은 1253억원으로 집계됐다. 전년도(396억원)의...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770249?sid=101",
+      "source": "www.mk.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T14:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-edbe1c",
+      "title": "자동차 보상 AI에 맡겼더니 보험금 확정까지 '단 1분'",
+      "description": "사람이 최종 판단…자동화 편향 경계 이승준 DB손해보험 수석은 전통 보험회사의 AI 위임 범위와 운영상 과제를 짚었다. 보험회사는 AI에 판단 지원과 검증을 맡기되 고객 권리와 직결되는 최종 의사결정은 직원이...",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053067?sid=101",
+      "source": "news.bizwatch.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T14:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ea2641",
+      "title": "[인사] DB손해보험",
+      "description": "◇부서장 승진 ▲ 프로젝트지원파트 김재형 ▲ 시스템기획파트 이성재 ▲ 시스템운영파트 엄태오 ▲ 경영관리파트 류일현 ▲ 자금파트 정진경 ▲ 자산RM파트 서완주 ▲ 장기심사파트 문성철 ▲ 장기보상관리파트 나현준...",
+      "url": "http://www.econonews.co.kr/news/articleView.html?idxno=447856",
+      "source": "www.econonews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T12:36:00+09:00"
+    },
+    {
+      "id": "DB자산운용-ce7273",
+      "title": "[인사] DB자산운용·DB캐피탈",
+      "description": "◇ 승진 <사장> ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=303774",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-11-28T10:36:00+09:00"
+    },
+    {
+      "id": "DB캐피탈-ce7273",
+      "title": "[인사] DB자산운용·DB캐피탈",
+      "description": "◇ 승진 <사장> ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=303774",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB캐피탈",
+      "publishedAt": "2026-11-28T10:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-97c625",
+      "title": "내 돈은 아끼고 보험은 더 쓴다?…車 수리비 경제학",
+      "description": "28일 보험업계에 따르면, 삼성화재·DB손해보험·현대해상·KB손해보험·메리츠화재 등 5개 대형 손보사의 올해 1~10월 자동차보험 누적 손해율은 단순 평균 83.9%로 집계됐다. 최근 사고 감소에 힘입어 손해율이 개선됐지만...",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131207",
+      "source": "www.ntoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T09:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-fe879c",
+      "title": "실손보험료 3000억원 과다 징수 논란…100만명 환급 현실화되나",
+      "description": "27일 한국경제신문 보도에 따르면 메리츠화재와 현대해상, DB손해보험 등 손해보험사 3곳은 1·2세대 실손보험 가입자들에게 대체납입형 실손보험 특약과 관련해 사업비를 추가로 부과한 것으로 파악됐다. 전체 대상자는...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=328836",
+      "source": "www.thepublic.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T09:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7023c5",
+      "title": "유안타증권 \"지수보다 종목 실적이 중요\"...HD현대일렉트릭·한화에어로...",
+      "description": "통신 분야의 KT와 SK텔레콤, 보험 분야의 삼성화재와 DB손해보험, 금융 분야의 KB금융과 신한지주 등은 이익 안정성과 배당 여력을 함께 살펴볼 수 있는 종목이다. 금리와 규제, 손해율, 대손 비용 등 업종별 변수가 다르기...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509108",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-28T08:34:00+09:00"
+    },
     {
       "id": "DB손해보험-e008a9",
       "title": "보험사부터 현지 은행·증권까지…보험업계, 글로벌 M&A 속도",
@@ -39,15 +165,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-28T00:10:00+09:00"
     },
     {
-      "id": "DB손해보험-9b60fb",
-      "title": "보험 9개사 모두 ‘구름’…미래에셋생명 호주펀드 만기 10년 연장",
-      "description": "DB손해보험도 DB자산운용이 운용하는 펀드에 4000만 달러 한도 투자를 약정했다. 두 회사 모두 자산운용 목적의 수익증권 거래로 ‘구름’에 포함했다. 한화생명은 개인형퇴직연금(IRP) 자산을 운용하면서 연금을 받는...",
-      "url": "https://www.nspna.com/news/?mode=view&newsid=838152",
-      "source": "www.nspna.com",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T22:08:00+09:00"
-    },
-    {
       "id": "DB자산운용-9b60fb",
       "title": "보험 9개사 모두 ‘구름’…미래에셋생명 호주펀드 만기 10년 연장",
       "description": "DB손해보험도 DB자산운용이 운용하는 펀드에 4000만 달러 한도 투자를 약정했다. 두 회사 모두 자산운용 목적의 수익증권 거래로 ‘구름’에 포함했다. 한화생명은 개인형퇴직연금(IRP) 자산을 운용하면서 연금을 받는...",
@@ -64,24 +181,6 @@ const NEWS_DATA = {
       "source": "www.polinews.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-11-27T19:15:00+09:00"
-    },
-    {
-      "id": "DB증권-dcab83",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "[DB자산운용] ◇임원 승진 ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무> ▲Equity솔루션본부장 이동규 <담당> ▲경영기획본부장 최문석 [DB캐피탈] ◇임원 승진 <담당...",
-      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628232",
-      "source": "www.mdtoday.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T18:58:00+09:00"
-    },
-    {
-      "id": "DB자산운용-dcab83",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "[DB자산운용] ◇임원 승진 ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무> ▲Equity솔루션본부장 이동규 <담당> ▲경영기획본부장 최문석 [DB캐피탈] ◇임원 승진 <담당...",
-      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=628232",
-      "source": "www.mdtoday.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T18:58:00+09:00"
     },
     {
       "id": "DB캐피탈-dcab83",
@@ -111,15 +210,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T18:25:00+09:00"
     },
     {
-      "id": "DB자산운용-77d03b",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
-      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498279",
-      "source": "www.enewstoday.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T18:25:00+09:00"
-    },
-    {
       "id": "DB캐피탈-77d03b",
       "title": "[인사] DB자산운용·DB캐피탈",
       "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
@@ -145,24 +235,6 @@ const NEWS_DATA = {
       "source": "sateconomy.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T18:16:00+09:00"
-    },
-    {
-      "id": "DB증권-81bc10",
-      "title": "[인사] DB증권 ; DB자산운용 ; DB캐피탈",
-      "description": "◈DB증권◎승진<상무>▷Equity솔루션본부장 이동규<담당>▷경영기획본부장 최문석 ◈DB자산운용◎승진<사장>▷신탁대표 박용명<담당>▷LDI운용2본부장 박상면 ◈DB캐피탈◎승진<담당>▷금융사업본부장 김영진 부고",
-      "url": "https://n.news.naver.com/mnews/article/015/0005359199?sid=102",
-      "source": "www.hankyung.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T18:09:00+09:00"
-    },
-    {
-      "id": "DB자산운용-81bc10",
-      "title": "[인사] DB증권 ; DB자산운용 ; DB캐피탈",
-      "description": "◈DB증권◎승진<상무>▷Equity솔루션본부장 이동규<담당>▷경영기획본부장 최문석 ◈DB자산운용◎승진<사장>▷신탁대표 박용명<담당>▷LDI운용2본부장 박상면 ◈DB캐피탈◎승진<담당>▷금융사업본부장 김영진 부고",
-      "url": "https://n.news.naver.com/mnews/article/015/0005359199?sid=102",
-      "source": "www.hankyung.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T18:09:00+09:00"
     },
     {
       "id": "DB캐피탈-81bc10",
@@ -210,33 +282,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T17:36:00+09:00"
     },
     {
-      "id": "DB손해보험-8b2f61",
-      "title": "[오늘의 인사 : 11월 27일] DB증권·DB자산운용·DB캐피탈·DB손해보험·...",
-      "description": "김영진 ■ DB손해보험 ◇ 부서장 승진 △ 프로젝트지원파트 김재형 △ 시스템기획파트 이성재 △ 시스템운영파트 엄태오 △ 경영관리파트 류일현 △ 자금파트 정진경 △ 자산RM파트 서완주 △ 장기심사파트 문성철...",
-      "url": "https://www.news2day.co.kr/article/20261127500291",
-      "source": "www.news2day.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T17:30:00+09:00"
-    },
-    {
-      "id": "DB증권-8b2f61",
-      "title": "[오늘의 인사 : 11월 27일] DB증권·DB자산운용·DB캐피탈·DB손해보험·...",
-      "description": "■ DB증권 ◇ 승진 △ 상무 Equity솔루션본부장 이동규 △ 담당 경영기획본부장 최문석 ■ DB자산운용 ◇ 승진 △ 사장 신탁대표 박용명 △ 담당 LDI운용2본부장 박상면 ■ DB캐피탈 ◇ 승진 △ 담당 금융사업본부장 김영진...",
-      "url": "https://www.news2day.co.kr/article/20261127500291",
-      "source": "www.news2day.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T17:30:00+09:00"
-    },
-    {
-      "id": "DB자산운용-8b2f61",
-      "title": "[오늘의 인사 : 11월 27일] DB증권·DB자산운용·DB캐피탈·DB손해보험·...",
-      "description": "■ DB증권 ◇ 승진 △ 상무 Equity솔루션본부장 이동규 △ 담당 경영기획본부장 최문석 ■ DB자산운용 ◇ 승진 △ 사장 신탁대표 박용명 △ 담당 LDI운용2본부장 박상면 ■ DB캐피탈 ◇ 승진 △ 담당 금융사업본부장 김영진...",
-      "url": "https://www.news2day.co.kr/article/20261127500291",
-      "source": "www.news2day.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T17:30:00+09:00"
-    },
-    {
       "id": "DB캐피탈-8b2f61",
       "title": "[오늘의 인사 : 11월 27일] DB증권·DB자산운용·DB캐피탈·DB손해보험·...",
       "description": "■ DB증권 ◇ 승진 △ 상무 Equity솔루션본부장 이동규 △ 담당 경영기획본부장 최문석 ■ DB자산운용 ◇ 승진 △ 사장 신탁대표 박용명 △ 담당 LDI운용2본부장 박상면 ■ DB캐피탈 ◇ 승진 △ 담당 금융사업본부장 김영진...",
@@ -264,33 +309,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T17:14:00+09:00"
     },
     {
-      "id": "DB손해보험-1f02e0",
-      "title": "[인사] HDC그룹 / 팬오션 / DB손해보험 등",
-      "description": "김영석 ◇상무 △박성진 ◇상무보 △장석각 ■DB손해보험 ◇부서장 △프로젝트지원파트 김재형 △시스템기획파트 이성재 △시스템운영파트 엄태오 △경영관리파트 류일현 △자금파트 정진경 △자산RM파트 서완주...",
-      "url": "https://n.news.naver.com/mnews/article/009/0005770067?sid=102",
-      "source": "www.mk.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T17:05:00+09:00"
-    },
-    {
-      "id": "DB증권-1f02e0",
-      "title": "[인사] HDC그룹 / 팬오션 / DB손해보험 등",
-      "description": "신현철 ■DB증권 ◇상무 △Equity솔루션본부장 이동규 ◇담당 △경영기획본부장 최문석 ■DB자산운용 ◇사장 △신탁대표 박용명 ◇담당 △LDI운용2본부장 박상면 ■DB캐피탈 ◇담당 △금융사업본부장 김영진...",
-      "url": "https://n.news.naver.com/mnews/article/009/0005770067?sid=102",
-      "source": "www.mk.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T17:05:00+09:00"
-    },
-    {
-      "id": "DB자산운용-1f02e0",
-      "title": "[인사] HDC그룹 / 팬오션 / DB손해보험 등",
-      "description": "최문석 ■DB자산운용 ◇사장 △신탁대표 박용명 ◇담당 △LDI운용2본부장 박상면 ■DB캐피탈 ◇담당 △금융사업본부장 김영진 ■동국홀딩스 ◇상무 △미국법인장 김명수 ◇이사 △그룹지원실장 이현희 △일본법인장...",
-      "url": "https://n.news.naver.com/mnews/article/009/0005770067?sid=102",
-      "source": "www.mk.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T17:05:00+09:00"
-    },
-    {
       "id": "DB캐피탈-1f02e0",
       "title": "[인사] HDC그룹 / 팬오션 / DB손해보험 등",
       "description": "박상면 ■DB캐피탈 ◇담당 △금융사업본부장 김영진 ■동국홀딩스 ◇상무 △미국법인장 김명수 ◇이사 △그룹지원실장 이현희 △일본법인장 강지원 ■동국제강 ◇상무 △인천공장장 양성호 △중앙기술연구소장...",
@@ -298,33 +316,6 @@ const NEWS_DATA = {
       "source": "www.mk.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T17:05:00+09:00"
-    },
-    {
-      "id": "DB손해보험-7a3bf4",
-      "title": "[인사종합·27일] 경찰청·현대해상·HDC 등",
-      "description": "김영진 ■ DB손해보험  ◇ 부서장 승진 ▲프로젝트지원파트 김재형 ▲시스템기획파트 이성재 ▲시스템운영파트 엄태오 ▲경영관리파트 류일현 ▲자금파트 정진경 ▲자산RM파트 서완주 ▲장기심사파트 문성철...",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=247976",
-      "source": "www.safetimes.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T17:00:00+09:00"
-    },
-    {
-      "id": "DB증권-7a3bf4",
-      "title": "[인사종합·27일] 경찰청·현대해상·HDC 등",
-      "description": "함영욱 ■ DB증권 ◇ 상무 승진 ▲Equity솔루션본부장 이동규 ◇ 담당 승진 ▲경영기획본부장 최문석 ▲ 경영기획본부장 최문석 ■ DB자산운용  ◇ 사장 승진 ▲신탁대표 박용명 ◇  담당 승진 ▲LDI운용2본부장 박상면...",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=247976",
-      "source": "www.safetimes.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T17:00:00+09:00"
-    },
-    {
-      "id": "DB자산운용-7a3bf4",
-      "title": "[인사종합·27일] 경찰청·현대해상·HDC 등",
-      "description": "최문석 ■ DB자산운용  ◇ 사장 승진 ▲신탁대표 박용명 ◇  담당 승진 ▲LDI운용2본부장 박상면 ■ DB캐피탈  ◇ 담당 승진 ▲ 금융사업본부장 김영진 ■ DB손해보험  ◇ 부서장 승진 ▲프로젝트지원파트 김재형...",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=247976",
-      "source": "www.safetimes.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T17:00:00+09:00"
     },
     {
       "id": "DB캐피탈-7a3bf4",
@@ -343,24 +334,6 @@ const NEWS_DATA = {
       "source": "www.newsian.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-11-27T16:56:00+09:00"
-    },
-    {
-      "id": "DB증권-0218e7",
-      "title": "DB자산운용·DB증권·DB캐피탈, 12월 1일자 임원 승진 인사 단행",
-      "description": "DB자산운용ㆍDB증권ㆍDB캐피탈이 임원 승진 인사를 단행했다. 박용명이 DB자산운용 신탁대표로 승진하는 등 각 사 임원 인사를 통해 주요 본부장을 선임했다. DB자산운용(대표 정경수, 박용명)ㆍDB증권(대표 곽봉석)...",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3167008",
-      "source": "www.ttlnews.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T16:52:00+09:00"
-    },
-    {
-      "id": "DB자산운용-0218e7",
-      "title": "DB자산운용·DB증권·DB캐피탈, 12월 1일자 임원 승진 인사 단행",
-      "description": "DB자산운용ㆍDB증권ㆍDB캐피탈이 임원 승진 인사를 단행했다. 박용명이 DB자산운용 신탁대표로 승진하는 등 각 사 임원 인사를 통해 주요 본부장을 선임했다. DB자산운용(대표 정경수, 박용명)ㆍDB증권(대표 곽봉석)...",
-      "url": "http://www.ttlnews.com/news/articleView.html?idxno=3167008",
-      "source": "www.ttlnews.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T16:52:00+09:00"
     },
     {
       "id": "DB캐피탈-0218e7",
@@ -417,24 +390,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T16:32:00+09:00"
     },
     {
-      "id": "DB증권-94f908",
-      "title": "[인사] HDC 외",
-      "description": "김영진 ◇DB증권 <상무 승진> △Equity솔루션본부장 이동규 <담당 승진> △경영기획본부장 최문석 ◇팬오션 <전무 승진> △양찬현 △김영석 <상무 승진> △박성진 <상무보 신규 선임> △장석각",
-      "url": "https://n.news.naver.com/mnews/article/011/0004686965?sid=102",
-      "source": "www.sedaily.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T16:31:00+09:00"
-    },
-    {
-      "id": "DB자산운용-94f908",
-      "title": "[인사] HDC 외",
-      "description": "승진> △이춘성 ◇DB자산운용 <사장 승진> △신탁대표 박용명 <담당 승진> △LDI운용2본부장 박상면 ◇DB캐피탈 <담당 승진> △금융사업본부장 김영진 ◇DB증권 <상무 승진> △Equity솔루션본부장 이동규 <담당 승진...",
-      "url": "https://n.news.naver.com/mnews/article/011/0004686965?sid=102",
-      "source": "www.sedaily.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T16:31:00+09:00"
-    },
-    {
       "id": "DB캐피탈-94f908",
       "title": "[인사] HDC 외",
       "description": "박상면 ◇DB캐피탈 <담당 승진> △금융사업본부장 김영진 ◇DB증권 <상무 승진> △Equity솔루션본부장 이동규 <담당 승진> △경영기획본부장 최문석 ◇팬오션 <전무 승진> △양찬현 △김영석 <상무 승진> △박성진...",
@@ -489,24 +444,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T15:42:00+09:00"
     },
     {
-      "id": "DB증권-c9d26f",
-      "title": "[인사] DB증권·DB자산운용·DB캐피탈",
-      "description": "◇DB증권 ▲Equity솔루션본부장 이동규 ▲경영기획본부장 최문석 ◇DB자산운용 <사장 승진> ▲신탁대표 박용명 <담당 승진> ▲LDI운용2본부장 박상면 ◇DB캐피탈 <담당 승진> ▲금융사업본부장 김영진 [뉴스웍스=]",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904732",
-      "source": "www.newsworks.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T15:36:00+09:00"
-    },
-    {
-      "id": "DB자산운용-c9d26f",
-      "title": "[인사] DB증권·DB자산운용·DB캐피탈",
-      "description": "◇DB증권 ▲Equity솔루션본부장 이동규 ▲경영기획본부장 최문석 ◇DB자산운용 <사장 승진> ▲신탁대표 박용명 <담당 승진> ▲LDI운용2본부장 박상면 ◇DB캐피탈 <담당 승진> ▲금융사업본부장 김영진 [뉴스웍스=]",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904732",
-      "source": "www.newsworks.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T15:36:00+09:00"
-    },
-    {
       "id": "DB캐피탈-c9d26f",
       "title": "[인사] DB증권·DB자산운용·DB캐피탈",
       "description": "◇DB증권 ▲Equity솔루션본부장 이동규 ▲경영기획본부장 최문석 ◇DB자산운용 <사장 승진> ▲신탁대표 박용명 <담당 승진> ▲LDI운용2본부장 박상면 ◇DB캐피탈 <담당 승진> ▲금융사업본부장 김영진 [뉴스웍스=]",
@@ -521,15 +458,6 @@ const NEWS_DATA = {
       "description": "DB손해보험은 내달 1일 부서장 승진 인사를 단행했다고 27일 밝혔다. ◆부서장 △프로젝트지원파트 김재형 △시스템기획파트 이성재 △시스템운영파트 엄태오 △경영관리파트 류일현 △자금파트 정진경 △자산RM파트...",
       "url": "http://www.newsprime.co.kr/news/article.html?no=756867",
       "source": "www.newsprime.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T15:34:00+09:00"
-    },
-    {
-      "id": "DB손해보험-455a00",
-      "title": "보험상품 차별화 경쟁⋯올해 배타적사용권 성적표는",
-      "description": "DB손해보험과 현대해상, 흥국화재는 각각 2건을 기록했다. 새로운 상품을 지속적으로 개발하기 어렵다는 점과 지난해 획득 건수가 많았던 데 따른 기저효과 등이 작용한 것으로 풀이된다. 다만 시장 동향에 따라...",
-      "url": "https://www.etoday.co.kr/news/view/2653956",
-      "source": "www.etoday.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-11-27T15:34:00+09:00"
     },
@@ -669,24 +597,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T14:32:00+09:00"
     },
     {
-      "id": "DB증권-6d21d1",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 임원 승진 △ 신탁대표 박용명 <담당> △ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> △ Equity솔루션본부장 이동규 <담당> △ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> △ 금융사업본부장...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429836",
-      "source": "daily.hankooki.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T14:24:00+09:00"
-    },
-    {
-      "id": "DB자산운용-6d21d1",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 임원 승진 △ 신탁대표 박용명 <담당> △ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> △ Equity솔루션본부장 이동규 <담당> △ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> △ 금융사업본부장...",
-      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1429836",
-      "source": "daily.hankooki.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T14:24:00+09:00"
-    },
-    {
       "id": "DB캐피탈-6d21d1",
       "title": "[인사] DB자산운용·DB증권·DB캐피탈",
       "description": "◇ 임원 승진 △ 신탁대표 박용명 <담당> △ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> △ Equity솔루션본부장 이동규 <담당> △ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> △ 금융사업본부장...",
@@ -712,15 +622,6 @@ const NEWS_DATA = {
       "source": "www.shinailbo.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-11-27T14:22:00+09:00"
-    },
-    {
-      "id": "DB자산운용-ed3215",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "〈승진〉 ◇사장 ▲신탁대표 박용명 ◇담당 ▲LDI운용2본부장 박상면 [DB캐피탈] 〈승진〉 ◇담당 ▲금융사업본부장 김영진 [뉴스인사이드 윤아솜 기자 ]",
-      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5058144",
-      "source": "www.newsinside.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T14:20:00+09:00"
     },
     {
       "id": "DB캐피탈-ed3215",
@@ -813,30 +714,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T14:02:00+09:00"
     },
     {
-      "id": "DB증권-38aefe",
+      "id": "DB캐피탈-38aefe",
       "title": "[인사] DB자산운용·DB증권·DB캐피탈",
       "description": "◇ 사장 ▲ 신탁대표 박용명 ◇ 담당 ▲ LDI운용2본부장 박상면 [DB증권] <임원 승진> ◇ 상무 ▲ Equity솔루션본부장 이동규 ◇ 담당 ▲ 경영기획본부장 최문석 [DB캐피탈] <임원 승진> ◇ 담당 ▲ 금융사업본부장...",
       "url": "https://www.ceoscoredaily.com/page/view/2026112714011807028",
       "source": "www.ceoscoredaily.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T14:02:00+09:00"
-    },
-    {
-      "id": "DB자산운용-38aefe",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 사장 ▲ 신탁대표 박용명 ◇ 담당 ▲ LDI운용2본부장 박상면 [DB증권] <임원 승진> ◇ 상무 ▲ Equity솔루션본부장 이동규 ◇ 담당 ▲ 경영기획본부장 최문석 [DB캐피탈] <임원 승진> ◇ 담당 ▲ 금융사업본부장...",
-      "url": "https://www.ceoscoredaily.com/page/view/2026112714011807028",
-      "source": "www.ceoscoredaily.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T14:02:00+09:00"
-    },
-    {
-      "id": "DB자산운용-40eec3",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=154964",
-      "source": "www.ziksir.com",
-      "subsidiary": "DB자산운용",
+      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T14:02:00+09:00"
     },
     {
@@ -849,39 +732,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T14:02:00+09:00"
     },
     {
-      "id": "DB캐피탈-38aefe",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 사장 ▲ 신탁대표 박용명 ◇ 담당 ▲ LDI운용2본부장 박상면 [DB증권] <임원 승진> ◇ 상무 ▲ Equity솔루션본부장 이동규 ◇ 담당 ▲ 경영기획본부장 최문석 [DB캐피탈] <임원 승진> ◇ 담당 ▲ 금융사업본부장...",
-      "url": "https://www.ceoscoredaily.com/page/view/2026112714011807028",
-      "source": "www.ceoscoredaily.com",
-      "subsidiary": "DB캐피탈",
-      "publishedAt": "2026-11-27T14:02:00+09:00"
-    },
-    {
       "id": "DB손해보험-d05d4e",
       "title": "[인사] DB손해보험, 김재형 프로젝트지원파트장 등 34명 부서장 승진",
       "description": "DB손해보험(대표이사 정종표)은 오는 12월 1일자로 김재형 프로젝트지원파트장 등 34명에 대한 부서장 승진 인사를 단행했다. 서울시 강남구에 위치한 DB금융센터 전경. [사진=DB손해보험] ◇ 부서장 승진...",
       "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203751",
       "source": "www.thevaluenews.co.kr",
       "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T14:00:00+09:00"
-    },
-    {
-      "id": "DB증권-4d7212",
-      "title": "[인사] DB금융 계열사, 12월 1일자 임원 인사…DB자산운용 박용명 사장 ...",
-      "description": "DB자산운용과 DB증권, DB캐피탈이 오는 12월 1일자로 임원 승진 인사를 단행한다. DB자산운용에서는 박용명 신탁대표가 사장으로 승진했고, DB증권에서는 이동규 Equity솔루션본부장이 상무로 승진했다. 서울시...",
-      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203752",
-      "source": "www.thevaluenews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T14:00:00+09:00"
-    },
-    {
-      "id": "DB자산운용-4d7212",
-      "title": "[인사] DB금융 계열사, 12월 1일자 임원 인사…DB자산운용 박용명 사장 ...",
-      "description": "DB자산운용과 DB증권, DB캐피탈이 오는 12월 1일자로 임원 승진 인사를 단행한다. DB자산운용에서는 박용명 신탁대표가 사장으로 승진했고, DB증권에서는 이동규 Equity솔루션본부장이 상무로 승진했다. 서울시...",
-      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203752",
-      "source": "www.thevaluenews.co.kr",
-      "subsidiary": "DB자산운용",
       "publishedAt": "2026-11-27T14:00:00+09:00"
     },
     {
@@ -910,24 +766,6 @@ const NEWS_DATA = {
       "source": "www.womaneconomy.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-11-27T13:54:00+09:00"
-    },
-    {
-      "id": "DB증권-a97def",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇DB자산운용 사장 ▲신탁대표 박용명 ◇DB자산운용 담당 ▲LDI운용2본부장 박상면 ◇DB증권 상무 ▲Equity솔루션본부장 이동규 ◇DB증권 담당 ▲경영기획본부장 최문석 ◇DB캐피탈 담당 ▲금융사업본부장 김영진",
-      "url": "http://www.metroseoul.co.kr/article/20261127500210",
-      "source": "www.metroseoul.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T13:48:00+09:00"
-    },
-    {
-      "id": "DB자산운용-a97def",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇DB자산운용 사장 ▲신탁대표 박용명 ◇DB자산운용 담당 ▲LDI운용2본부장 박상면 ◇DB증권 상무 ▲Equity솔루션본부장 이동규 ◇DB증권 담당 ▲경영기획본부장 최문석 ◇DB캐피탈 담당 ▲금융사업본부장 김영진",
-      "url": "http://www.metroseoul.co.kr/article/20261127500210",
-      "source": "www.metroseoul.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T13:48:00+09:00"
     },
     {
       "id": "DB캐피탈-a97def",
@@ -964,33 +802,6 @@ const NEWS_DATA = {
       "source": "www.newsway.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-11-27T13:38:00+09:00"
-    },
-    {
-      "id": "DB손해보험-4cb26c",
-      "title": "<오늘의 인사>",
-      "description": "아주경제=정세희 기자 ssss308@ajunews.com ◇DB손해보험 △부서장 승진 ▷프로젝트지원파트 김재형 ▷시스템기획파트 이성재 ▷시스템운영파트 엄태오 ▷경영관리파트 류일현 ▷자금파트 정진경 ▷자산RM파트 서완주...",
-      "url": "https://www.ajunews.com/view/20261127131949408",
-      "source": "www.ajunews.com",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T13:36:00+09:00"
-    },
-    {
-      "id": "DB증권-4cb26c",
-      "title": "<오늘의 인사>",
-      "description": "신현철 ◇DB증권 △승진 <상무> ▷Equity솔루션본부장 이동규 <담당> ▷경영기획본부장 최문석 ◇DB자산운용·DB캐피탈 [DB자산운용] △승진 <사장> ▷신탁대표 박용명 <담당> ▷LDI운용2본부장 박상면 [DB캐피탈] △승진...",
-      "url": "https://www.ajunews.com/view/20261127131949408",
-      "source": "www.ajunews.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T13:36:00+09:00"
-    },
-    {
-      "id": "DB자산운용-4cb26c",
-      "title": "<오늘의 인사>",
-      "description": "이동규 <담당> ▷경영기획본부장 최문석 ◇DB자산운용·DB캐피탈 [DB자산운용] △승진 <사장> ▷신탁대표 박용명 <담당> ▷LDI운용2본부장 박상면 [DB캐피탈] △승진 <담당> ▷금융사업본부장 김영진",
-      "url": "https://www.ajunews.com/view/20261127131949408",
-      "source": "www.ajunews.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T13:36:00+09:00"
     },
     {
       "id": "DB캐피탈-4cb26c",
@@ -1083,15 +894,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T12:36:00+09:00"
     },
     {
-      "id": "DB자산운용-5f9c76",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진 더퍼블릭",
-      "url": "https://www.thepublic.kr/news/articleView.html?idxno=328798",
-      "source": "www.thepublic.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T12:36:00+09:00"
-    },
-    {
       "id": "DB캐피탈-5f9c76",
       "title": "[인사] DB자산운용·DB캐피탈",
       "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진 더퍼블릭",
@@ -1107,15 +909,6 @@ const NEWS_DATA = {
       "url": "https://www.joongangenews.com/news/articleView.html?idxno=567142",
       "source": "www.joongangenews.com",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T12:34:00+09:00"
-    },
-    {
-      "id": "DB자산운용-329804",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "|중앙이코노미뉴스 정재혁 기자| ◇ 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲금융사업본부장 김영진",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=567143",
-      "source": "www.joongangenews.com",
-      "subsidiary": "DB자산운용",
       "publishedAt": "2026-11-27T12:34:00+09:00"
     },
     {
@@ -1191,15 +984,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T11:48:00+09:00"
     },
     {
-      "id": "DB자산운용-b91ec8",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
-      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316612",
-      "source": "www.jeonmae.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T11:48:00+09:00"
-    },
-    {
       "id": "DB캐피탈-b91ec8",
       "title": "[인사] DB자산운용·DB캐피탈",
       "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
@@ -1269,15 +1053,6 @@ const NEWS_DATA = {
       "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51645",
       "source": "www.1conomynews.co.kr",
       "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-27T11:38:00+09:00"
-    },
-    {
-      "id": "DB증권-d50c5e",
-      "title": "[인사] DB그룹 금융 계열사",
-      "description": "◆사장 ▲신탁대표 박용명 ◆담당 ▲LDI운용2본부장    박상면 [DB증권] <승진> ◆상무 ▲Equity솔루션본부장 이동규 ◆담당 ▲경영기획본부장 최문석 [DB캐피탈] <승진> ◆담당 ▲금융사업본부장 김영진...",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370725",
-      "source": "www.ftoday.co.kr",
-      "subsidiary": "DB증권",
       "publishedAt": "2026-11-27T11:38:00+09:00"
     },
     {
@@ -1416,12 +1191,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T11:13:00+09:00"
     },
     {
-      "id": "DB증권-c27656",
+      "id": "DB캐피탈-c27656",
       "title": "[인사] DB그룹",
       "description": "◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> ▲ 금융사업본부장...",
       "url": "https://sateconomy.co.kr/news/view/1065576788002142",
       "source": "sateconomy.co.kr",
-      "subsidiary": "DB증권",
+      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T11:10:00+09:00"
     },
     {
@@ -1443,15 +1218,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T11:10:00+09:00"
     },
     {
-      "id": "DB캐피탈-c27656",
-      "title": "[인사] DB그룹",
-      "description": "◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> ▲ 금융사업본부장...",
-      "url": "https://sateconomy.co.kr/news/view/1065576788002142",
-      "source": "sateconomy.co.kr",
-      "subsidiary": "DB캐피탈",
-      "publishedAt": "2026-11-27T11:10:00+09:00"
-    },
-    {
       "id": "DB증권-a701b5",
       "title": "[인사] DB증권",
       "description": "◇ 임원 승진 ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석",
@@ -1470,15 +1236,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T11:02:00+09:00"
     },
     {
-      "id": "DB자산운용-ae39fc",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 △신탁대표 박용명 △LDI운용2본부장 박상면 ◇ 승진 △금융사업본부장 김영진 노혁진 객원기자",
-      "url": "https://www.public25.com/news/articleView.html?idxno=59205",
-      "source": "www.public25.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T11:00:00+09:00"
-    },
-    {
       "id": "DB캐피탈-ae39fc",
       "title": "[인사] DB자산운용·DB캐피탈",
       "description": "◇ 승진 △신탁대표 박용명 △LDI운용2본부장 박상면 ◇ 승진 △금융사업본부장 김영진 노혁진 객원기자",
@@ -1488,24 +1245,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T11:00:00+09:00"
     },
     {
-      "id": "DB증권-491492",
-      "title": "[인사] DB증권",
-      "description": "DB자산운용, DB증권, DB캐피탈은 오는 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무...",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274170?sid=101",
-      "source": "www.wowtv.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:52:00+09:00"
-    },
-    {
-      "id": "DB자산운용-491492",
-      "title": "[인사] DB증권",
-      "description": "DB자산운용, DB증권, DB캐피탈은 오는 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무...",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274170?sid=101",
-      "source": "www.wowtv.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:52:00+09:00"
-    },
-    {
       "id": "DB캐피탈-491492",
       "title": "[인사] DB증권",
       "description": "DB자산운용, DB증권, DB캐피탈은 오는 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무...",
@@ -1513,15 +1252,6 @@ const NEWS_DATA = {
       "source": "www.wowtv.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T10:52:00+09:00"
-    },
-    {
-      "id": "DB자산운용-967851",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◆DB자산운용 ◇사장 승진 ▲신탁대표 박용명 ◇담당 승진 ▲LDI운용2본부장 박상면 ◆DB캐피탈 ◇담당 승진 ▲금융사업본부장 김영진 [신아일보]",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088588",
-      "source": "www.shinailbo.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:48:00+09:00"
     },
     {
       "id": "DB캐피탈-967851",
@@ -1551,15 +1281,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T10:42:00+09:00"
     },
     {
-      "id": "DB자산운용-43c3ae",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진 머니스톰",
-      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8925",
-      "source": "www.moneystorm.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:41:00+09:00"
-    },
-    {
       "id": "DB캐피탈-43c3ae",
       "title": "[인사] DB자산운용·DB캐피탈",
       "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진 머니스톰",
@@ -1569,30 +1290,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T10:41:00+09:00"
     },
     {
-      "id": "DB증권-eb5016",
+      "id": "DB캐피탈-eb5016",
       "title": "[인사] DB금융계열 연말 승진·이동…박용명 사장·심재철 부사장 승진",
       "description": "DB증권은 이동규 Equity솔루션본부장을 상무로, 최문석 경영기획본부장을 담당으로 승진시켰으며, DB캐피탈은 김영진 금융사업본부장을 담당으로 발령했다. DB생명은 준법감시·제휴사업 부문에서 승진 인사를 냈다....",
       "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576905259560",
       "source": "www.megaeconomy.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:40:00+09:00"
-    },
-    {
-      "id": "DB자산운용-445187",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진",
-      "url": "https://www.socialvalue.kr/news/view/1065576828099978",
-      "source": "www.socialvalue.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:40:00+09:00"
-    },
-    {
-      "id": "DB자산운용-eb5016",
-      "title": "[인사] DB금융계열 연말 승진·이동…박용명 사장·심재철 부사장 승진",
-      "description": "올해 미국 보험사 포테그라를 인수한 DB손해보험은 신사업부문과 미주사업본부에서 승진 인사를 냈고, DB자산운용은 박용명 신탁대표를 사장으로 승진시켰다. 증권·캐피탈·생명보험도 임원 인사를 발표했다. 27일...",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576905259560",
-      "source": "www.megaeconomy.co.kr",
-      "subsidiary": "DB자산운용",
+      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T10:40:00+09:00"
     },
     {
@@ -1605,39 +1308,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T10:40:00+09:00"
     },
     {
-      "id": "DB캐피탈-eb5016",
-      "title": "[인사] DB금융계열 연말 승진·이동…박용명 사장·심재철 부사장 승진",
-      "description": "DB증권은 이동규 Equity솔루션본부장을 상무로, 최문석 경영기획본부장을 담당으로 승진시켰으며, DB캐피탈은 김영진 금융사업본부장을 담당으로 발령했다. DB생명은 준법감시·제휴사업 부문에서 승진 인사를 냈다....",
-      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576905259560",
-      "source": "www.megaeconomy.co.kr",
-      "subsidiary": "DB캐피탈",
-      "publishedAt": "2026-11-27T10:40:00+09:00"
-    },
-    {
       "id": "DB증권-3a8859",
       "title": "[인사] DB증권",
       "description": "◇ 승진 ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 오늘경제",
       "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820286",
       "source": "www.startuptoday.co.kr",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:38:00+09:00"
-    },
-    {
-      "id": "DB증권-af4dfc",
-      "title": "[인사] DB증권",
-      "description": "▲DB자산운용 ◇사장 ▷신탁대표 박용명 ◇담당 ▷DI운용2본부장 박상면 ▲DB증권 <임원 승진> ◇상무 ▷Equity솔루션본부장 이동규 ◇담당 ▷경영기획본부장 최문석 ▲DB캐피탈 <임원 승진> ◇담당...",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001983",
-      "source": "it.chosun.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:38:00+09:00"
-    },
-    {
-      "id": "DB자산운용-af4dfc",
-      "title": "[인사] DB증권",
-      "description": "▲DB자산운용 ◇사장 ▷신탁대표 박용명 ◇담당 ▷DI운용2본부장 박상면 ▲DB증권 <임원 승진> ◇상무 ▷Equity솔루션본부장 이동규 ◇담당 ▷경영기획본부장 최문석 ▲DB캐피탈 <임원 승진> ◇담당...",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001983",
-      "source": "it.chosun.com",
-      "subsidiary": "DB자산운용",
       "publishedAt": "2026-11-27T10:38:00+09:00"
     },
     {
@@ -1656,15 +1332,6 @@ const NEWS_DATA = {
       "url": "https://www.etoday.co.kr/news/view/2653843",
       "source": "www.etoday.co.kr",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:32:00+09:00"
-    },
-    {
-      "id": "DB자산운용-a2ed12",
-      "title": "[인사] DB자산운용·DB캐피탈",
-      "description": "◇ 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB캐피탈] ◇ 승진 <담당> ▲ 금융사업본부장 김영진 오늘경제",
-      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820282",
-      "source": "www.startuptoday.co.kr",
-      "subsidiary": "DB자산운용",
       "publishedAt": "2026-11-27T10:32:00+09:00"
     },
     {
@@ -1713,24 +1380,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T10:16:00+09:00"
     },
     {
-      "id": "DB증권-b67d95",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 사장 승진 ▲신탁대표 박용명 ◇ 담당 승진 ▲LDI운용2본부장 박상면 [DB증권] ◇ 상무 승진 ▲Equity솔루션본부장 이동규 ◇ 담당 승진 ▲경영기획본부장 최문석 [DB캐피탈] ◇ 담당 승진 ▲금융사업본부장 김영진",
-      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51631",
-      "source": "www.1conomynews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:10:00+09:00"
-    },
-    {
-      "id": "DB자산운용-b67d95",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 사장 승진 ▲신탁대표 박용명 ◇ 담당 승진 ▲LDI운용2본부장 박상면 [DB증권] ◇ 상무 승진 ▲Equity솔루션본부장 이동규 ◇ 담당 승진 ▲경영기획본부장 최문석 [DB캐피탈] ◇ 담당 승진 ▲금융사업본부장 김영진",
-      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51631",
-      "source": "www.1conomynews.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:10:00+09:00"
-    },
-    {
       "id": "DB캐피탈-b67d95",
       "title": "[인사] DB자산운용·DB증권·DB캐피탈",
       "description": "◇ 사장 승진 ▲신탁대표 박용명 ◇ 담당 승진 ▲LDI운용2본부장 박상면 [DB증권] ◇ 상무 승진 ▲Equity솔루션본부장 이동규 ◇ 담당 승진 ▲경영기획본부장 최문석 [DB캐피탈] ◇ 담당 승진 ▲금융사업본부장 김영진",
@@ -1738,24 +1387,6 @@ const NEWS_DATA = {
       "source": "www.1conomynews.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T10:10:00+09:00"
-    },
-    {
-      "id": "DB증권-3be477",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "DB자산운용과 DB증권, DB캐피탈이 27일 임원 승진 인사를 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무> ▲Equity솔루션본부장 이동규 <담당...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3452571",
-      "source": "www.newscj.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:08:00+09:00"
-    },
-    {
-      "id": "DB자산운용-3be477",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "DB자산운용과 DB증권, DB캐피탈이 27일 임원 승진 인사를 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장 박상면 [DB증권] ◇임원 승진 <상무> ▲Equity솔루션본부장 이동규 <담당...",
-      "url": "https://www.newscj.com/news/articleView.html?idxno=3452571",
-      "source": "www.newscj.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:08:00+09:00"
     },
     {
       "id": "DB캐피탈-3be477",
@@ -1776,24 +1407,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T10:06:00+09:00"
     },
     {
-      "id": "DB증권-d0a8e4",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "DB자산운용·DB증권·DB캐피탈 12월 1일자 임원 승진 인사. ■ DB자산운용 ◇ 사장 ▲신탁대표 박용명 ◇ 담당 ▲LDI운용2본부장 박상면 ■ DB증권 <승진> ◇ 상무 ▲Equity솔루션본부장 이동규 ◇ 담당...",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=153474",
-      "source": "www.bizwnews.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T10:04:00+09:00"
-    },
-    {
-      "id": "DB자산운용-d0a8e4",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "DB자산운용·DB증권·DB캐피탈 12월 1일자 임원 승진 인사. ■ DB자산운용 ◇ 사장 ▲신탁대표 박용명 ◇ 담당 ▲LDI운용2본부장 박상면 ■ DB증권 <승진> ◇ 상무 ▲Equity솔루션본부장 이동규 ◇ 담당...",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=153474",
-      "source": "www.bizwnews.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T10:04:00+09:00"
-    },
-    {
       "id": "DB캐피탈-d0a8e4",
       "title": "[인사] DB자산운용·DB증권·DB캐피탈",
       "description": "DB자산운용·DB증권·DB캐피탈 12월 1일자 임원 승진 인사. ■ DB자산운용 ◇ 사장 ▲신탁대표 박용명 ◇ 담당 ▲LDI운용2본부장 박상면 ■ DB증권 <승진> ◇ 상무 ▲Equity솔루션본부장 이동규 ◇ 담당...",
@@ -1803,12 +1416,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T10:04:00+09:00"
     },
     {
-      "id": "DB증권-0dc558",
+      "id": "DB캐피탈-0dc558",
       "title": "[인사] DB증권",
       "description": "◇사장 ▲ 신탁대표  박용명 ◇담당 ▲ LDI운용2본부장  박상면 [DB증권] <임원 승진> ◇상무 ▲ Equity솔루션본부장  이동규 ◇담당 ▲ 경영기획본부장  최문석 [DB캐피탈] <임원 승진> ◇담당 ▲ 금융사업본부장...",
       "url": "https://www.ziksir.com/news/articleView.html?idxno=154915",
       "source": "www.ziksir.com",
-      "subsidiary": "DB증권",
+      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:58:00+09:00"
     },
     {
@@ -1818,15 +1431,6 @@ const NEWS_DATA = {
       "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8918",
       "source": "www.moneystorm.kr",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:58:00+09:00"
-    },
-    {
-      "id": "DB캐피탈-0dc558",
-      "title": "[인사] DB증권",
-      "description": "◇사장 ▲ 신탁대표  박용명 ◇담당 ▲ LDI운용2본부장  박상면 [DB증권] <임원 승진> ◇상무 ▲ Equity솔루션본부장  이동규 ◇담당 ▲ 경영기획본부장  최문석 [DB캐피탈] <임원 승진> ◇담당 ▲ 금융사업본부장...",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=154915",
-      "source": "www.ziksir.com",
-      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:58:00+09:00"
     },
     {
@@ -1848,12 +1452,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T09:51:00+09:00"
     },
     {
-      "id": "DB증권-17f997",
+      "id": "DB캐피탈-17f997",
       "title": "[인사] DB증권",
       "description": "〈임원 승진〉 ◇사장 △ 신탁대표 박용명 ◇담당 △ LDI운용2본부장 박상면 [DB증권] 〈임원 승진〉 ◇상무 △ Equity솔루션본부장 이동규 ◇담당 △ 경영기획본부장 최문석 [DB캐피탈] 〈임원 승진〉 ◇담당...",
       "url": "https://www.smarttoday.co.kr/ko-kr/articles/114127",
       "source": "www.smarttoday.co.kr",
-      "subsidiary": "DB증권",
+      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:48:00+09:00"
     },
     {
@@ -1866,39 +1470,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T09:48:00+09:00"
     },
     {
-      "id": "DB캐피탈-17f997",
-      "title": "[인사] DB증권",
-      "description": "〈임원 승진〉 ◇사장 △ 신탁대표 박용명 ◇담당 △ LDI운용2본부장 박상면 [DB증권] 〈임원 승진〉 ◇상무 △ Equity솔루션본부장 이동규 ◇담당 △ 경영기획본부장 최문석 [DB캐피탈] 〈임원 승진〉 ◇담당...",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114127",
-      "source": "www.smarttoday.co.kr",
-      "subsidiary": "DB캐피탈",
-      "publishedAt": "2026-11-27T09:48:00+09:00"
-    },
-    {
       "id": "DB증권-f46393",
       "title": "[인사] DB증권",
       "description": "◇임원 승진 ▲Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석",
       "url": "https://n.news.naver.com/mnews/article/119/0003160151?sid=101",
       "source": "www.dailian.co.kr",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:42:00+09:00"
-    },
-    {
-      "id": "DB증권-ef88cd",
-      "title": "[인사]DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> ▲ 금융사업본부장...",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026112709261379437",
-      "source": "www.newsway.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:42:00+09:00"
-    },
-    {
-      "id": "DB자산운용-ef88cd",
-      "title": "[인사]DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> ▲ 금융사업본부장...",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026112709261379437",
-      "source": "www.newsway.co.kr",
-      "subsidiary": "DB자산운용",
       "publishedAt": "2026-11-27T09:42:00+09:00"
     },
     {
@@ -1909,24 +1486,6 @@ const NEWS_DATA = {
       "source": "www.newsway.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:42:00+09:00"
-    },
-    {
-      "id": "DB증권-7b5214",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "임원 승진 ◇ 사장 ▲ 신탁대표 박용명 ◇ 담당 ▲ LDI운용2본부장 박상면 [DB증권] 임원 승진 ◇ 상무 ▲ Equity솔루션본부장 이동규 ◇ 담당 ▲ 경영기획본부장 최문석 [DB캐피탈] 임원 승진 ◇ 담당...",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644128",
-      "source": "www.seoulfn.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:41:00+09:00"
-    },
-    {
-      "id": "DB자산운용-7b5214",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "임원 승진 ◇ 사장 ▲ 신탁대표 박용명 ◇ 담당 ▲ LDI운용2본부장 박상면 [DB증권] 임원 승진 ◇ 상무 ▲ Equity솔루션본부장 이동규 ◇ 담당 ▲ 경영기획본부장 최문석 [DB캐피탈] 임원 승진 ◇ 담당...",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644128",
-      "source": "www.seoulfn.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:41:00+09:00"
     },
     {
       "id": "DB캐피탈-7b5214",
@@ -1947,24 +1506,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T09:39:00+09:00"
     },
     {
-      "id": "DB증권-8add87",
-      "title": "[인사] DB증권·DB자산운용·DB캐피탈",
-      "description": "DB자산운용 ◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 DB증권 ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 DB캐피탈 ◇ 임원 승진 <담당...",
-      "url": "https://n.news.naver.com/mnews/article/374/0000546237?sid=101",
-      "source": "biz.sbs.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:30:00+09:00"
-    },
-    {
-      "id": "DB자산운용-8add87",
-      "title": "[인사] DB증권·DB자산운용·DB캐피탈",
-      "description": "DB자산운용 ◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 DB증권 ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 DB캐피탈 ◇ 임원 승진 <담당...",
-      "url": "https://n.news.naver.com/mnews/article/374/0000546237?sid=101",
-      "source": "biz.sbs.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:30:00+09:00"
-    },
-    {
       "id": "DB캐피탈-8add87",
       "title": "[인사] DB증권·DB자산운용·DB캐피탈",
       "description": "DB자산운용 ◇ 임원 승진 ▲ 신탁대표 박용명 <담당> ▲ LDI운용2본부장 박상면 DB증권 ◇ 임원 승진 <상무> ▲ Equity솔루션본부장 이동규 <담당> ▲ 경영기획본부장 최문석 DB캐피탈 ◇ 임원 승진 <담당...",
@@ -1974,24 +1515,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T09:30:00+09:00"
     },
     {
-      "id": "DB증권-dde353",
-      "title": "[인사]DB증권",
-      "description": "DB자산운용(대표 정경수, 박용명), DB증권(대표 곽봉석), DB캐피탈(대표 박재범)은 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장...",
-      "url": "https://n.news.naver.com/mnews/article/277/0005848650?sid=102",
-      "source": "view.asiae.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:29:00+09:00"
-    },
-    {
-      "id": "DB자산운용-dde353",
-      "title": "[인사]DB증권",
-      "description": "DB자산운용(대표 정경수, 박용명), DB증권(대표 곽봉석), DB캐피탈(대표 박재범)은 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장...",
-      "url": "https://n.news.naver.com/mnews/article/277/0005848650?sid=102",
-      "source": "view.asiae.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:29:00+09:00"
-    },
-    {
       "id": "DB캐피탈-dde353",
       "title": "[인사]DB증권",
       "description": "DB자산운용(대표 정경수, 박용명), DB증권(대표 곽봉석), DB캐피탈(대표 박재범)은 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. ◇임원 승진 <사장> ▲신탁대표 박용명 <담당> ▲LDI운용2본부장...",
@@ -1999,42 +1522,6 @@ const NEWS_DATA = {
       "source": "view.asiae.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:29:00+09:00"
-    },
-    {
-      "id": "DB증권-2599e0",
-      "title": "[인사]DB자산운용·DB증권·DB캐피탈",
-      "description": "◆DB자산운용 ▷사장 △박용명 신탁대표 ▷담당 △박상면 LDI운용2본부장 ◆DB증권 <승진> ▷상무 △이동규 Equity솔루션본부장 ▷담당 △최문석 경영기획본부장 ◆DB캐피탈 <승진> ▷담당 △김영진 금융사업본부장",
-      "url": "https://n.news.naver.com/mnews/article/008/0005447267?sid=102",
-      "source": "www.mt.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:28:00+09:00"
-    },
-    {
-      "id": "DB증권-62575f",
-      "title": "[인사] DB증권",
-      "description": "□DB자산운용 ◇임원 승진 ▲신탁대표 박용명 ▲LDI운용2본부장 박상면 □DB증권 ◇임원 승진 ▲Equity솔루션본부장 이동규 ▲경영기획본부장 최문석 □DB캐피탈 ◇임원 승진 ▲금융사업본부장 김영진 [시사캐스트]",
-      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102439",
-      "source": "www.sisacast.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:28:00+09:00"
-    },
-    {
-      "id": "DB자산운용-2599e0",
-      "title": "[인사]DB자산운용·DB증권·DB캐피탈",
-      "description": "◆DB자산운용 ▷사장 △박용명 신탁대표 ▷담당 △박상면 LDI운용2본부장 ◆DB증권 <승진> ▷상무 △이동규 Equity솔루션본부장 ▷담당 △최문석 경영기획본부장 ◆DB캐피탈 <승진> ▷담당 △김영진 금융사업본부장",
-      "url": "https://n.news.naver.com/mnews/article/008/0005447267?sid=102",
-      "source": "www.mt.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:28:00+09:00"
-    },
-    {
-      "id": "DB자산운용-62575f",
-      "title": "[인사] DB증권",
-      "description": "□DB자산운용 ◇임원 승진 ▲신탁대표 박용명 ▲LDI운용2본부장 박상면 □DB증권 ◇임원 승진 ▲Equity솔루션본부장 이동규 ▲경영기획본부장 최문석 □DB캐피탈 ◇임원 승진 ▲금융사업본부장 김영진 [시사캐스트]",
-      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102439",
-      "source": "www.sisacast.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:28:00+09:00"
     },
     {
       "id": "DB캐피탈-2599e0",
@@ -2055,24 +1542,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T09:28:00+09:00"
     },
     {
-      "id": "DB증권-5e6abb",
-      "title": "[인사] DB증권·DB자산운용·DB캐피탈",
-      "description": "라이센스뉴스 = 김재용 기자 | DB자산운용(대표 정경수, 박용명), DB증권(대표 곽봉석), DB캐피탈(대표 박재범)은 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. 자세한 내용은 아래와 같다. ◇ 상무...",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212124",
-      "source": "www.lcnews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:24:00+09:00"
-    },
-    {
-      "id": "DB자산운용-5e6abb",
-      "title": "[인사] DB증권·DB자산운용·DB캐피탈",
-      "description": "라이센스뉴스 = 김재용 기자 | DB자산운용(대표 정경수, 박용명), DB증권(대표 곽봉석), DB캐피탈(대표 박재범)은 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. 자세한 내용은 아래와 같다. ◇ 상무...",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212124",
-      "source": "www.lcnews.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:24:00+09:00"
-    },
-    {
       "id": "DB캐피탈-5e6abb",
       "title": "[인사] DB증권·DB자산운용·DB캐피탈",
       "description": "라이센스뉴스 = 김재용 기자 | DB자산운용(대표 정경수, 박용명), DB증권(대표 곽봉석), DB캐피탈(대표 박재범)은 12월 1일자로 임원에 대한 승진 인사를 아래와 같이 단행했다. 자세한 내용은 아래와 같다. ◇ 상무...",
@@ -2080,24 +1549,6 @@ const NEWS_DATA = {
       "source": "www.lcnews.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:24:00+09:00"
-    },
-    {
-      "id": "DB증권-36a925",
-      "title": "DB자산운용 박용명 신탁대표, 사장 승진…DB 금융계열사 3곳서 5명 인사",
-      "description": "DB자산운용과 DB증권, DB캐피탈은 이 같은 내용을 포함한 임원 5명의 승진 인사를 27일 발표했다. DB자산운용에서는 박용명 신탁대표의 사장 승진과 함께 박상면 LDI운용2본부장이 담당으로 승진한다. DB증권에서는...",
-      "url": "https://www.socialvalue.kr/news/view/1065571867641027",
-      "source": "www.socialvalue.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:14:00+09:00"
-    },
-    {
-      "id": "DB자산운용-36a925",
-      "title": "DB자산운용 박용명 신탁대표, 사장 승진…DB 금융계열사 3곳서 5명 인사",
-      "description": "▲ DB자산운용 CI./사진=DB자산운용  박용명 DB자산운용 신탁대표가 오는 12월 1일자로 사장에 오른다. DB자산운용과 DB증권, DB캐피탈은 이 같은 내용을 포함한 임원 5명의 승진 인사를 27일 발표했다....",
-      "url": "https://www.socialvalue.kr/news/view/1065571867641027",
-      "source": "www.socialvalue.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:14:00+09:00"
     },
     {
       "id": "DB캐피탈-36a925",
@@ -2109,24 +1560,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-27T09:14:00+09:00"
     },
     {
-      "id": "DB증권-8c05b4",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 사장 승진 ▲ 신탁대표 박용명 ◇ 담당 승진 ▲ LDI운용2본부장 박상면 [DB증권] ◇ 상무 승진 ▲ Equity솔루션본부장 이동규 ◇ 담당 승진 ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 담당 승진 ▲ 금융사업본부장...",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=230404",
-      "source": "www.youthdaily.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:12:00+09:00"
-    },
-    {
-      "id": "DB자산운용-8c05b4",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 사장 승진 ▲ 신탁대표 박용명 ◇ 담당 승진 ▲ LDI운용2본부장 박상면 [DB증권] ◇ 상무 승진 ▲ Equity솔루션본부장 이동규 ◇ 담당 승진 ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 담당 승진 ▲ 금융사업본부장...",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=230404",
-      "source": "www.youthdaily.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:12:00+09:00"
-    },
-    {
       "id": "DB캐피탈-8c05b4",
       "title": "[인사] DB자산운용·DB증권·DB캐피탈",
       "description": "◇ 사장 승진 ▲ 신탁대표 박용명 ◇ 담당 승진 ▲ LDI운용2본부장 박상면 [DB증권] ◇ 상무 승진 ▲ Equity솔루션본부장 이동규 ◇ 담당 승진 ▲ 경영기획본부장 최문석 [DB캐피탈] ◇ 담당 승진 ▲ 금융사업본부장...",
@@ -2134,42 +1567,6 @@ const NEWS_DATA = {
       "source": "www.youthdaily.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:12:00+09:00"
-    },
-    {
-      "id": "DB증권-54fdec",
-      "title": "DB그룹 금융 계열사 임원인사…박용명 사장 승진 등 5명 발탁",
-      "description": "DB자산운용과 DB증권, DB캐피탈에서 총 5명이 승진 명단에 이름을 올렸다. 27일 DB자산운용·DB증권·DB캐피탈은 12월 1일자로 임원 승진 인사를 실시한다고 밝혔다. DB자산운용에서는 박용명 신탁대표가 사장으로...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=227841",
-      "source": "www.newspost.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:08:00+09:00"
-    },
-    {
-      "id": "DB증권-7981bb",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 임원 승진 △ 신탁대표 박용명 <담당> △ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> △ Equity솔루션본부장 이동규 <담당> △ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> △ 금융사업본부장...",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733183",
-      "source": "www.ebn.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:08:00+09:00"
-    },
-    {
-      "id": "DB자산운용-54fdec",
-      "title": "DB그룹 금융 계열사 임원인사…박용명 사장 승진 등 5명 발탁",
-      "description": "DB자산운용과 DB증권, DB캐피탈에서 총 5명이 승진 명단에 이름을 올렸다. 27일 DB자산운용·DB증권·DB캐피탈은 12월 1일자로 임원 승진 인사를 실시한다고 밝혔다. DB자산운용에서는 박용명 신탁대표가 사장으로...",
-      "url": "https://www.newspost.kr/news/articleView.html?idxno=227841",
-      "source": "www.newspost.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:08:00+09:00"
-    },
-    {
-      "id": "DB자산운용-7981bb",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈",
-      "description": "◇ 임원 승진 △ 신탁대표 박용명 <담당> △ LDI운용2본부장 박상면 [DB증권] ◇ 임원 승진 <상무> △ Equity솔루션본부장 이동규 <담당> △ 경영기획본부장 최문석 [DB캐피탈] ◇ 임원 승진 <담당> △ 금융사업본부장...",
-      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733183",
-      "source": "www.ebn.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:08:00+09:00"
     },
     {
       "id": "DB캐피탈-54fdec",
@@ -2188,24 +1585,6 @@ const NEWS_DATA = {
       "source": "www.ebn.co.kr",
       "subsidiary": "DB캐피탈",
       "publishedAt": "2026-11-27T09:08:00+09:00"
-    },
-    {
-      "id": "DB증권-6a9135",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈, 임원 승진 인사 단행",
-      "description": "DB자산운용과 DB증권, DB캐피탈 등 DB그룹 주요 금융계열사가 내달 1일자로 총 5명 규모의 임원 승진 인사를 실시했다. 박용명 DB자산운용 신탁대표 사장 승진…DB증권 이동규 상무 발탁 27일 DB금융계열사에 따르면...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88536",
-      "source": "www.pointe.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-11-27T09:06:00+09:00"
-    },
-    {
-      "id": "DB자산운용-6a9135",
-      "title": "[인사] DB자산운용·DB증권·DB캐피탈, 임원 승진 인사 단행",
-      "description": "DB자산운용과 DB증권, DB캐피탈 등 DB그룹 주요 금융계열사가 내달 1일자로 총 5명 규모의 임원 승진 인사를 실시했다. 박용명 DB자산운용 신탁대표 사장 승진…DB증권 이동규 상무 발탁 27일 DB금융계열사에 따르면...",
-      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88536",
-      "source": "www.pointe.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-11-27T09:06:00+09:00"
     },
     {
       "id": "DB캐피탈-6a9135",
