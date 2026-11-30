@@ -1,7 +1,1204 @@
-// 자동 생성 파일 — 2026-11-30
+// 자동 생성 파일 — 2026-12-01
 const NEWS_DATA = {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "articles": [
+    {
+      "id": "DB생명-74877e",
+      "title": "[BS모닝] 전문가 위촉부터 GA 협력까지…생보업계, 소비자보호 강화",
+      "description": "DB생명 역시 보험GA협회 및 14개 제휴 GA 소비자보호 담당자를 초청해 ‘금융소비자보호 GA 동행 간담회’를 개최했다. 2022년부터 이어져 온 이 간담회는 올해 추진한 소비자보호 협업 성과를 점검하고 향후 발전 방향을...",
+      "url": "http://www.segyebiz.com/newsView/20261130517436?OutUrl=naver",
+      "source": "www.segyebiz.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T07:02:00+09:00"
+    },
+    {
+      "id": "DB증권-5acbad",
+      "title": "[낙인점검-현대차증권] ①끝나지 않은 PF 부담...장기 저평가의 굴레",
+      "description": "■ PBR 0.31배로 증권사 최하위…부동산 PF 여파로 ROE 하락 이달 1일 한국거래소가 발표한 장기 저PBR 기업 151곳에 포함된 증권사는 현대차증권과 DB증권 두 곳이다. 이 중 현대차증권의 주가순자산비율(PBR)은 0.31배로...",
+      "url": "https://theviewers.co.kr/View.aspx?No=4334781",
+      "source": "theviewers.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T07:02:00+09:00"
+    },
+    {
+      "id": "DB증권-bc4f1b",
+      "title": "[더벨][IR큐더스 IPO] 예비심사 청구 5개월 만에 철회…FI 회수 난항",
+      "description": "화천기공과 키움증권, 한국투자 계열 펀드, DB증권, 유경인베스트먼트 등 투자자 9곳이 참여했으며 이들의 지분율은 총 14.29%다. 최초 투자에 참여한 기관들의 경우 투자한 지 이미 5년이 넘었다. FI들은 올해 6월...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271504080960104160",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T07:02:00+09:00"
+    },
+    {
+      "id": "DB저축은행-72e3d5",
+      "title": "[더벨]DB하이텍, 공정개발센터 신설 '최용건 부사장 주축'",
+      "description": "앞서 DB하이텍은 DB저축은행이 보유한 토지와 건물을 취득하면서 추론용 엣지 AI 데이터센터 건설을 예고했다. 이미 학습된 AI 모델을 기반으로 고객에게 실시간 서비스를 제공하는 시설이다. DB하이텍은 자사와...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301057076640107133",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T07:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-72e3d5",
+      "title": "[더벨]DB하이텍, 공정개발센터 신설 '최용건 부사장 주축'",
+      "description": "DB하이텍이 반도체 공정 고도화에 박차를 가한다. 인공지능(AI) 데이터센터, 전기차 등 주요 공략 시장의 성능 향상 요구에 대응하는 차원이다. 이를 위해 공정개발센터를 설립했다. DB그룹은 30일 임원인사를...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301057076640107133",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T07:02:00+09:00"
+    },
+    {
+      "id": "DB증권-651af0",
+      "title": "[두 개의 NCR] 삼성증권 '배당 50%' 공약, 28년 IMA 자본요건에 발목",
+      "description": "2027~2028년 배당 전망을 내놓은 5개 증권사(KB·DB증권 제외) 중 50% 도달을 반영한 곳은 iM증권(50.1%) 한 곳뿐이었다. 이마저도 2028년 순이익이 1조330억원으로 급감한다는 전망에 기반한 수치다. 이익이 정체...",
+      "url": "https://n.news.naver.com/mnews/article/293/0000094056?sid=101",
+      "source": "www.bloter.net",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T07:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3aef6d",
+      "title": "[글로벌 성적표] DB손보, '베트남 삼각편대' DBV 매출 2배 증가",
+      "description": "삼성화재, DB손해보험, 한화생명, 한화손해보험, 신한라이프 등 5개 주요 보험사의 올해 3분기 해외사업 실적과 전망을 총 5회에 걸쳐 살펴본다.  DB손해보험의 베트남 시장 공략 '삼각편대'를 구성한 DBV(DBV...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314465",
+      "source": "www.fetv.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T06:00:00+09:00"
+    },
+    {
+      "id": "DB증권-cfe134",
+      "title": "DB증권 30일 8990원 마감…전일보다 6.64% 상승",
+      "description": "DB증권(016610)은 30일 유가증권시장에서 전 거래일보다 560원(6.64%) 오른 8990원에 거래를 마쳤다. 한국거래소 기업공시채널 KIND의 종목 시세에 따르면 이날 장중 고가는 8990원, 저가는 8600원이었다....",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=414237",
+      "source": "www.vegannews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T05:22:00+09:00"
+    },
+    {
+      "id": "DB하이텍-95b468",
+      "title": "[종목 브리핑] DB하이텍 7만5000원 마감…6.23% 상승",
+      "description": "DB하이텍(000990) 주가는 30일 유가증권시장에서 전 거래일보다 4400원(6.23%) 오른 7만5000원에 거래를 마쳤다. 한국거래소 기업공시채널 KIND의 시세 자료에서 이날 장중 고가도 7만5000원으로 확인됐다....",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=414206",
+      "source": "www.vegannews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T04:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0cc9dd",
+      "title": "보험사 CEO 11명 임기 만료…연말·내년 초 인사태풍",
+      "description": "반면 내년 3월 정기 주주총회를 전후해 임기가 만료되는 삼성생명, 삼성화재, 교보생명, DB손해보험 4곳은 상대적으로 '경영 안정'에 무게추가 기우는 분위기다. 삼성금융은 최근 인사에서 홍원학 삼성생명 대표와...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328065",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T04:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ead181",
+      "title": "[인사] DB그룹 外",
+      "description": "◆DB그룹 ◆DB ▶상무 강종호 ◆DB하이텍 ▶부사장 최용건 ▶상무 정주환 ◆DB글로벌칩 ▶상무 김대봉 ◆DB월드 ▶상무 김종호 ◆롯데카드 ▶부사장 최재웅 정동훈 ▶전무 조계원 ▶상무 이승목 고영현 공성식 윤홍민...",
+      "url": "https://n.news.naver.com/mnews/article/025/0003569066?sid=102",
+      "source": "www.joongang.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T00:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-f4bf6b",
+      "title": "[11월30일 인사종합] 지식재산처 외",
+      "description": "강종호 [DB하이텍] ◇ 부사장 승진 △ 공정개발센터장 최용건 ◇ 상무 신규 선임 △ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 △ Nebula AI 사업담당 김대봉 [DB월드] ◇ 상무 신규 선임 △ 리츠추진팀장...",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062008?sid=102",
+      "source": "www.dt.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T21:33:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cb1d17",
+      "title": "[공시] 12월 1일, 코스피 상장사 56개 종목 자사주 매수 신청",
+      "description": "종목) △DB하이텍(000990) 매수 30,000주, 장중 △BYC(001460) 매수 300주, 장중 △BYC우(001465) 매수 1,000주, 장중 △아세아(002030) 매수 500주, 장중 △보락(002760) 매수 20,000주, 장중 △SNT다이내믹스(003570)...",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=731420",
+      "source": "www.newstnt.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T20:40:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7fa882",
+      "title": "[인사] DB그룹",
+      "description": "◇DB ▲상무 강종호(그룹 홍보실장) ◇DB하이텍 <승진> ▲부사장 최용건(공정개발센터장) <신규 선임> ▲상무 정주환(기술개발실 개발3팀장) ◇DB글로벌칩 <신규 선임> ▲상무 김대봉(Nebula AI 사업담당) ◇DB월드...",
+      "url": "http://www.econonews.co.kr/news/articleView.html?idxno=447937",
+      "source": "www.econonews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T20:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8dcb7b",
+      "title": "12월1일 인사",
+      "description": "강종호 DB하이텍 ◇부사장 <승진> △공정개발센터장 최용건 ◇상무 <선임> △기술개발실 개발3팀장 정주환 DB글로벌칩 ◇상무 <선임> △Nebula AI 사업담당 김대봉 DB월드 ◇상무 <선임> △리츠추진팀장 겸 마케팅전략팀장...",
+      "url": "https://n.news.naver.com/mnews/article/028/0002834674?sid=102",
+      "source": "www.hani.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T18:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0afc2c",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329110",
+      "source": "www.thepublic.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T18:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0b1538",
+      "title": "[인사] ㈜효성 ; 효성티앤씨 ; 효성화학 등",
+      "description": "강종호 ◈DB하이텍◎승진<부사장>▷공정개발센터장 최용건◎신규 선임<상무>▷기술개발실 개발3팀장 정주환 ◈DB글로벌칩◎신규 선임<상무>▷Nebula AI 사업담당 김대봉 ◈DB월드◎신규 선임<상무>▷리츠추진팀장 겸...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005360107?sid=102",
+      "source": "www.hankyung.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T18:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b533c0",
+      "title": "[인사] DB그룹",
+      "description": "◆DB그룹 ▷상무 △홍보실장 강종호 ◆DB하이텍 <승진> ▷부사장 △공정개발센터장 최용건 <신규 선임> ▷상무 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 <신규 선임> ▷상무 △Nebula AI 사업담당 김대봉...",
+      "url": "https://www.ngetnews.com/news/articleView.html?idxno=556419",
+      "source": "www.ngetnews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:54:00+09:00"
+    },
+    {
+      "id": "DB증권-327946",
+      "title": "외인 매수에 증안펀드 효과…“젠슨 황 청문회는 변수”",
+      "description": "이병건 DB증권 리서치센터장은 “증안펀드가 시장 심리를 돌리는 데 도움이 되겠지만 시장의 방향을 바꾸는 핵심 요인으로 보기는 어려우며 (증시 반등은) 과매도에 따른 되돌림일 영향이 크다”며 “외국계 투자...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004687772?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T17:52:00+09:00"
+    },
+    {
+      "id": "DB생명-619d01",
+      "title": "[보험사 풍향계] 현대해상, ‘사람 살리는 금융’ 캠페인 참여 外",
+      "description": "◇ DB생명, GA업계와 소비자보호 발전 논의 DB생명이 한국보험대리점협회(보험GA협회)와 제휴 GA 14곳의 소비자보호 담당자들을 초청, 올해 성과를 공유하고 향후 발전 방향을 논의했다. DB생명은 올해 업계 최초로 'GA 민원...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261130021176746",
+      "source": "www.ekn.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T17:44:00+09:00"
+    },
+    {
+      "id": "DB증권-4c9170",
+      "title": "코스피 6.2% 급등…4거래일 만에 '5천선' 탈환",
+      "description": "DB증권(6.6%), 한화투자증권(5.5%), SK증권(5.0%)도 강세를 보였다. 직전 거래일에 미래에셋증권이 15.9%, 키움증권과 한국금융지주가 각각 14.2%, 13.5% 오른 데 이어 이날도 상승세를 이어갔다. 한국거래소(KRX)가 전날...",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55339",
+      "source": "www.koreareport.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T17:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5417f0",
+      "title": "[업앤다운]보험 14종목 상승…DB손보 상승 전환",
+      "description": "직전 거래일 주요 10종목 중 유일하게 2.55% 하락했던 DB손해보험은 2900원(1.80%) 오른 16만2600원에 거래를 마치며 상승으로 전환했다. 한화손해보험은 100원(1.64%) 오른 6180원이었다. 흥국화재는 15원(0.51%) 상승한...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838386",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T17:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0e80df",
+      "title": "[인사] 효성그룹 / DB그룹 / 롯데카드 등",
+      "description": "강종호 ◆DB하이텍 ◇부사장 △공정개발센터장 최용건 ◇상무 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 ◇상무 △Nebula AI 사업담당 김대봉 ◆DB월드 ◇상무 △리츠추진팀장 겸 마케팅전략팀장 김종호 ■롯데카드...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005771113?sid=102",
+      "source": "www.mk.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ba0fe5",
+      "title": "\"K반도체, 생존 골든타임 1~3년 남아\"…中 기술 발전에 위기감",
+      "description": "8인치에선 DB하이텍, SK키파운드리 등이 고군분투하고 있지만, 장비 수급이 원활하지 않은 틈을 타 화홍반도체 등 중국 업체가 시장을 잠식했다. 실제로 중국은 미국 제재가 첨단 공정에 집중된 틈을 타 8인치 라인에서...",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=758880",
+      "source": "www.econovill.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:26:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4f2965",
+      "title": "5명 중 3명이 반도체·AI 기술통…DB그룹, '비금융 삼각편대' 힘 실은 핀...",
+      "description": "30일 DB그룹은 DB, DB하이텍, DB글로벌칩, DB월드 등 4개 계열사에서 부사장 승진 1명과 상무 신규 선임 4명 등 총 5명의 임원인사를 발표했다. 반도체 공정개발, AI 사업, 리츠 추진, 그룹 홍보 등 핵심 분야 리더를 전진...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304089",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-f6db4f",
+      "title": "[인사] 효성그룹 외",
+      "description": "강종호 ◇DB하이텍 <부사장 승진> △공정개발센터장 최용건 <상무 신규 선임> △기술개발실 개발3팀장 정주환 ◇DB글로벌칩 <상무 신규 선임> △Nebula AI 사업담당 김대봉 ◇DB월드 <상무 신규 선임> △리츠추진팀장 겸...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004687740?sid=102",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:09:00+09:00"
+    },
+    {
+      "id": "DB하이텍-740075",
+      "title": "오늘의 인사 종합",
+      "description": "강종호 [DB하이텍] ◇부사장 승진 △공정개발센터장 최용건 ◇상무 신규 선임 △기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇상무 신규 선임 △Nebula AI 사업담당 김대봉 [DB월드] ◇상무 신규 선임 △리츠추진팀장 겸...",
+      "url": "https://n.news.naver.com/mnews/article/018/0006417734?sid=102",
+      "source": "www.edaily.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:08:00+09:00"
+    },
+    {
+      "id": "DB손해보험-26ebda",
+      "title": "사이먼글로벌그룹, 이창수 전 DB손보 부사장 영입…한국사업 강화",
+      "description": "사이먼글로벌그룹(SG그룹)이 한국 기업보험 사업을 강화하기 위해 이창수 전 DB손해보험 부사장을 영입했다. 이 신임 사장은 다음달 1일 사이먼글로벌보험중개(SGIS) 대표이사 사장으로 취임한다. 1967년생인 이 신임...",
+      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=6016",
+      "source": "www.newsmap.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T17:04:00+09:00"
+    },
+    {
+      "id": "DB생명-1a6263",
+      "title": "DB생명, 제휴 법인보험대리점 14곳과 '금융소비자보호 간담회' 열어",
+      "description": "제휴GA는 DB생명과 계약을 맺고 DB생명의 보험상품을 판매하는 GA를 말한다. 이 간담회는 한 해 동안 추진한 소비자보호 협업 성과를 공유하고 향후 발전 방향을 논의하는 행사로 2022년부터 열렸다. DB생명은 올 한...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453291",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T17:02:00+09:00"
+    },
+    {
+      "id": "DB증권-8179c6",
+      "title": "금투협, 대학생 금융상품 포트폴리오 대회…동아대 최우수상",
+      "description": "심사위원장을 맡은 허성준 DB증권 본부장은 \"이번 대회는 공정하고 객관적인 심사를 통해 참가 학생들이 자신만의 투자전략을 수립하고 이를 검증하며 성장할 수 있는 의미 있는 기회였다\"며 \"앞으로도 학생들이...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003161099?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T17:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-c7a925",
+      "title": "[인사종합·30일] 농림축산식품부·충북도·연합뉴스TV",
+      "description": "강종호 ■ DB하이텍   ◇ 부사장 승진 ▲공정개발센터장 최용건 ◇ 상무 신규 선임 ▲기술개발실 개발3팀장 정주환 ■ DB글로벌칩   ◇ 상무 신규 선임 ▲Nebula AI 사업담당 김대봉 ■ DB월드  ◇ 상무 신규 선임...",
+      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248022",
+      "source": "www.safetimes.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T17:00:00+09:00"
+    },
+    {
+      "id": "DB생명-23459c",
+      "title": "[오늘의 보험] 삼성생명·현대해상·KB손해보험·DB생명",
+      "description": "KB손해보험은 업계 최초로 가족이 드론을 조종하다 발생한 사고부터 에어쇼·드론경기 중 발생한 사고까지 보장하는 신규 특약을 탑재한 'KB드론배상책임보험'을 개정 출시했으며, DB생명은 지난 26일 보험GA협회 및 제휴...",
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46716",
+      "source": "www.financialreview.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T16:58:00+09:00"
+    },
+    {
+      "id": "DB증권-e33719",
+      "title": "코스피, 증안펀드 기대 6%대 급등 5200 회복···삼전·닉스 7~12%↑",
+      "description": "미래에셋증권은 전 거래일보다 7.78% 오른 2만4950원에 거래를 마쳤으며, 한국금융지주(11.89%), 키움증권(9.01%), 삼성증권(8.57%), DB증권(6.64%), 한화투자증권(5.46%), SK증권(4.99%) 등도 상승했다. 특히 삼성증권은 2030년...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644372",
+      "source": "www.seoulfn.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:50:00+09:00"
+    },
+    {
+      "id": "DB증권-cc7e24",
+      "title": "[Invest]부산EP, 넥스플렉스 계약금 납입 완료…잔여 대금 조달은 유동적",
+      "description": "후속 에쿼티 모집 상황에 따라 MBK가 재출자 규모를 더 늘리는 방안도 거론된다.당초 부산EP는 신한투자증권·다올투자증권·DB증권이 주선하는 선순위 인수금융에 신한투자증권과 어펄마캐피탈의 중순위 메자닌...",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080169.html",
+      "source": "www.investchosun.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:48:00+09:00"
+    },
+    {
+      "id": "DB증권-0b6ec4",
+      "title": "금투협, 대학생 금융상품 포트폴리오 경진대회…동아대 최우수상",
+      "description": "심사위원장을 맡은 허성준 DB증권 본부장은 \"학생들이 금융전문가로 나아갈 수 있도록 실무 경험을 쌓고 전문 역량을 키울 수 있는 기회가 늘어나기를 기대한다\"고 말했다.",
+      "url": "https://n.news.naver.com/mnews/article/003/0014354221?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:47:00+09:00"
+    },
+    {
+      "id": "DB생명-f06512",
+      "title": "DB생명, 제휴 보험대리점 14개사와 소비자보호 협업 점검",
+      "description": "DB생명이 보험 판매 현장의 불완전판매 예방과 민원 대응을 위해 법인보험대리점(GA)과 올해 협업 성과를 공유하고 향후 개선 방향을 논의했다. DB생명은 지난 26일 본점 DB금융센터에서 보험GA협회와 제휴 GA 14개사의...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065598527809491",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T16:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f92ffc",
+      "title": "[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 폭등… 효성중공업...",
+      "description": "삼성생명과 삼성화재, DB손해보험도 강세를 보였다. 금리와 대출 성장, 자산건전성, 보험 손해율, 증시 거래대금 및 주주환원 정책이 금융업종의 주요 투자 변수다. 바이오·제약 분야에서는 알테오젠과 한미약품...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509676",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T16:40:00+09:00"
+    },
+    {
+      "id": "DB증권-be0bb1",
+      "title": "12월 증시, 산타랠리보다 긴축 경계…AI 투자 '수익성 검증' 본격화",
+      "description": "28일 금융투자업계에 따르면 DB증권과 신한투자증권, 키움증권, 한화투자증권 등은 12월 월간 전망 보고서를 통해 연준의 통화정책과 AI 투자 수익성을 연말 증시의 주요 변수로 제시했다. DB증권은 12월...",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733297",
+      "source": "www.ebn.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:39:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b25b31",
+      "title": "주주환원 기대에 금융·지주사 관심…SK스퀘어 기업가치 재평가",
+      "description": "삼성화재와 DB손해보험은 보험 손익과 투자 수익, 자본 적정성이 주주환원 여력을 좌우한다. 서울보증보험과 NICE평가정보도 금융·보증 및 신용정보 사업의 안정적인 수익 기반과 자본 효율성이 관심 요인이다. 금융주의...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509674",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T16:36:00+09:00"
+    },
+    {
+      "id": "DB증권-b77c12",
+      "title": "증시안정펀드 가동 기대에 뛴 증권주, 고배당·성장매력에 반등세 이어...",
+      "description": "키움증권(9.01%) 삼성증권(8.57%) 미래에셋증권(7.78%) DB증권(6.64%) 한국금융지주(6.57%) 한화투자증권(5.46%) 등 주요 증권주 주가가 큰 폭으로 오르며 지수 상승을 이끌었다. 직전 거래일인 27일에도 KRX증권지수는 11.43...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453271",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:36:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b25b31",
+      "title": "주주환원 기대에 금융·지주사 관심…SK스퀘어 기업가치 재평가",
+      "description": "DB하이텍은 파운드리 업황과 수익성 회복 여부가 실적을 좌우하는 만큼 밸류업 정책과 본업의 경쟁력을 함께 살펴야 한다. AI 서버와 데이터센터 투자 확대 기대는 이수페타시스의 상승 배경으로 꼽힌다. 이수페타시스는...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509674",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T16:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-70721e",
+      "title": "사이먼글로벌그룹, 이창수 전 DB손보 부사장 영입…한국 사업 강화",
+      "description": "사이먼글로벌그룹(SG그룹)이 한국 기업보험 사업을 강화하기 위해 이창수 전 DB손해보험 부사장을 영입했다. 이 신임 사장은 오는 12월 1일 사이먼글로벌보험중개(SGIS) 대표이사 사장으로 취임할 예정이다. 1967년생인...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208278?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T16:14:00+09:00"
+    },
+    {
+      "id": "DB증권-479a29",
+      "title": "[특징주] 증안펀드 확대 기대에 증권주 이틀째 강세…한국금융지주 12%↑",
+      "description": "이밖에 DB증권은 6.64%, 한화투자증권은 5.46%, SK증권은 4.99% 상승하는 등 주요 증권주가 일제히 강세를 나타냈다. 증권주 상승세는 지난 27일에 이어 이틀째 이어졌다. 앞서 미래에셋증권은 전 거래일 15.87% 급등했고...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9025",
+      "source": "www.moneystorm.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:04:00+09:00"
+    },
+    {
+      "id": "DB증권-9b584e",
+      "title": "증안펀드 확대 기대감에 증권주 이틀째 강세...2거래일간 20% 넘게 급등",
+      "description": "DB증권(6.64%), 한화투자증권(5.46%), SK증권(4.99%) 등도 강세를 보였다. 전장에서 미래에셋증권이 15.87%, 키움증권과 한국금융지주가 각각 14.22%, 13.49% 급등한 가운데 주요 증권주는 이날까지 2거래일 급등하며 상승폭이 20%를...",
+      "url": "http://www.beyondpost.co.kr/view.php?ud=202611301553094062aaae0046f_30",
+      "source": "www.beyondpost.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T16:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-aec7cf",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=363454",
+      "source": "www.biztribune.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e63623",
+      "title": "사이먼글로벌그룹, 이창수 전 DB손보 부사장 영입…12월 1일 공식 취임",
+      "description": "사이먼글로벌그룹(SG그룹)이 대표이사 사장으로 이창수 전 DB손해보험 부사장을 영입했다고 30일 밝혔다. 이 신임 사장은 오는 12월 1일 공식 취임한다. 1967년생인 이 신임 사장은 고려대 경제학과를 졸업하고 1991년...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005359956?sid=101",
+      "source": "www.hankyung.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T15:50:00+09:00"
+    },
+    {
+      "id": "DB하이텍-418413",
+      "title": "[인사]DB그룹",
+      "description": "♢DB ♦︎상무 ▲그룹 홍보실장 강종호 ♢DB하이텍 <승진> ♦︎부사장 ▲공정개발센터장 최용건 <선임> ♦︎상무 ▲기술개발실 개발3팀장 정주환 ♢DB글로벌칩 <선임> ♦︎상무 ▲Nebula AI 사업담당 김대봉...",
+      "url": "http://www.press9.kr/news/articleView.html?idxno=87282",
+      "source": "www.press9.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:50:00+09:00"
+    },
+    {
+      "id": "DB증권-2b51c2",
+      "title": "[특징주] 증안펀드 확대 논의에 증시 반등 기대?…증권주 이틀째 강세(...",
+      "description": "DB증권(6.64%), 한화투자증권(5.46%), SK증권(4.99%) 등도 강세를 보였다. 전장에서 미래에셋증권이 15.87%, 키움증권과 한국금융지주가 각각 14.22%, 13.49% 급등한 가운데 주요 증권주는 이날까지 2거래일 연속 상승세를 보였다....",
+      "url": "https://n.news.naver.com/mnews/article/001/0016471967?sid=101",
+      "source": "www.yna.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T15:47:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cb2355",
+      "title": "[인사] DB그룹",
+      "description": "◇상무 신규 선임 ▲강종호 그룹 홍보실장 [DB하이텍] ◇부사장 승진 ▲최용건 공정개발센터장 ◇상무 신규 선임 ▲정주환 기술개발실 개발3팀장 [DB글로벌칩] ◇상무 신규 선임 ▲김대봉 NebulaAI 사업담당 [DB월드]...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208269?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:42:00+09:00"
+    },
+    {
+      "id": "DB하이텍-79515a",
+      "title": "DB하이텍, '넥스트 8인치' 밑그림…공정·AI 전문가 전면에",
+      "description": "DB하이텍이 8인치 파운드리 호황을 이어갈 적임자로 기술 전문가들을 낙점했다. 주력인 파운드리 사업에서는 공정개발 인력을 중용하고 팹리스 자회사인 DB글로벌칩에도 AI(인공지능) 신사업을 책임질 임원을...",
+      "url": "https://n.news.naver.com/mnews/article/293/0000094027?sid=101",
+      "source": "www.bloter.net",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:41:00+09:00"
+    },
+    {
+      "id": "DB하이텍-1f5dc4",
+      "title": "[인사] DB그룹",
+      "description": "〈신규 선임〉 ◇상무 신규 ▲그룹 홍보실장 강종호 [DB하이텍] 〈승진〉 ◇부사장 ▲공정개발센터장 최용건 〈신규 선임〉 ◇상무 ▲기술개발실 개발3팀장 정주환 [DB글로벌칩] 〈신규 선임〉 ◇상무 ▲ Nebula AI...",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5060372",
+      "source": "www.newsinside.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1f3bf6",
+      "title": "국경 넘는 M&A 늘자…몸집 키우는 K로펌",
+      "description": "‘삼성화재의 영국 캐노피우스 인수, 삼성바이오로직스의 스위스 폴리펩타이드 인수, DB손해보험의 미국 포테그라 인수, 네이버의 스페인 왈라팝 인수, 삼양사의 일본 소다아로마틱 인수….’ 올해 인수가 추진되거나...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005359937?sid=101",
+      "source": "www.hankyung.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T15:32:00+09:00"
+    },
+    {
+      "id": "DB증권-e6e1e2",
+      "title": "삼성증권, 사업 다각화·주주환원 강화로 기업가치 높인다",
+      "description": "키움증권은 지난 6월, 주주환원율 30% 이상 유지와 2028년 이내 감액배당 추진 등을 담은 계획을 발표했다. DB증권도 지난 3월, 기업가치 제고 계획을 공시하며 향후 3년간 주주환원율 40% 이상을 목표로 제시한 바 있다.",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212272",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T15:28:00+09:00"
+    },
+    {
+      "id": "DB하이텍-c76e42",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509626",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-2dd83e",
+      "title": "[인사] DB그룹",
+      "description": "◇ DB ▲ 상무 강종호(그룹 홍보실장) ◇ DB하이텍 ▲ 부사장 최용건(공정개발센터장) ▲ 상무 정주환(기술개발실 개발3팀장) ◇ DB글로벌칩 ▲ 상무 김대봉(Nebula AI 사업담당) ◇ DB월드 ▲ 상무 김종호...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003161025?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:18:00+09:00"
+    },
+    {
+      "id": "DB하이텍-1eaafb",
+      "title": "[인사] 11월 30일",
+      "description": "홍보실장) [DB하이텍] △상무 정주환(기술개발실 개발3팀장) [DB글로벌칩] △상무 김대봉(Nebula AI 사업담당) [DB월드] △상무 김종호 (리츠추진팀장 겸 마케팅전략팀장) ◇승진 [DB하이텍] △부사장 최용건(공정개발센터장)...",
+      "url": "http://www.metroseoul.co.kr/article/20261130500459",
+      "source": "www.metroseoul.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T15:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-92ad71",
+      "title": "[인사] DB그룹",
+      "description": "◇신규 선임 ▲상무 강종호(그룹 홍보실장) [DB하이텍] ▲상무 정주환(기술개발실 개발3팀장) [DB글로벌칩] ▲상무 김대봉(Nebula AI 사업담당) [DB월드] ▲상무 김종호 (리츠추진팀장 겸 마케팅전략팀장) ◇승진...",
+      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102526",
+      "source": "www.sisacast.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T14:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-fe44ac",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123312",
+      "source": "www.newsdream.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T14:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-78f9ca",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.meconomynews.com/news/articleView.html?idxno=204303",
+      "source": "www.meconomynews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T14:22:00+09:00"
+    },
+    {
+      "id": "DB생명-7a13b8",
+      "title": "삼성증권, 2030년 주주환원율 50% 목표…신한은행, 기업형 퇴직연금 수수...",
+      "description": "DB생명, 제휴 보험대리점과 금융소비자보호 간담회 DB생명은 지난 26일 서울 강남구 DB금융센터에서 보험대리점협회와 제휴 법인보험대리점(GA) 14개사 소비자보호 담당자가 참석한 가운데 '금융소비자보호 GA 동행...",
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206524",
+      "source": "www.sisaon.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T14:08:00+09:00"
+    },
+    {
+      "id": "DB하이텍-a3c65c",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 △그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 △공정개발센터장 최용건 ◇ 상무 신규 선임 △기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 △Nebula AI 사업담당 김대봉...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430377",
+      "source": "daily.hankooki.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-040a28",
+      "title": "LG이노텍 13% 급등에 키움증권도 '질풍노도'… 코리아 밸류업 종목에 무...",
+      "description": "삼성화재와 DB손해보험 역시 보험업의 안정적인 이익 창출력과 주주환원 정책이 투자 판단의 주요 요소로 꼽힌다. 전력 인프라 관련 종목에도 관심이 이어진다. 효성중공업과 HD현대일렉트릭, LS ELECTRIC은 글로벌...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509559",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T13:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-040a28",
+      "title": "LG이노텍 13% 급등에 키움증권도 '질풍노도'… 코리아 밸류업 종목에 무...",
+      "description": "반도체 분야에서는 SK하이닉스와 삼성전자를 비롯해 DB하이텍, 동진쎄미켐, 피에스케이, 주성엔지니어링, 파크시스템스, 코미코, 티씨케이, 한미반도체, 리노공업, 넥스틴, HPSP, 솔브레인, 한솔케미칼 등이 관련 종목으로...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509559",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ed37d0",
+      "title": "[인사] DB그룹",
+      "description": "●DB ◇상무 신규 선임 △강종호 그룹 홍보실장 ●DB하이텍 ◇부사장 승진 △최용건 공정개발센터장 ◇상무 신규 선임 △정주환 기술개발실 개발3팀장 ●DB글로벌칩 ◇상무 신규 선임 △김대봉 Nebula AI 사업담당...",
+      "url": "https://n.news.naver.com/mnews/article/018/0006417567?sid=101",
+      "source": "www.edaily.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3dcfbf",
+      "title": "SK쉴더스, 보험사 이어 로펌과 맞손...해킹 사고 대응 범위 확대",
+      "description": "SK쉴더스는 지난달 21일에도 이노비즈협회, DB손해보험과 중소기업의 사이버보안 역량 강화를 위한 업무협약을 체결했다. SK쉴더스가 이노비즈협회 회원사 7800여곳을 대상으로 보안 컨설팅과 MDR 서비스를 제공하고...",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=157910",
+      "source": "www.techm.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T13:48:00+09:00"
+    },
+    {
+      "id": "DB생명-79fd9e",
+      "title": "DB생명, '2026년 금융소비자보호 GA 동행 간담회' 개최",
+      "description": "DB생명이 제휴 법인보험대리점(GA)과 머리를 맞대고 올해 소비자보호 협업 성과를 점검하는 한편 내년 내부통제 강화 방안을 모색했다. DB생명은 지난 26일 본점 DB금융센터에서 보험GA협회 및 제휴 GA 14개사 소비자보호...",
+      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5988",
+      "source": "www.newsmap.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T13:48:00+09:00"
+    },
+    {
+      "id": "DB증권-495aab",
+      "title": "\"저PBR 지주사도 다시 보자\"… HD현대·POSCO홀딩스 밸류업 기대감 부각",
+      "description": "미래에셋증권과 DB증권, 유안타증권도 관련 종목군에 포함된다. 증시 거래 활성화에 따른 수익 개선 기대와 함께 자본정책 변화가 주가에 영향을 미칠 수 있는 분야다. 반도체와 정보기술 분야에서는 SK하이닉스와 ISC...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509557",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T13:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-495aab",
+      "title": "\"저PBR 지주사도 다시 보자\"… HD현대·POSCO홀딩스 밸류업 기대감 부각",
+      "description": "반도체와 정보기술 분야에서는 SK하이닉스와 ISC, DB하이텍, LG전자, LG디스플레이, 이녹스첨단소재, 에프앤가이드, 드림텍, 파트론 등이 관련주로 거론된다. SK하이닉스는 인공지능(AI) 반도체와 고대역폭메모리(HBM) 시장...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509557",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-946cd8",
+      "title": "[인사] DB그룹",
+      "description": "■ DB그룹 ▶DB <신규선임> ▷상무 강종호 ▶DB하이텍 <승진> ▷부사장 최용건 <신규선임> ▷상무 정주환 ▶DB글로벌칩 <신규선임> ▷상무 김대봉 ▶DB월드 <신규선임> ▷상무 김종호",
+      "url": "https://n.news.naver.com/mnews/article/016/0002730428?sid=101",
+      "source": "biz.heraldcorp.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0367ee",
+      "title": "[인사] DB 임원인사",
+      "description": "포쓰저널 박소연 기자 ■ DB ◇ 신규 선임 - 상 무 강 종 호 (그룹 홍보실장) ■ DB하이텍 ◇ 승 진 - 부 사 장 최 용 건 (공정개발센터장) ◇ 신규 선임 - 상 무 정 주 환 (기술개발실 개발3팀장) ■ DB글로벌칩 ◇ 신규...",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2122993",
+      "source": "www.4th.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e8e76d",
+      "title": "“만원짜리 계약하고 울었다”…‘보험왕 29차례’ 쥬얼리 출신 조민아...",
+      "description": "만나도 못 알아보는 경우가 많아요” 최근 김포의 한 카페에서 만난 조민아(42)는 본명인 조하랑으로 DB손해보험 김포청라사업단 김포TC지점 팀장을 맡고 있다. 보험설계사로 일한 지 4년 가까이 된 지금도 하루에 수백 통씩...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770860?sid=101",
+      "source": "www.mk.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T13:36:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4362c6",
+      "title": "[인사] DB그룹",
+      "description": "◆DB ◇상무 신규 선임 △그룹 홍보실장 강종호 ◆DB하이텍 ◇부사장 승진 △공정개발센터장 최용건 ◇상무 신규 선임 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 ◇상무 신규 선임 △Nebula AI 사업담당 김대봉...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003491361?sid=102",
+      "source": "www.etnews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-38fe92",
+      "title": "HL만도·세코닉스 '부르릉'…차량 전장화가 다시 띄운 스마트카주",
+      "description": "차량용 반도체와 전자제어 분야에서는 DB하이텍과 아이에이가 관련 종목으로 꼽힌다. DB하이텍은 차량용 반도체 생산 기반을 갖춘 파운드리 기업으로 자동차 전장화에 따른 반도체 수요 확대와 연관된다. 아이에이는...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509548",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:28:00+09:00"
+    },
+    {
+      "id": "DB하이텍-58d984",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=8992",
+      "source": "www.moneystorm.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:24:00+09:00"
+    },
+    {
+      "id": "DB하이텍-d4610f",
+      "title": "[인사] DB그룹",
+      "description": "[DB] ◇상무 신규 선임 ▲그룹 홍보실장 강종호 [DB하이텍] ◇부사장 승진 ▲공정개발센터장 최용건 ◇상무 신규 선임 ▲기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇상무 신규 선임 ▲Nebula AI 사업담당 김대봉...",
+      "url": "https://www.jasm.co.kr/news/view/326889/?sc=Naver",
+      "source": "www.jasm.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:22:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ff52f7",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=142081",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:14:00+09:00"
+    },
+    {
+      "id": "DB하이텍-d761ef",
+      "title": "<오늘의 인사>",
+      "description": "강종호  [DB하이텍] △부사장 승진 ▷공정개발센터장 최용건 △상무 신규 선임 ▷기술개발실 개발3팀장 정주환  [DB글로벌칩] △상무 신규 선임 ▷Nebula AI 사업담당 김대봉 [DB월드] △상무 신규 선임  ▷리츠추진팀장...",
+      "url": "https://www.ajunews.com/view/20261130130203838",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:08:00+09:00"
+    },
+    {
+      "id": "DB생명-924d0c",
+      "title": "DB생명, 제휴 GA와 소비자보호 협력…내부통제 방안 논의",
+      "description": "라이센스뉴스 = 이소라 기자 | DB생명이 법인보험대리점(GA)과 금융소비자보호 관련 활동을 공유하고 내년도 업무협력 방안을 논의했다. DB생명은 지난 26일 본점인 DB금융센터에서 보험GA협회와 제휴 GA 14개사의...",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212245",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T13:06:00+09:00"
+    },
+    {
+      "id": "DB하이텍-134f01",
+      "title": "[인사] DB그룹",
+      "description": "◆신규 선임 상무 강종호(그룹 홍보실장) [DB하이텍] ◆승 진 부사장 최용건(공정개발센터장) ◆신규 선임 상무 정주환(기술개발실 개발3팀장) [DB글로벌칩] ◆신규 선임 상무 김대봉(Nebula AI 사업담당) [DB월드]...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=218994",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T13:04:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7c7771",
+      "title": "[인사] DB그룹",
+      "description": "■ DB ◇ 신규 선임 ▷ 상무 강종호 (그룹 홍보실장) ■ DB하이텍 ◇ 승진 ▷ 부사장 최용건 (공정개발센터장) ◇ 신규 선임 ▷ 상무 정주환 (기술개발실 개발3팀장) ■ DB글로벌칩 ◇ 신규 선임 ▷ 상무 김대봉 (Nebula...",
+      "url": "https://www.news2day.co.kr/article/20261130500127",
+      "source": "www.news2day.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T12:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-9ea9cc",
+      "title": "[인사] 연합뉴스TV, 롯데카드, DB그룹 외",
+      "description": "강종호 ◆DB하이텍 ▷부사장 승진 △공정개발센터장 최용건 ▷상무 신규 선임 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 ▷상무 신규 선임 △Nebula AI 사업담당 김대봉 ◆DB월드 ▷상무 신규 선임 △리츠추진팀장 겸...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453241",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T12:06:00+09:00"
+    },
+    {
+      "id": "DB하이텍-425b82",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75791",
+      "source": "www.newswhoplus.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T12:06:00+09:00"
+    },
+    {
+      "id": "DB생명-b30c9b",
+      "title": "DB생명, 보험대리점과 '민원 핫라인' 구축…소비자보호 공동 대응 강화",
+      "description": "| 이코노미사이언스 박성현 기자 | DB생명이 법인보험대리점(GA)과 민원 핫라인을 구축하고 보험상품 판매부터 민원 대응까지 아우르는 금융소비자보호 협력체계를 강화하고 있다. 보험상품을 개발하는 보험사와 실제...",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141050",
+      "source": "www.e-science.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T12:02:00+09:00"
+    },
+    {
+      "id": "DB생명-9a5b1c",
+      "title": "DB생명, 제휴 GA와 소비자보호 협력 강화… '동행 간담회' 개최",
+      "description": "DB생명이 제휴 법인보험대리점(GA)과 소비자보호 협력 체계를 점검하고 내년 내부통제 강화 방안을 공유했다. DB생명은 지난 26일 서울 강남구 DB금융센터에서 한국보험대리점협회(보험GA협회)와 제휴 GA 14개사...",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94126",
+      "source": "www.insnews.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T12:00:00+09:00"
+    },
+    {
+      "id": "DB증권-fb1899",
+      "title": "금투협, 부울경 대학생 경진대회···동아대 최우수",
+      "description": "금번 대회 심사위원장을 맡은 허성준 DB증권 본부장은 \"이번 대회는 공정하고 객관적인 심사를 통해 참가 학생들이 자신만의 투자전략을 수립하고 이를 검증하며 성장할 수 있는 의미있는 기회였다\"며 \"앞으로도 학생들이...",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498602",
+      "source": "www.enewstoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T11:52:00+09:00"
+    },
+    {
+      "id": "DB증권-818b75",
+      "title": "증권주 주가, 양대지수 3%대 강세 속 '껑충'…키움증권 11%대 급등",
+      "description": "한국금융지주도 7.27% 상승한 15만3400원에 거래되고 있으며 DB증권과 NH투자증권은 각각 6.17%, 5.37% 상승했다. SK증권(+4.70%), 한화투자증권(+4.23%), 유진투자증권(+4.04%), 대신증권(+3.94%), 상상인증권(+3.57%) 등도...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631889",
+      "source": "www.cbci.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T11:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8f77cd",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 △ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 △ 공정개발센터장 최용건 ◇ 상무 신규 선임 △ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 △ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.mediapen.com/news/view/1141050",
+      "source": "www.mediapen.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:32:00+09:00"
+    },
+    {
+      "id": "DB증권-51fa60",
+      "title": "동아대 벽돌팀, '제8회 대학생 포트폴리오 경진대회 최우수상' 수상",
+      "description": "금번 대회 심사위원장을 맡은 허성준 DB증권 본부장은 \"이번 대회는 공정하고 객관적인 심사를 통해 참가 학생들이 자신만의 투자전략을 수립하고 이를 검증하며 성장할 수 있는 의미 있는 기회였다\"며 \"앞으로도...",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141282",
+      "source": "www.newslock.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T11:28:00+09:00"
+    },
+    {
+      "id": "DB증권-90c871",
+      "title": "한미약품 '에페' 초기 흥행몰이 성공⋯내년 초 '본게임' 돌입",
+      "description": "DB증권은 이달 초 보고서에서 \"수입의약품을 토종 의약품으로 대체할 수 있다는 점과 원료부터 완제품까지 평택 바이오플랜트에서 전량 자체 생산되는 만큼 안정적인 공급망을 갖췄기에 합리적인 가격 정책이...",
+      "url": "https://n.news.naver.com/mnews/article/031/0001079521?sid=101",
+      "source": "www.inews24.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T11:23:00+09:00"
+    },
+    {
+      "id": "DB증권-409aa7",
+      "title": "금융투자협회, 대학생 투자 경진대회...동아대 '벽돌팀' 최우수상",
+      "description": "심사위원장을 맡은 허성준 DB증권 본부장은 \"앞으로도 학생들이 금융전문가로 성장할 수 있도록 다양한 실전 경험과 역량 개발의 기회가 지속적으로 확대되기를 기대한다\"고 말했다.",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509512",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T11:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f40161",
+      "title": "[주목 e-보험] \"의무보험부터 고가 특수기체까지\" 드론 보험시장↑…'배...",
+      "description": "국내 드론 보험 시장은 삼성화재, 현대해상, DB손해보험, KB손해보험, 메리츠화재 등 주요 손해보험사와 농업 특화 NH농협손해보험이 표준약관 기반 상품 인수를 주도하는 구조로 형성돼 있다. 여기에 AIG와 처브(Chubb) 같은...",
+      "url": "https://www.economytalk.kr/news/articleView.html?idxno=425615",
+      "source": "www.economytalk.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T11:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-a5054f",
+      "title": "[인사] DB그룹 임원",
+      "description": "인사 ■ DB ◇ 신규 선임 - 상 무 ->강 종 호 (그룹 홍보실장) ■ DB하이텍 ◇ 승 진 - 부 사 장 ->최 용 건 (공정개발센터장) ◇ 신규 선임 - 상 무 ->정 주 환 (기술개발실 개발3팀장) ■ DB글로벌칩 ◇ 신규 선임 - 상 무...",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82138",
+      "source": "www.issuenbiz.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:18:00+09:00"
+    },
+    {
+      "id": "DB증권-a70348",
+      "title": "증안펀드 들어오면 거래량 늘어날까…기대감 타고 달리는 증권주",
+      "description": "미래에셋증권2우B는 9.75%, 삼성증권은 9.50%, 미래에셋증권은 9.07%, 한국금융지주는 7.27%, DB증권은 5.81%, NH투자증권은 5.79% 상승 중이다. 이밖에도 SK증권, 대신증권, 메리츠금융지주, 한국금융지주우, {한화증권}이 4...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005448220?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T11:15:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e1c5b8",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 △ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 △ 공정개발센터장 최용건 ◇ 상무 신규 선임 △ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 △ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=273566",
+      "source": "www.asiaa.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:14:00+09:00"
+    },
+    {
+      "id": "DB하이텍-56165f",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.socialvalue.kr/news/view/1065578879157694",
+      "source": "www.socialvalue.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:10:00+09:00"
+    },
+    {
+      "id": "DB하이텍-084799",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578731230405",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:10:00+09:00"
+    },
+    {
+      "id": "DB하이텍-efe110",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.newspim.com/news/view/20261130000616",
+      "source": "www.newspim.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:08:00+09:00"
+    },
+    {
+      "id": "DB생명-2a7230",
+      "title": "DB생명, GA와 소비자보호 협력 강화..불완전판매 예방·내부통제 고도화",
+      "description": "한국정경신문 정주희 기­자 zooey0805@gmail.com [한국정경신문=정주희 기자] DB생명이 법인보험대리점(GA)과의 협력 체계를 강화하며 보험 판매 현장의 소비자보호 역량 제고에 나섰다.DB생명(대표 박제광)은 지난 26일...",
+      "url": "https://kpenews.com/View.aspx?No=4335230",
+      "source": "kpenews.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-2ad2ab",
+      "title": "[인사] DB그룹",
+      "description": "◆DB<선임> ▷상무 △그룹 홍보실장 강종호◆DB하이텍<승진> ▷부사장 △공정개발센터장 최용건<선임> ▷상무 △기술개발실 개발3팀장 정주환◆DB글로벌칩<선임> ▷상무 △Nebula AI 사업담당 김대봉◆DB월드<선임...",
+      "url": "https://news.mtn.co.kr/article/2026113010582469092",
+      "source": "news.mtn.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T11:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-89c179",
+      "title": "글로벌 로펌에 맡겼던 해외 M&A…이젠 K로펌이 진두지휘",
+      "description": "\"해외로펌만 썼다가 비용 2배로...글로벌 로펌 출신들 국내 로펌에 다 있다\" \"삼성화재의 영국 캐노피우스 인수, 삼성바이오로직스의 스위스 폴리펩타이드 인수, DB손해보험의 미국 포테그라 인수, 네이버의 스페인...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005359804?sid=101",
+      "source": "www.hankyung.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T10:54:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e0bd62",
+      "title": "[인사] DB그룹",
+      "description": "◆DB ◇상무 선임 △그룹 홍보실장 강종호 ◆DB하이텍 ◇부사장 승진 △공정개발센터장 최용건 ◇상무 선임 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 ◇상무 선임 △Nebula AI 사업담당 김대봉 ◆DB월드 ◇상무...",
+      "url": "https://www.public25.com/news/articleView.html?idxno=59327",
+      "source": "www.public25.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:54:00+09:00"
+    },
+    {
+      "id": "DB증권-79d9b2",
+      "title": "[핫스톡] 증안펀드 가동 기대에 증권주 급등…키움證 12%↑",
+      "description": "한국금융지주(7.06%)와 DB증권(6.17%), 다우기술(5.98%), NH투자증권(5.79%)도 5% 넘게 상승했다. 대신증권은 4.64%, 한국금융지주우는 4.55%, SK증권은 4.19%, 메리츠금융지주는 4.16% 올랐다. 한화투자증권과 상상인증권도...",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102256",
+      "source": "www.newsian.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T10:52:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e8baa7",
+      "title": "[인사] DB그룹",
+      "description": "공공뉴스=이민경 기자 DB ◇상무 ▲강종호 그룹 홍보실장 DB하이텍 <승진> ◇부사장 ▲최용건 공정개발센터장 <신규 선임> ◇상무 ▲정주환 기술개발실 개발3팀장 DB글로벌칩 <신규 선임> ◇상무 ▲김대봉 Nebula AI...",
+      "url": "http://www.00news.co.kr/news/articleView.html?idxno=108445",
+      "source": "www.00news.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:52:00+09:00"
+    },
+    {
+      "id": "DB하이텍-82cf09",
+      "title": "[인사] DB그룹",
+      "description": "◇DB ▲강종호(그룹 홍보실장) ◇DB하이텍 <부사장 승진> ▲최용건(공정개발센터장) <상무 신규 선임> ▲정주환(기술개발실 개발3팀장) ◇DB글로벌칩 <상무 신규 선임> ▲김대봉(Nebula AI 사업담당) ◇DB월드 <상무...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732372",
+      "source": "www.the-biz.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-666528",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317119",
+      "source": "www.jeonmae.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-86c26d",
+      "title": "[인사] DB그룹",
+      "description": "◇ 상무 신규 선임 ▲ 그룹 홍보실장 강종호 [DB하이텍] ◇ 부사장 승진 ▲ 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ 기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 ▲ Nebula AI 사업담당 김대봉...",
+      "url": "https://www.asiatime.co.kr/article/20261130500143",
+      "source": "www.asiatime.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:46:00+09:00"
+    },
+    {
+      "id": "DB증권-c95a3a",
+      "title": "[특징주] 증안펀드 확대 기대에 증권株 급등…키움증권 10%↑",
+      "description": "이 밖에 ▲NH투자증권(5.58%) ▲한국금융지주(5.38%) ▲한화투자증권(5.32%) ▲신영증권(4.91%) ▲SK증권(4.65%) ▲대신증권(4.64%) ▲DB증권(4.03%) 등도 일제히 강세를 나타내고 있다. 여의도 증권가. [사진=뉴스핌DB]...",
+      "url": "https://www.newspim.com/news/view/20261130000291",
+      "source": "www.newspim.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T10:45:00+09:00"
+    },
+    {
+      "id": "DB하이텍-3f069a",
+      "title": "[인사]DB그룹",
+      "description": "◇DB ▲상무 강종호(그룹 홍보실장) ◇DB하이텍 <승진> ▲부사장 최용건(공정개발센터장) <신규 선임> ▲상무 정주환(기술개발실 개발3팀장) ◇DB글로벌칩 <신규 선임> ▲상무 김대봉(Nebula AI 사업담당) ◇DB월드...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014352763?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:45:00+09:00"
+    },
+    {
+      "id": "DB하이텍-68d82d",
+      "title": "[인사] DB그룹",
+      "description": "◆DB ▷상무 △홍보실장 강종호 ◆DB하이텍 <승진> ▷부사장 △공정개발센터장 최용건 <신규 선임> ▷상무 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 <신규 선임> ▷상무 △Nebula AI 사업담당 김대봉 ◆DB월드...",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733411",
+      "source": "www.ebn.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:44:00+09:00"
+    },
+    {
+      "id": "DB하이텍-52b99b",
+      "title": "[인사]DB그룹",
+      "description": "매일일보 = 안종열 기자   |  <승진> ◇ DB하이텍 △부사장 최용건(공정개발센터장) <신규 선임> ◇ DB그룹 △상무 강종호(그룹 홍보실장) ◇ DB하이텍 △상무 정주환(기술개발실 개발3팀장) ◇ DB글로벌칩 △상무...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2024911",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:42:00+09:00"
+    },
+    {
+      "id": "DB하이텍-431d2c",
+      "title": "[인사] DB그룹",
+      "description": "아주경제=김나윤 기자 kimnayoon@ajunews.com DB ◇ 신규 선임 △ 강종호 상무 (그룹 홍보실장) DB하이텍 ◇ 승 진 △ 최용건 부사장 (공정개발센터장) ◇ 신규 선임 △ 정주환 상무(기술개발실 개발3팀장)...",
+      "url": "https://www.ajunews.com/view/20261130103413283",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-505fd3",
+      "title": "[인사] DB그룹",
+      "description": "■DB ◇상무 ▲강종호 홍보실장 ■DB하이텍 <승진> ◇부사장 ▲최용건 공정개발센터장 <신규 선임> ◇상무 ▲정주환 기술개발실 개발3팀장 ■DB글로벌칩 <신규 선임> ◇상무 ▲김대봉 Nebula AI 사업담당 ■DB월드...",
+      "url": "https://dealsite.co.kr/articles/173741",
+      "source": "dealsite.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-16717f",
+      "title": "[인사]DB그룹",
+      "description": "◇DB ▲상무 그룹 홍보실장 강종호(신규 선임) ◇DB하이텍 ▲부사장 공정개발센터장 최용건(승진) ▲상무 기술개발실 개발3팀장 정주환(신규 선임) ◇DB글로벌칩 ▲상무 Nebula AI 사업담당 김대봉(신규 선임)...",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026113010174446009",
+      "source": "www.newsway.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:34:00+09:00"
+    },
+    {
+      "id": "DB저축은행-2142dc",
+      "title": "[단독] 해킹 공포에 빗장 건 저축은행…해외 IP 접속 일제히 막았다",
+      "description": "앞서 DB저축은행도 지난달 해킹 사고 이후 해외 IP 접속의 경우 별도 신청을 받아 허용하는 방식을 운영 중이다. 이번 조치에 대해 저축은행중앙회 관계자는 “보안 강화 차원에서 업계가 자율 시행하는 사안”이라며...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770750?sid=101",
+      "source": "www.mk.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-11-30T10:30:00+09:00"
+    },
+    {
+      "id": "DB증권-cfad3e",
+      "title": "금투협, 부울경 대학생 투자전략 경진대회⋯동아대 최우수상",
+      "description": "심사위원장을 맡은 허성준 DB증권 본부장은 “이번 대회는 공정하고 객관적인 심사를 통해 참가 학생들이 자신만의 투자전략을 수립하고 이를 검증하며 성장할 수 있는 의미 있는 기회였다”며 “앞으로도 학생들이...",
+      "url": "https://www.etoday.co.kr/news/view/2654588",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-11-30T10:28:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cfc3aa",
+      "title": "[인사]DB그룹",
+      "description": "◆DB그룹 ▷상무 △홍보실장 강종호 ◆DB하이텍 <승진> ▷부사장 △공정개발센터장 최용건 <신규 선임> ▷상무 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 <신규 선임> ▷상무 △Nebula AI 사업담당 김대봉...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005448148?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:28:00+09:00"
+    },
+    {
+      "id": "DB하이텍-40911f",
+      "title": "[인사] DB그룹",
+      "description": "◆DB ▷상무 △그룹 홍보실장 강종호 ◆DB하이텍 <승진> ▷부사장 △공정개발센터장 최용건 <선임> ▷상무 △기술개발실 개발3팀장 정주환 ◆DB글로벌칩 <선임> ▷상무 △Nebula AI 사업담당 김대봉 ◆DB월드 <선임...",
+      "url": "https://n.news.naver.com/mnews/article/421/0009317018?sid=102",
+      "source": "www.news1.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:25:00+09:00"
+    },
+    {
+      "id": "DB하이텍-68a1e2",
+      "title": "[인사] DB그룹 강종호 홍보실장 선임 외",
+      "description": "◆ 상무 선임 △강종호 그룹 홍보실장 [DB하이텍] ◆ 부사장 승진 △최용건 공정개발센터장 ◆ 상무 선임 △정주환 기술개발실 개발3팀장 [DB글로벌칩] ◆ 상무 선임 △김대봉 Nebula AI 사업담당 [DB월드] ◆ 상무...",
+      "url": "https://n.news.naver.com/mnews/article/629/0000556679?sid=101",
+      "source": "news.tf.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:24:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7f7d47",
+      "title": "DB 2027년 정기 임원인사 명단",
+      "description": "◇ 신규 선임 상무 강 종 호 (그룹 홍보실장) [DB하이텍] ◇ 승 진 부사장 최 용 건 (공정개발센터장) ◇ 신규 선임 상무 정 주 환 (기술개발실 개발3팀장) [DB글로벌칩] ◇ 신규 선임 상무 김 대 봉 (Nebula AI 사업담당)...",
+      "url": "https://n.news.naver.com/mnews/article/092/0002447443?sid=105",
+      "source": "zdnet.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:21:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b6169d",
+      "title": "SiC·GaN 시장 커진다… 시지트로닉스·KEC 러브콜 쏟아지네",
+      "description": "전력반도체의 생산과 후공정 분야에서는 DB하이텍과 KEC, LB세미콘, 에이엘티가 관련 기업으로 거론된다. DB하이텍은 전력관리반도체와 디스플레이 구동칩 등 특화 반도체 위탁생산 사업을 영위하며, KEC는 전력반도체와...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509485",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-443b73",
+      "title": "[인사] DB그룹",
+      "description": "DB ◇ 신규 선임 -상무 강종호(그룹 홍보실장) DB하이텍 ◇승진 -부사장 최용건(공정개발센터장) ◇ 신규 선임 - 상무 정주환 (기술개발실 개발3팀장) DB글로벌칩 ◇ 신규 선임 -상무 김대봉 (Nebula AI 사업담당) DB월드...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114162",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:18:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b0d7f1",
+      "title": "[인사]DB",
+      "description": "■ DB ▲강종호 상무(그룹 홍보실장) ■ DB하이텍 <부사장 승진> ▲최용건 부사장(공정개발센터장) <신규 선임> ▲정주환 기술개발실 개발3팀장 ■ DB글로벌칩 <신규 선임> ▲김대봉 Nebula AI 사업담당 ■ DB월드 <신규...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849509?sid=102",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:17:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7a40e7",
+      "title": "[인사] DB그룹 임원인사",
+      "description": "이번 인사를 통해 DB하이텍 최용건 공정개발센터장이 부사장으로 승진했으며, DB 강종호 그룹 홍보실장 등 4명이 신규 상무로 선임됐다. DB그룹 정기 임원인사 명단 ■ DB ◇ 신규 선임 ▲ 상무 강종호(그룹 홍보실장)...",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88611",
+      "source": "www.pointe.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4db7dd",
+      "title": "후공정부터 파운드리까지 훈풍…파두 급등 속 삼성전자·DB하이텍 무슨 ...",
+      "description": "메모리 및 비메모리 반도체 생산 분야에서는 삼성전자와 SK하이닉스, DB하이텍이 주요 기업으로 꼽힌다. 삼성전자와 SK하이닉스는 메모리 사업뿐 아니라 시스템반도체와 파운드리 생태계에서도 사업을 전개하고 있다....",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509481",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T10:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-056f64",
+      "title": "SK쉴더스, 법무법인 동인과 침해사고 기술·법률 대응 협력",
+      "description": "지난달에는 이노비즈협회·DB손해보험과 중소기업 보안 강화를 위한 업무협약을 맺었다. 보안 컨설팅과 MDR에 사이버보험을 연계해 위협 예방부터 탐지·대응·복구·보상까지 지원하는 체계를 마련할 계획이다. 사고...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=160967",
+      "source": "www.smartbizn.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T10:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e5c13e",
+      "title": "경영권 매각설에 뛴 다올증권...M&A 기대 그 이상",
+      "description": "다올투자증권에는 DB손해보험(9.73%) 등 지분 5% 이상을 보유한 외부 주주들도 있다. 지배력을 강화하려면 추가 지분 매입에 따른 자금 부담을 감수해야 한다. ■ 주식을 살 이유 일반주주 입장에서 경영권 매각에 따른...",
+      "url": "https://theviewers.co.kr/View.aspx?No=4332161",
+      "source": "theviewers.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T09:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8d8e8b",
+      "title": "증안펀드 증시 안정 기대감 속 삼성생명 등 보험주 강세[종목NOW]",
+      "description": "삼성화재는 3.44%, DB손해보험은 3.24%, 현대해상은 2.63% 상승했다. 한화손해보험과 한화생명도 각각 1.81%, 1.79% 오르는 등 보험주 전반에 매수세가 유입됐다. 보험업종 지수는 4.74% 상승했다. 이번 강세의 배경에는...",
+      "url": "https://n.news.naver.com/mnews/article/014/0005611446?sid=101",
+      "source": "www.fnnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T09:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-efc2c6",
+      "title": "SK쉴더스, 사이버 사고 법률 대응까지 지원···법무법인 동인과 맞손",
+      "description": "한편, SK쉴더스는 지난달 이노비즈협회 및 DB손해보험과 중소기업의 사이버보안 역량 강화를 위한 업무협약을 체결했다. 이노비즈협회 회원사 약 7800곳을 대상으로 보안 컨설팅과 MDR 서비스를 제공하고 사이버보험을...",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=268251",
+      "source": "www.finomy.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T09:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d77392",
+      "title": "코딩 몰라도 OK…보험맨들이 직접 만든 'AI 비밀병기' 열전",
+      "description": "DB손해보험은 지난 8월 24~28일 열린 '제52회 국가품질혁신경진대회'에서 금상 2개, 동상 3개를 받아 금융권 최초로 10년 연속 수상 기록을 세웠다. 이 대회는 현장 직원들의 소모임인 분임조가 품질·생산성 개선 사례를...",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=293972",
+      "source": "www.goodkyung.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T09:16:00+09:00"
+    },
+    {
+      "id": "DB캐피탈-b6efd4",
+      "title": "[인사] DB증권 (12월01일)",
+      "description": "인사 ◇ 임원 승진 <사장> ▲ 신탁대표          박용명 <담당> ▲ LDI운용2본부장    박상면 [DB증권] ◇ 임원 승진 <상무> ▲ Equity솔루션본부장  이동규 <담당> ▲ 경영기획본부장      최문석 [DB캐피탈] ◇ 임원 승진...",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82084",
+      "source": "www.issuenbiz.com",
+      "subsidiary": "DB캐피탈",
+      "publishedAt": "2026-11-30T09:10:00+09:00"
+    },
+    {
+      "id": "DB하이텍-05ed5a",
+      "title": "한미반도체·에코프로, 공매도 잔고 비중 1위",
+      "description": "반도체 관련 종목에서는 이수페타시스(1.99%)와 DB하이텍(1.85%)이 상위 50위권에 포함됐다. LG에너지솔루션은 잔고 비중 1.97%로 38위다. 다만 잔고 평가금액은 약 1조4천215억원으로 한미반도체보다 많았다....",
+      "url": "http://www.kjdaily.com/article.php?aid=1795997293693874276",
+      "source": "www.kjdaily.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-11-30T09:10:00+09:00"
+    },
+    {
+      "id": "DB손해보험-161671",
+      "title": "매물 나온 다올투자증권…저축은행 1500억 풋옵션 '변수'",
+      "description": "잠재 인수 후보로는 △유진그룹 △DB손해보험 △LF그룹 △JB금융지주 등이 거론된다. 구체적인 거래 구조와 가격은 정해지지 않았다. 유진기업의 셈법은 복잡하다. 유진기업은 다올저축은행 2대 주주로서 풋옵션을...",
+      "url": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
+      "source": "www.bloter.net",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-11-30T08:30:00+09:00"
+    },
+    {
+      "id": "DB저축은행-1c90ac",
+      "title": "\"3분기 누적 WM 흑자 전환\"…DB증권, AI·토큰증권 발판 디지털화 '속도...",
+      "description": "연결 고객자산은 DB증권과 DB자산운용, DB저축은행의 고객자산을 합한 수치다. 자본 확충에도 속도를 냈다. DB증권은 지난 6월 1천500억원 규모의 신종자본증권을 발행했다. 여기에 상반기 이익이 쌓이면서 6월 말...",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230425",
+      "source": "www.youthdaily.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-11-30T08:02:00+09:00"
+    },
     {
       "id": "DB하이텍-be8ae1",
       "title": "'삼성 8인치 축소' 빈자리…SK vs DB, 수주·증설 승부",
