@@ -1,7 +1,1375 @@
-// 자동 생성 파일 — 2026-12-01
+// 자동 생성 파일 — 2026-12-02
 const NEWS_DATA = {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-02",
   "articles": [
+    {
+      "id": "DB손해보험-66b951",
+      "title": "[조세] \"외국납부세액 공제한도 계산 때 미국과 괌은 별개 국가로 보아...",
+      "description": "대법원 제2부(주심 오경미 대법관)는 10월 30일 DB손해보험이 \"2015~2019 사업연도 법인세 83억 9,900여만원을 환급해달라\"며 삼성세무서장을 상대로 낸 소송의 상고심(2026두31120)에서 이같이 판시, DB손해보험의 상고를 기각...",
+      "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97267",
+      "source": "www.legaltimes.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-02T07:46:00+09:00"
+    },
+    {
+      "id": "DB생명-3c5b21",
+      "title": "미래에셋생명 변액보험 브랜드평판 1위…삼성생명·교보생명 제쳤지만...",
+      "description": "국내 변액보험 브랜드평판 순위에서 미래에셋생명이 12월에도 선두를 지켰다. 삼성생명과 교보생명이... 이번 조사에서 6위부터 17위까지는 동양생명, 신한라이프, 흥국생명, NH농협생명, DB생명, KB생명, KDB생명...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510217",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-02T07:06:00+09:00"
+    },
+    {
+      "id": "DB증권-db4354",
+      "title": "[IR큐더스 IPO] 성장성 한계로 사실상 상장 거절…5개월 만에 예심 철회",
+      "description": "대표주관사는 DB증권이다. 업계에서는 예견된 수순이라는 반응이 나온다. IB 관계자는 “IR큐더스는 예심 청구 이후 실질적인 심사 절차가 거의 이뤄지지 않았다”며 “속도가 느린 것과 진행이 멈춘 건 다른 문제인데...",
+      "url": "https://dealsite.co.kr/articles/173773",
+      "source": "dealsite.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-02T07:04:00+09:00"
+    },
+    {
+      "id": "DB하이텍-14a501",
+      "title": "[THE Biz&CEO] 구형 반도체의 재발견… 조기석 DB하이텍 사장의 역발상",
+      "description": "조기석 DB하이텍 대표이사 사장이 8인치 파운드리 사업 고도화에 승부수를 던졌다. 글로벌 반도체 업계의 첨단 미세공정 경쟁이 치열해지는 가운데 기존 주력 사업인 성숙공정에서 인공지능(AI) 시대 새로운 성장...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732454",
+      "source": "www.the-biz.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-02T07:00:00+09:00"
+    },
+    {
+      "id": "DB증권-7ef94d",
+      "title": "\"추세 반등 시작?\"…삼전닉스 4일 연속 상승에 투심 '꿈틀' [분석+]",
+      "description": "DB증권은 기술적 반등 신호가 나타나고 있다고 분석했다. 삼성전자의 주가순자산비율(PBR)이 1배 수준까지 낮아진 데다 코스피 지수도 과거 반등이 나타났던 수준으로 떨어졌다는 것이다. 강현기 DB증권 연구원은 미국...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005360752?sid=101",
+      "source": "www.hankyung.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-02T06:31:00+09:00"
+    },
+    {
+      "id": "DB생명-e24c17",
+      "title": "[브랜드평판] 미래에셋생명, 변액보험 12월 1위... 삼성생명, 교보생명 ...",
+      "description": "NH농협생명 ▲DB생명 ▲KB생명 ▲KDB생명 ▲라이나생명 ▲AIA생명 ▲ABL생명 ▲푸본현대생명 ▲아이엠라이프 변액보험 순이다. 구창환 한국기업평판연구소 소장은 \"변액보험 브랜드 빅데이터가 전월 대비 0.02...",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57008",
+      "source": "www.enetnews.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-02T06:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-442e2a",
+      "title": "[글로벌 성적표] 한화생명, 베트남 순이익 첫 500억 돌파 예고",
+      "description": "삼성화재, DB손해보험, 한화생명, 한화손해보험, 신한라이프 등 5개 주요 보험사의 올해 3분기 해외사업 실적과 전망을 총 5회에 걸쳐 살펴본다.  한화생명의 글로벌 시장 공략 본거지 베트남법인의 올해 3분기 누적...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314466",
+      "source": "www.fetv.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-02T06:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b8e1c3",
+      "title": "19년 군공항 갈등 분수령…전남광주·무안 오늘 공동합의",
+      "description": "삼성전자·DB하이텍 등에서 36년간 반도체 산업에 종사한 이봉렬 전문가는 \"광주가 '언제든 착공 가능한 부지'로 자리매김하려면 군 시설 이전과 전력·용수 공급 로드맵을 선제적으로 내놔야 한다\"고 말했다.",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000088761",
+      "source": "www.jnilbo.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-02T00:01:00+09:00"
+    },
+    {
+      "id": "DB증권-9374fa",
+      "title": "메리츠증권 직원 상반기 평균 급여 1억6521만원...증권사 25곳 중 14곳 '반...",
+      "description": "이어 하나증권(약 1억2400만원), NH투자증권(약 1억2300만원), KB증권(약 1억2100만원), 키움증권(1억2018만원), 신한투자증권(약 1억1000만원), 삼성증권(약 1억900만원), 교보증권(1억794만원), DB증권·한양증권(각 약...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612012234483997d0a8833aad_23",
+      "source": "www.thebigdata.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T23:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-9d3300",
+      "title": "[공시] 12월 2일, 코스피 상장사 56개 종목 자사주 매수 신청",
+      "description": "종목) △DB하이텍(000990) 매수 30,000주, 장중 △BYC(001460) 매수 300주, 장중 △BYC우(001465) 매수 1,000주, 장중 △아세아(002030) 매수 500주, 장중 △보락(002760) 매수 20,000주, 장중 △SNT다이내믹스(003570)...",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=731716",
+      "source": "www.newstnt.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T20:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-953e85",
+      "title": "[업앤다운]보험주 상승 우세…인카금융 3.57% 하락 전환",
+      "description": "DB손해보험도 400원(0.24%) 오른 16만4000원을 기록해 이들 6개 종목은 2거래일 연속 상승세를 이어갔다. 현대해상은 150원(0.42%) 오른 3만5500원에, 코리안리는 30원(0.25%) 상승한 1만1860원에 각각 장을 마감했다....",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838633",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T19:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-850908",
+      "title": "AI 반도체 투자 열기 확산…한미반도체·코세스·이수페타시스 '눈에 띄...",
+      "description": "메모리와 시스템반도체 분야에서는 제주반도체와 DB하이텍, 파두, 해성디에스, 사피엔반도체, 에이디테크놀로지, 가온칩스, 유니퀘스트, 동운아나텍, 한양디지텍 등이 상승 종목군에 이름을 올렸다. 메모리 반도체의...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510173",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T19:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-378911",
+      "title": "금리 상승 국면 진입하나…KB금융·DB손해보험 투자전략 달라진다",
+      "description": "국내 보험주 중에서는 삼성생명과 삼성화재, DB손해보험, 한화생명 등이 금리 변화에 따른 투자심리 영향을 받을 수 있다. 특히 장기 보험부채와 채권 운용 규모가 큰 생명보험사는 시장금리와 자본관리 여건을 함께...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510169",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T19:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-39141e",
+      "title": "유진투자증권, 3002억원에 다올투자증권 인수…자기자본 2조원대 중형사...",
+      "description": "2대 주주인 DB손해보험(9.73%) 보유분은 매각 대상에서 제외됐다. 이 회장은 2018년 1월 권성문 전 회장으로부터 지분을 사들여 최대주주에 오른 지 약 9년 만에 경영권 지분을 매각하며 자금 회수(엑시트)에 나서게 됐다....",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328275",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T18:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8227b6",
+      "title": "[보험 뉴스브리핑] KB손보, 지역사회공헌 인정기업 8년 연속 선정",
+      "description": "□ DB손보, '보행자사고 변호사자문 특약' 누적가입 100만건 돌파 DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)'의 누적가입 건수가 출시 약 1년 3개월 만에...",
+      "url": "https://www.asiatime.co.kr/article/20261201500448",
+      "source": "www.asiatime.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T18:20:00+09:00"
+    },
+    {
+      "id": "DB저축은행-71101f",
+      "title": "[2금융 뉴스브리핑] DB저축은행, 보통예금 한도 2배 상향",
+      "description": "□ DB저축은행, 보통예금 한도 2배 상향 DB저축은행은 1일부터 '드림빅 보통예금'의 연 3.3% 금리 적용 한도를 1억원에서 2억원으로 상향했다. 금리는 그대로 두고 한도만 2배로 키워 고객의 여유자금 운용 편의와 이자...",
+      "url": "https://www.asiatime.co.kr/article/20261201500307",
+      "source": "www.asiatime.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T18:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2f7e83",
+      "title": "KB손보, 해외서 돌파구 찾지만…해외법인 순익은 반토막",
+      "description": "삼성화재와 DB손해보험 등이 해외사업을 공격적으로 확장하는 것과 달리 KB손보는 해외에서 아직 제자리걸음을 하고 있다는 지적이다. 올해 말 임기 만료를 앞둔 구본욱 KB손보 사장으로서는 아쉬운 해외사업...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000424",
+      "source": "www.asiatoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T18:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1ed119",
+      "title": "하닉 덜고 삼전 담은 연기금…낙폭 큰 증권株도 ‘사자’",
+      "description": "반면 KB금융(-198억 원), 현대해상(-163억 원), 하나금융지주(-147억 원), DB손해보험(-139억 원) 등 은행·보험주는 줄줄이 순매도 상위권에 포진했다. 실적 둔화 우려가 주가에 상당 부분 반영된 데다 연말 배당과 정부의...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004688265?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T18:01:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f71003",
+      "title": "이병철의 8년 금융 실험…다올證, 결국 유진 품으로",
+      "description": "지난해 4월 DB손해보험이 김 전 대표 측으로부터 지분 9.73%를 인수하며 2대 주주에 올랐고 올해 5월에는 이 회장이 김 전 대표 측의 잔여 지분까지 사들였다. 이 회장이 당시 투입한 개인 자금만 90억원에 달한다. 지분...",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905195",
+      "source": "www.newsworks.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:48:00+09:00"
+    },
+    {
+      "id": "DB증권-76f5ee",
+      "title": "[메가이슈분석] 증권·운용사 연말 인사로 본 2027년…핵심 인력 배치에...",
+      "description": "1일 메가경제가 미래에셋증권과 미래에셋자산운용, SK증권, DB증권, DB자산운용 등 5개사의 연말 인사 명단을 집계한 결과 승진 134명, 신규 선임 4명 등 총 138명이 이름을 올렸다. 이번 인사의 주요 특징은 고객 자산을...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600801844937",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T17:48:00+09:00"
+    },
+    {
+      "id": "DB자산운용-76f5ee",
+      "title": "[메가이슈분석] 증권·운용사 연말 인사로 본 2027년…핵심 인력 배치에...",
+      "description": "1일 메가경제가 미래에셋증권과 미래에셋자산운용, SK증권, DB증권, DB자산운용 등 5개사의 연말 인사 명단을 집계한 결과 승진 134명, 신규 선임 4명 등 총 138명이 이름을 올렸다. 이번 인사의 주요 특징은 고객 자산을...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065600801844937",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-01T17:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6f2703",
+      "title": "유진, 2년 뒤 다올 합병…증권사 확 키운다",
+      "description": "다올투자증권 2대 주주인 DB손해보험(9.73%) 지분은 거래 대상에서 제외됐다. 유진투자증권은 인수대금 3002억원을 자체적으로 조달할 계획이다. 이 회사는 지난 9월 말 기준 이익잉여금 4766억원과 현금성 자산...",
+      "url": "https://n.news.naver.com/mnews/article/015/0005360568?sid=101",
+      "source": "www.hankyung.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-92766b",
+      "title": "DB손해보험, 한문철TV 협업 통했다…변호사자문 특약 100만건",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입 건수가 지난 11월 30일 기준 100만건을 돌파했다. 사진=DB손해보험  DB손해보험이 보행자 사고에 따른 과실분쟁에...",
+      "url": "http://www.sisacast.kr/news/articleView.html?idxno=102622",
+      "source": "www.sisacast.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8a42e1",
+      "title": "'유진+다올증권' 시대...3000억원에 경영권 인수",
+      "description": "그간 시장에서는 유진그룹과 다올투자증권의 2대 주주인 DB손해보험, LF그룹 등이 인수 후보로 거론돼 왔다. 이 가운데 유진그룹은 유력한 인연의 당사자로 꼽혀왔다. 지난 2021년 다올투자증권의 전신인 KTB투자증권에...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304377",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:38:00+09:00"
+    },
+    {
+      "id": "DB저축은행-474ceb",
+      "title": "DB저축은행, '드림빅보통예금' 우대금리 한도 2억원으로 확대",
+      "description": "DB저축은행이 수시입출금 통장인 '드림빅(DreamBig) 보통예금'의 고금리 적용 구간을 확대했다. 사진=DB저축은행  DB저축은행이 수시입출금 통장인 '드림빅(DreamBig) 보통예금'의 고금리 적용 구간을 확대했다....",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328259",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T17:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7843d7",
+      "title": "5년 전 저축은행 팔았던 유진…3002억에 다올투자증권 품는다",
+      "description": "DB손해보험과 LF그룹 등도 잠재 인수 후보로 이름을 올렸으나 유진투자증권이 기타 주주 지분까지 확보하는 계약을 맺었다. 유진그룹과 다올금융그룹은 5년 전에도 3000억원 규모의 거래를 진행한 인연이 있다. 지난...",
+      "url": "https://n.news.naver.com/mnews/article/629/0000557411?sid=101",
+      "source": "news.tf.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:27:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9eea10",
+      "title": "[보험사 풍향계] 한화금융, 63빌딩 멤버십 서비스 출시 外",
+      "description": "◇ DB손해보험 '내편남편 특약', 가입 100만건 돌파 DB손해보험이 한문철 변호사와 만든 '보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)'이 출시 1년 3개월 만에 누적 가입건수 100만건을 넘어섰다. 이는...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261201028257271",
+      "source": "www.ekn.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:26:00+09:00"
+    },
+    {
+      "id": "DB손해보험-eeea6e",
+      "title": "DB손해보험, 한문철TV 협업 특약 누적 가입 100만건 돌파",
+      "description": "DB손해보험이 교통사고 전문 법률가 한문철 변호사와 공동 개발한 보험 특약의 누적 가입 건수가 100만건을 돌파했다. 1일 DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관(일명...",
+      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51743",
+      "source": "www.1conomynews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T17:18:00+09:00"
+    },
+    {
+      "id": "DB하이텍-37ee05",
+      "title": "[인사] DB하이텍",
+      "description": "◇ 부사장 승진 △공정개발센터장 최용건 ◇ 상무 신규 선임 △기술개발실 개발3팀장 정주환",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=759117",
+      "source": "www.econovill.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T17:18:00+09:00"
+    },
+    {
+      "id": "DB저축은행-05d9a9",
+      "title": "DB저축은행, 연 3.3% 파킹통장 한도 2억원으로 [코주부]",
+      "description": "DB저축은행이 별도의 우대조건 없이 최대 2억 원까지 연 3.3%의 금리를 받을 수 있도록 파킹통장 금리 혜택을 확대했다. DB저축은행은 1일부터 ‘DreamBig보통예금’의 연 3.3% 금리 적용 한도를 기존 1억 원에서 2억...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004688213?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T17:15:00+09:00"
+    },
+    {
+      "id": "DB저축은행-602e03",
+      "title": "DB저축, 보통예금 금리 연 3.3% 유지…2억까지 적용",
+      "description": "DB저축은행이 수시입출금 상품인 'DreamBig보통예금'의 연 3.3% 금리 적용 한도를 기존 1억원에서 2억원으로 확대한다고 1일 밝혔다. 금리는 유지하면서 적용 한도를 두 배로 늘렸다. DreamBig보통예금은 금액과 기간...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314600",
+      "source": "www.fetv.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T17:08:00+09:00"
+    },
+    {
+      "id": "DB증권-96fe65",
+      "title": "벤처천억기업 1000개 돌파…\"벤처 성장, 모두의 성장으로\"",
+      "description": "이번 협약에는 중기부와 벤처기업협회를 비롯해 교보증권, 대신증권, 미래에셋증권, 삼성증권, 신영증권, 신한투자증권, 한국투자증권, DB증권, KB증권, NH투자증권 등이 참여했다. 이번 협약은 벤처기업의 자본시장 진출...",
+      "url": "https://www.koit.co.kr/news/articleView.html?idxno=210208",
+      "source": "www.koit.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T16:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-dea319",
+      "title": "DB손보, '보행자사고 변호사자문 특약' 가입 100만건 돌파",
+      "description": "DB손해보험(DB손보)은 교통사고 과실 분쟁에 따른 운전자 법률적 부담을 덜어주는 보험 서비스를 강화하고 있다. 1일 보험업계에 따르면, DB손보와 한문철 변호사가 공동 개발한 '보행자사고 변호사자문비용 지원...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090070",
+      "source": "www.shinailbo.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ed94c0",
+      "title": "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
+      "description": "그간 시장에서는 유진그룹과 다올투자증권의 2대 주주인 DB손해보험, LF그룹 등이 인수 후보로 거론돼 왔다. 이 가운데 유진그룹은 지난 2021년 다올투자증권의 전신인 KTB투자증권에 유진저축은행(현 다올저축은행)을...",
+      "url": "https://n.news.naver.com/mnews/article/001/0016474558?sid=101",
+      "source": "www.yna.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:49:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b06cd3",
+      "title": "[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 동반 상승…효성중...",
+      "description": "금융주에서는 삼성생명과 KB금융, 신한지주, 하나금융지주, 메리츠금융, 삼성화재, DB손해보험, 미래에셋증권, 삼성증권, NH투자증권, 한국금융지주 등의 선물이 상승했다. 반면 우리금융지주와 기업은행, 키움증권...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510091",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:48:00+09:00"
+    },
+    {
+      "id": "DB저축은행-3caf99",
+      "title": "DB저축은행, 연 3.3% 파킹통장 한도 ‘2억원’으로 2배 확대",
+      "description": "DB저축은행이 별도의 우대조건 없이 연 3.3%의 금리를 제공하는 파킹통장의 최고금리 적용 한도를 2억원으로 늘렸다. 목돈을 자유롭게 운용하려는 고객을 겨냥해 수신상품 경쟁력을 강화했다. DB저축은행은 1일부터...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002731130?sid=101",
+      "source": "biz.heraldcorp.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T16:47:00+09:00"
+    },
+    {
+      "id": "DB손해보험-fc0d0b",
+      "title": "유진투자증권, 3002억원에 다올투자증권 인수…2년 내 합병",
+      "description": "◆ 3002억 원에 지분 52.26% 확보…2년 내 합병 추진 1일 유진증권과 다올투자증권이 금감원에 공시한 내용에 따르면 유진증권은 다올투자증권의 대주주인 이병철 회장 및 DB손해보험, 흥국저축은행, 케이프투자증권 등...",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49440",
+      "source": "www.newstopkorea.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e25441",
+      "title": "DB손보, 한문철과 만든 ‘변호사 자문 특약’ 100만건 돌파",
+      "description": "DB손해보험(005830)은 교통사고 전문 한문철 변호사와 공동 개발한 ‘보행자사고 변호사자문비용 지원 특별약관’의 누적 가입 건수가 지난달 30일 기준 100만 건을 돌파했다고 1일 밝혔다. 지난해 8월 출시 이후 약 1년...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004688190?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d8592e",
+      "title": "[대한금융DB] 2026년 10월 자동차보험 손해율",
+      "description": "자동차보험 시장점유율 85% 이상을 차지하는 상위 4개사의 올 10월 자동차보험 손해율은 삼성화재 80.7%, 현대해상 77.4%, DB손해보험 82.2%, KB손해보험 81.6%를 기록했다. 4개사 모두 전년 동월 대비 개선했다....",
+      "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226586",
+      "source": "www.kbanker.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0c4218",
+      "title": "유진투자증권, 다올투자증권 3천억에 인수...합병 시 자기자본 2조 증권...",
+      "description": "시장에선 유진그룹과 함께 DB손해보험, LF그룹 등이 원매자로 거론됐다. DB손보는 다올투자증권 지분 9.73%를 가진 2대주주이고, LF그룹은 2024년 한양증권 인수전에 뛰어들었다. 하지만 이 회장 측이 직접 유진그룹과의...",
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=207131",
+      "source": "www.livebiz.today",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b11438",
+      "title": "연 4%대 퇴직연금 어디가 유리할까··· IRP 수수료 부담 '0%' 금융사 14...",
+      "description": "보험사 중에서는 신한라이프와 KB손해보험, DB손해보험의 상품이 연 4.60%의 금리를 제공하는 것으로 나타났다. 적립금 5000만원을 연 4.80%의 상품에 3년간 투자하면 단리 기준 720만원의 수익을 얻을 수 있다. 연 4.60%의...",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308218",
+      "source": "www.greenpostkorea.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:32:00+09:00"
+    },
+    {
+      "id": "DB저축은행-c5bb6e",
+      "title": "DB저축은행, DreamBig보통예금 한도 2억원 확대…여유자금 공략",
+      "description": "DB저축은행이 주요 수시입출금 상품의 고금리 적용 구간을 대폭 넓히며 고객의 여유자금 운용 효율을 높인다. DB그룹 계열 DB저축은행(대표 윤재인)은 이날부터 'DreamBig보통예금'의 연 3.3% 금리 적용 한도를 기존...",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141475",
+      "source": "www.newslock.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T16:32:00+09:00"
+    },
+    {
+      "id": "DB증권-351987",
+      "title": "‘반등 기대’ 국내 증권가·‘눈높이 하향’ 월가…코스피 5200선 안착...",
+      "description": "DB증권은 이날 코스피의 '150일 이격도'가 70% 부근까지 내려왔다며 기술적 반등 가능성을 제기했다. 현재 지수가 최근 150일 이동평균선보다 약 30% 낮다는 의미다. 강현기 DB증권 연구원은 외환위기와 글로벌 금융위기...",
+      "url": "http://www.metroseoul.co.kr/article/20261201500501",
+      "source": "www.metroseoul.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T16:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f15f09",
+      "title": "DB손보, '보행자사고 변호사자문 특약' 누적 가입 100만건 돌파",
+      "description": "DB손해보험은 국내 대표 교통사고 전문 법률가인 한문철 변호사와 함께 개발한 '보행자사고 변호사자문비용 지원 특별약관'이 출시 약 1년 3개월 만에 누적 가입 100만 건을 넘어섰다고 1일 밝혔다. 이 특약은 보행자...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=273921",
+      "source": "www.asiaa.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-84fe38",
+      "title": "기준 높였더니… 보험사, 고금리 물면서 자금조달 안간힘",
+      "description": "올해 DB손해보험(8820억원)을 비롯해 ▲교보생명 5000억원 ▲하나생명 3700억원 ▲하나손해보험 1000억원 등이 신종자본증권을 발행했다. 신종자본증권을 발행한 보험사 상당수는 건전성 개선에 어려움을 겪고 있다....",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002291",
+      "source": "it.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:16:00+09:00"
+    },
+    {
+      "id": "DB증권-219e11",
+      "title": "태영건설, 금융채권 380억원 출자전환…워크아웃 속 재무구조 개선 추진",
+      "description": "신한투자증권과 DB증권, 신한캐피탈, SBI저축은행 등 금융채권기관 13곳이 배정 대상에 포함됐다. 이번 유상증자는 외부 투자자로부터 신규 자금을 조달하는 일반적인 증자와는 성격이 다르다. 금융기관이 태영건설에...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=324174",
+      "source": "www.ppss.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T16:15:00+09:00"
+    },
+    {
+      "id": "DB손해보험-60c35f",
+      "title": "현대해상·DB손보·메리츠화재, 실손보험료 3천억 과다 징수 '의혹'",
+      "description": "현대해상과 DB손해보험, 메리츠화재 등 국내 대형 손해보험사 3곳이 약 100만명의 실손보험 가입자로부터 3000억원 상당의 보험료를 과다 징수했다는 의혹에 휩싸인 가운데 금융위원회가 이달 약관 위반 여부에 대한...",
+      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602595",
+      "source": "www.autodaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:10:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8f719f",
+      "title": "[금융家 브리핑] 고객 이벤트부터 예·적금금리 인상까지···금융권, 고...",
+      "description": "DB손해보험, 특별약관 누적 가입 건수 100만건 돌파 DB손해보험과 한문철 변호사가 공동 개발한 '보행자사고 변호사 지원 특별약관'이 지난 11월30일 기준 누적 가입 100만건을 돌파했다. 해당 특약은 보행자, 자전거...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=161161",
+      "source": "www.smartbizn.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-40fe1e",
+      "title": "[보험 NOW] iM라이프·DB손보·한화생명·신한라이프",
+      "description": "■ DB손해보험, 한문철TV 협업 '보행자사고 변호사자문 특약' 누적가입 100만건 돌파 DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관(일명 내편남편 특약)'의 누적 가입 건수가...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195539",
+      "source": "www.wikileaks-kr.org",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-96442b",
+      "title": "유진그룹, 다올투자증권 품는다…이병철 지분 29% 인수 우협 선정",
+      "description": "유진그룹 외에 DB손해보험과 LF그룹 등도 잠재 원매자로 거론됐다. 유진그룹이 다올투자증권을 인수하면 기존 유진투자증권과의 사업적 시너지를 기대할 수 있다. 유진투자증권은 유진그룹 산하 금융 계열사로, 국내...",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306279",
+      "source": "www.newsquest.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T16:02:00+09:00"
+    },
+    {
+      "id": "DB저축은행-0b8cf6",
+      "title": "금리 한도 2배 늘린 DB저축은행, 자선냄비 종 울린 교보SBI저축은행 [저...",
+      "description": "1일 업계에 따르면 DB저축은행은 'DreamBig 보통예금'의 고금리 적용 한도를 1억원에서 2억원으로 확대했고 교보SBI저축은행은 김문석 대표가 '2026 구세군 자선냄비 시종식'에 참석해 연말 나눔에 동참했다. DB저축은행...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025719",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T16:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-86eeca",
+      "title": "간병보험 출혈경쟁에 제동…실손형 전환 해법 될까",
+      "description": "5대 손보사(삼성화재·DB손해보험·현대해상·KB손해보험·메리츠화재 등)의 지난해 말 간병인사용일당 보유계약은 390만2960건으로 2021년 말보다 7.4배 증가했다. 이 기간 간병일당 원수보험료도 1017억원에서 지난해...",
+      "url": "https://www.topdaily.kr/articles/113228",
+      "source": "www.topdaily.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:55:00+09:00"
+    },
+    {
+      "id": "DB저축은행-8b1a16",
+      "title": "2억까지 조건 없이 연 3.3%… DB저축은행 예금 혜택 확대",
+      "description": "DB저축은행에서 최대 2억원까지 연 3.3% 금리를 적용받을 수 있게 됐다. DB저축은행은 'DreamBig보통예금'의 연 3.3% 금리 적용 한도를 1억원에서 2억원으로 확대한다고 1일 밝혔다. 금리는 그대로 유지하면서 적용 한도를...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005449058?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T15:55:00+09:00"
+    },
+    {
+      "id": "DB손해보험-92f689",
+      "title": "유진그룹, 다올투자증권 품나?…유진투자증권과의 합병 염두?",
+      "description": "당초 시장에서는 유진그룹은 물론 DB손해보험과 LF그룹 등도 다올투자증권 인수 후보로 거론됐다. DB손보는 다올투자증권 지분 9.73%를 가진 2대 주주고, LF그룹은 2024년 한양증권 인수전에 참여했다. 그러나 이병철 회장...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329331",
+      "source": "www.thepublic.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:54:00+09:00"
+    },
+    {
+      "id": "DB저축은행-62d2bd",
+      "title": "[게시판] DB저축, 파킹통장 최고금리 적용 한도 2억으로 확대",
+      "description": "▲ DB저축은행이 파킹통장(수시입출금 통장) 상품인 '드림빅(DreamBig) 보통예금'의 연 3.3% 금리 적용 한도를 2억원으로 확대한다고 1일 밝혔다. DB저축은행은 \"금리는 그대로 유지하면서 적용 한도를 두 배로 늘려...",
+      "url": "https://n.news.naver.com/mnews/article/001/0016474308?sid=101",
+      "source": "www.yna.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T15:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0d6459",
+      "title": "유진그룹, 다올투증 품나…이병철 회장 측과 단독 협상",
+      "description": "당초 시장에서는 다올투자증권 인수 후보로 유진그룹과 함께 DB손해보험, LF그룹 등이 거론됐다. DB손해보험은 다올투자증권 지분 9.73%를 보유한 2대 주주이며 LF그룹은 2024년 한양증권 인수전에 참여한 바 있다. 그러나...",
+      "url": "https://n.news.naver.com/mnews/article/586/0000143393?sid=101",
+      "source": "www.sisajournal.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:32:00+09:00"
+    },
+    {
+      "id": "DB증권-d8b1db",
+      "title": "DB증권, 채무보증 한도 3개월 새 45% 감소…순자본비율 420%대 유지",
+      "description": "6월 말 4402억원서 9월 말 2423억원으로 감소 잉여자본 5676억원…지난해 말 대비 22.3% 증가 ▲ DB증권 [토요경제] DB증권(대표 곽봉석)의 채무보증 한도가 3개월 만에 약 2000억원 감소했다. 자본적정성 지표인...",
+      "url": "https://sateconomy.co.kr/news/view/1065591410546511",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T15:26:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c7cc84",
+      "title": "KB손해보험, 8년 연속 지역사회공헌 인정기업 선정…복지부 장관상",
+      "description": "통학 중 발생할 수 있는 위험을 줄이는 현장 지원과 어린이 눈높이에 맞춘 교육을 함께 진행하는 방식이다 DB손해보험은 환경재단과 함께 교통·환경 챌린지를 운영하며 관련 사회문제를 해결하는 소셜벤처에 사업...",
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173674",
+      "source": "www.choicenews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8395de",
+      "title": "DB손해보험X한문철 '내편남편 특약' 100만 건 달성",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)'의 누적 가입 건수가 11월 30일 기준 100만건을 돌파했다. 지난해 8월 21일 판매를 시작한 지 약 1년 3개월 만이다....",
+      "url": "https://www.consumuch.com/news/articleView.html?idxno=79715",
+      "source": "www.consumuch.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9f6753",
+      "title": "KB손해보험, 8년째 이어온 지역사회공헌…복지부 장관상 수상",
+      "description": "DB손해보험은 2016년부터 어린이 교통사고 예방을 위한 '옐로카펫' 설치사업을 후원하고 있다. 교통안전과 환경 분야의 소셜벤처를 육성하는 '교통·환경챌린지'도 운영 중이다.",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212360",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0d09df",
+      "title": "연말 맞은 보험사, CEO 7명 임기만료",
+      "description": "이외에도 조대규 교보생명 사장, 정종표 DB손해보험 사장은 내년 3월 임기가 만료된다. 교보생명 조대규 대표와 DB손해보험 정종표 대표는 내년 3월 주총 전후로 최종 거취가 윤곽을 드러낼 예정이다. 조 대표는...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025657",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:06:00+09:00"
+    },
+    {
+      "id": "DB저축은행-6c5ea9",
+      "title": "DB저축은행, ‘드림빅 보통예금’ 연 3.3% 금리 적용 한도 2억원으로 확...",
+      "description": "DB그룹 계열 DB저축은행은 ‘드림빅(DreamBig) 보통예금’의 연 3.3% 금리 적용 한도를 1억원에서 2억원으로 확대한다고 1일 밝혔다. 해당 상품은 금액과 기간 제한 없이 언제든 자유롭게 입출금할 수 있는 통장이다. 만...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208567?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T15:04:00+09:00"
+    },
+    {
+      "id": "DB증권-b3a514",
+      "title": "사뭇 다른 밸류업 공시...아모레 '목표 상향', LG생건 '내년으로'",
+      "description": "허제나 DB증권 연구원은 지난달 LG생활건강의 3분기 실적을 평가하며 \"국내와 중국에서 비효율 채널에 대한 체질 개선 작업이 진행되고 있다\"며 \"올해 4분기에도 뷰티 사업 판촉직을 대상으로 희망퇴직이 진행돼...",
+      "url": "https://n.news.naver.com/mnews/article/031/0001080049?sid=101",
+      "source": "www.inews24.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T15:01:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7dbdd0",
+      "title": "DB손해보험, 보행자사고 특약 100만건…보장 연 2회로",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입 건수가 지난달 30일 기준 100만건을 넘어섰다고 밝혔다. 지난해 8월 21일 출시한 지 약 1년 3개월 만이다. '내편남편...",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55398",
+      "source": "www.koreareport.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T15:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-25b55f",
+      "title": "[더벨]DB운용 박용명, 영입 3년여 만에 사장 승진",
+      "description": "DB손해보험의 금융복합기업집단 공시에 따르면 박 사장은 2024년 3월 25일 대표이사 겸 신탁대표로 선임됐다. 신탁대표 선임일로부터 이번 사장 승진 발령일까지는 2년 8개월여다. 박 사장과 함께 DB자산운용을 이끄는...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271402218160106095",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e1ec06",
+      "title": "유진그룹, 다올투자증권 인수 추진…금융사업 외연 확대",
+      "description": "앞서 다올투자증권 인수 후보로는 유진그룹을 비롯해 DB손해보험, LF그룹 등이 거론돼 왔다. 시장에서는 경영권 프리미엄을 포함한 거래 규모가 2000억원대에 이를 것으로 추산하고 있다. 유진그룹이 다올투자증권...",
+      "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733609",
+      "source": "www.ebn.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:48:00+09:00"
+    },
+    {
+      "id": "DB생명-25b55f",
+      "title": "[더벨]DB운용 박용명, 영입 3년여 만에 사장 승진",
+      "description": "2024년 초 DB손해보험과 DB생명으로부터 유가증권과 채권 등 약 30조원 규모의 자산을 위탁받았다. 같은 해 4월에는 DB손해보험의 대체자산 약 9조원이 추가로 이관됐다. 두 차례 이관을 거치면서 2023년 말 13조원...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271402218160106095",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T14:48:00+09:00"
+    },
+    {
+      "id": "DB자산운용-25b55f",
+      "title": "[더벨]DB운용 박용명, 영입 3년여 만에 사장 승진",
+      "description": "DB자산운용이 박용명 신탁대표를 사장으로 승진시키는 임원 인사를 단행했다. 박 사장이 신설 자산운용부문을 이끌 부사장으로 합류한 지 3년여 만이다. 박상면 부채연계투자(LDI)운용2본부장도 담당으로 승진했다....",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271402218160106095",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-01T14:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2f02d6",
+      "title": "DB손해보험, 한문철TV와 교통사고 과실 분쟁 405건 분석…58건 무과실·면...",
+      "description": "| 이코노미사이언스 박성현 기자 | DB손해보험이 교통사고 전문 법률가 한문철 변호사의 한문철TV와 협업해 운전자들의 과실 분쟁 해결을 지원하고 있다. 양측이 공동 분석한 교통사고 405건 가운데 58건이 무과실 또는...",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141190",
+      "source": "www.e-science.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-924148",
+      "title": "DB손해보험, ‘내편남편 특약’ 가입 100만건 돌파…변호사 자문비용 보...",
+      "description": "기자] DB손해보험은 교통사고 전문 한문철 변호사와 공동 개발한 ‘보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)’의 누적 가입 건수가 지난달 30일 기준 100만건을 돌파했다고 1일 밝혔다. 지난해 8월 21일...",
+      "url": "https://www.seoultimes.news/news/article.html?no=2000102946",
+      "source": "www.seoultimes.news",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:41:00+09:00"
+    },
+    {
+      "id": "DB저축은행-84b1be",
+      "title": "기지개 켠 저축은행…27곳 순익 두 배로 뛰었다",
+      "description": "DB저축은행은 201억원으로 9.3%, JT저축은행은 170억원으로 77.1%, 대신저축은행은 149억원으로 22.7%, 한화저축은행은 82억원으로 23.1%, 유안타저축은행은 63억원으로 51.7% 증가했다. 흥국저축은행(60억원)과...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2025646",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T14:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ce2930",
+      "title": "\"억울한 운전자 구제에 100만명 몰렸다\"… DB손해보험 '내편남편 특약',...",
+      "description": "DB손해보험이 교통사고 전문 법률가인 한문철 변호사와 협업해 개발한 '보행자사고 변호사자문비용 지원 특별약관(일명 내편남편 특약)'이 지난달 30일 기준 누적 가입 건수 100만건을 넘어섰다고 1일 밝혔다. 지난해 8월...",
+      "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133432",
+      "source": "www.dailysmart.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:26:00+09:00"
+    },
+    {
+      "id": "DB손해보험-29569e",
+      "title": "DB손보, '내편남편 특약' 누적 가입 100만 건 돌파…보장 한도 연 2회로...",
+      "description": "컨슈머타임스=김동역 기자 | DB손해보험이 교통사고 전문 한문철 변호사와 손잡고 선보인 '보행자사고 변호사자문비용 지원 특별약관(일명 내편남편 특약)'의 누적 가입 건수가 지난달 30일 기준 100만 건을 넘어섰다....",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730124",
+      "source": "www.cstimes.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ac3969",
+      "title": "DB손해보험, KCPI 우수기업 선정… AI 기반 보상·완전판매 관리 강화",
+      "description": "DB손해보험이 '2026 한국의 금융소비자보호지수(KCPI)' 조사에서 손해보험 산업 부문 우수기업으로 선정됐다. DB손해보험은 디지털 기술을 활용해 금융소비자보호 체계를 강화하고 있다. 업계 최초로 도입한 '보상 AI...",
+      "url": "https://edu.donga.com/news/articleView.html?idxno=114191",
+      "source": "edu.donga.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3b770c",
+      "title": "유진그룹, 다올투자증권 인수 추진… 이병철 회장과 단독 협상",
+      "description": "시장에선 유진그룹과 함께 DB손해보험, LF그룹 등이 원매자로 거론됐다. DB손보는 다올투자증권 지분 9.73%를 가진 2대주주이고, LF그룹은 2024년 한양증권 인수전에 뛰어들었다. 하지만 이 회장 측이 직접 유진그룹과의...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208543?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T14:16:00+09:00"
+    },
+    {
+      "id": "DB저축은행-31a5c7",
+      "title": "금리는 그대로, 한도는 두 배…DB저축은행, 수신 경쟁력 강화",
+      "description": "DB저축은행은 수시입출금식 예금상품인 'Dream Big 보통예금'의 연 3.3% 금리 적용 한도를 기존 1억원에서 2억원으로 확대했다고 1일 밝혔다. 기존 금리는 유지하면서 적용 한도를 두 배로 늘려 고객의 여유자금 운용...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304310",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T14:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1bdd13",
+      "title": "[다올투자증권 M&A] 경영권 지켜낸 이병철 회장, 왜 매각 카드 만지작거...",
+      "description": "잠재 인수 후보로는 DB손해보험, 유진그룹, LF그룹, JB금융지주 등이 거론된다. DB손보는 지난해 다올투자증권 지분 9.73%를 사들여 2대 주주에 올랐다. 유진그룹은 2021년 유진저축은행(현 다올저축은행)을 다올 측에...",
+      "url": "https://www.topdaily.kr/articles/113224",
+      "source": "www.topdaily.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:56:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e605ff",
+      "title": "DB손해보험, '보행자사고 변호사자문 특약' 100만건 돌파",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관' 누적 가입 100만건 돌파를 기념해 오는 6일 책임개시 계약부터 보장 횟수를 연간 최대 2회로 늘린다. DB손보는 '보행자사고...",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026051",
+      "source": "www.cnbnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:56:00+09:00"
+    },
+    {
+      "id": "DB저축은행-05549b",
+      "title": "\"해킹 우려\" 시스템 재정비하는 저축은행",
+      "description": "DB저축은행도 지난달 26일 서버 운영을 10분간 중단하고 리포트 솔루션의 보안 기능을 강화했습니다. 하나저축은행은 지난달 23일 오후 6시부터 보안 점검이 마무리될 때까지 고객상담 게시판 운영을 중단한다고...",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1322497&inflow=N",
+      "source": "www.newstomato.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T13:54:00+09:00"
+    },
+    {
+      "id": "DB저축은행-1247a4",
+      "title": "DB저축은행, 수시입출금 상품 고금리 혜택 확대",
+      "description": "서울 중구 DB저축은행 본점. 사진=한국금융경제신문 한국금융경제신문=양지훈 기자 | DB저축은행이 수시입출금 예금상품의 고금리 적용 범위를 넓혀 고객 자금 유치에 나선다. DB저축은행은 'DreamBig 보통예금'의 연 3.3...",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669125",
+      "source": "www.kfenews.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T13:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-57db64",
+      "title": "DB손보 '내편남편 특약' 100만 돌파…보장 2배 확대",
+      "description": "이미지=DB손해보험  DB손해보험이 교통사고 전문 한문철 변호사와 손잡고 선보인 '보행자사고 변호사자문비용 지원 특별약관(일명 내편남편 특약)'이 출시 15개월 만에 누적 가입 100만건을 넘어섰다. 이에 DB손보는...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328181",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-67fdc3",
+      "title": "메리츠화재 11월 소비자 관심도 전월비 급등...펫보험·비대면 'N잡' 설...",
+      "description": "연관어로는 기업·브랜드 분야에서 삼성화재, DB손해보험, 현대해상, KB손해보험, 메리츠금융지주, 메리츠증권, 한화손해보험, 한화생명, 롯데손해보험, 삼성생명 등이, 사회 분야에서 청구, 질병, 실손보험, 진단...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612011229175473d0a8833aad_23",
+      "source": "www.thebigdata.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:38:00+09:00"
+    },
+    {
+      "id": "DB저축은행-1916c5",
+      "title": "DB저축은행, 연 3.3% 파킹통장 한도 2억 원으로 확대",
+      "description": "DB그룹 계열 DB저축은행이 연 3.3% 파킹통장의 금리 적용 범위를 확대했다. ▲ DB저축은행 모바일 애플리케이션. [저축은행중앙회 제공] DB저축은행은 'DreamBig보통예금'의 연 3.3% 금리 적용 한도를 1억 원에서 2억...",
+      "url": "https://www.kpinews.kr/newsView/1065587566566169",
+      "source": "www.kpinews.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T13:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-64ac71",
+      "title": "[DB생명 인사추적] 강석진 3년 만에 상무 승진… 박제광 첫 인사서 준법...",
+      "description": "서울대학교 경영학과 출신으로 1991년 DB손해보험에서 직장 생활을 시작했다. 경영기획팀장과 전략혁신팀장 등을 거쳐 2013년 4월부터 임원으로 근무했다. 신사업부문장을 지낸 뒤 2022년 12월 경영기획실장 부사장을...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084921",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2e4420",
+      "title": "[DB손해보험 인사추적] 심재철 부사장 승진… 영업·보상조직 책임자 교...",
+      "description": "DB손해보험,정종표,인사추적 정종표 DB손해보험 대표이사 사장. 사진=DB손해보험 DB손해보험이 1일자로 신사업과 영업, 보상조직의 정기 임원인사를 단행했다. 심재철 신사업부문장이 부사장으로 승진했으며 현열석...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084872",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB생명-64ac71",
+      "title": "[DB생명 인사추적] 강석진 3년 만에 상무 승진… 박제광 첫 인사서 준법...",
+      "description": "사진=DB생명 김준기 창업회장이 세운 DB그룹의 생명보험 계열사 DB생명이 1일자로 강석진을 상무로, 남용국을 담당 임원으로 승진시켜 각각 준법감시본부장과 제휴사업본부장을 맡겼다. 김재명 담당 임원은...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084921",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB증권-610318",
+      "title": "[DB증권 인사추적] 이동규 상무·최문석 담당 승진… 곽봉석 체제 유지",
+      "description": "DB증권,곽봉석,인사추적 곽봉석 DB증권 대표이사 사장. 사진=DB증권 김준기 창업회장이 세운 DB그룹의 증권 계열사 DB증권이 임원 승진 인사를 단행했다. 이동규 Equity솔루션본부장이 상무로, 최문석...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084875",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB캐피탈-64ac71",
+      "title": "[DB생명 인사추적] 강석진 3년 만에 상무 승진… 박제광 첫 인사서 준법...",
+      "description": "DB캐피탈 기타비상무이사를 맡아 2017년 3월 24일과 2018년 3월 23일 각각 재선임됐다. 2019년 3월 22일 DB캐피탈 기타비상무이사직에서 물러났다. DB생명 임원후보추천위원회는 올해 8월 31일 박 사장을 대표이사 후보로...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084921",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB캐피탈",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB캐피탈-2e4420",
+      "title": "[DB손해보험 인사추적] 심재철 부사장 승진… 영업·보상조직 책임자 교...",
+      "description": "1977년 10월생으로 만 49세인 이 담당은 지난해 말 경영관리파트장을 맡았으며 DB캐피탈 기타비상무이사로도 활동했다. 계열사 이사로 2021년 12월 29일 처음 선임됐고 2024년 12월 재선임돼 당시 부여받은 임기는 2027년...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084872",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB캐피탈",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB캐피탈-610318",
+      "title": "[DB증권 인사추적] 이동규 상무·최문석 담당 승진… 곽봉석 체제 유지",
+      "description": "같은 날 기존 SF부문장이었던 박재범 상무는 DB캐피탈 대표이사로 선임됐다. 정동철 상무는 1972년 4월생으로 만 54세다. 목포과학대학교 출신으로 코리아에셋투자증권을 거쳐 2015년 12월 1일 동부증권에 입사했다....",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084875",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB캐피탈",
+      "publishedAt": "2026-12-01T13:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6fd727",
+      "title": "[금융계 동향] DB손해보험·NH농협생명·대신증권",
+      "description": "민주신문=김혜인 기자｜DB손해보험은 한문철TV와 공동 개발한 보행자사고 변호사자문비용 지원 특약의 누적 가입 건수가 지난달 30일 기준 100만 건을 돌파했다고 1일 밝혔다. 지난해 8월 출시 이후 약 1년 3개월 만에...",
+      "url": "http://www.iminju.net/news/articleView.html?idxno=173402",
+      "source": "www.iminju.net",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b8a691",
+      "title": "한화시스템·GS 급등…주주환원 기대에 밸류업 종목 차별화 가속",
+      "description": "대신증권과 현대차증권은 증권업황과 자기자본이익률, 삼성화재와 DB손해보험은 보험 손익과 자본 건전성이 주주환원 여력을 좌우한다. 서울보증보험과 NICE평가정보도 보증·신용정보 사업의 안정적인 수익 기반과 자본...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509964",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b8a691",
+      "title": "한화시스템·GS 급등…주주환원 기대에 밸류업 종목 차별화 가속",
+      "description": "DB하이텍은 파운드리 사업을 중심으로 반도체 수요와 가동률 변화가 중요하며, 넥스트칩은 차량용 반도체와 영상처리 기술을 기반으로 자동차 전장 시장과 연결된다. 소프트웨어·보안 분야의 파수AI와 솔트웨어...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509964",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T13:20:00+09:00"
+    },
+    {
+      "id": "DB증권-efd087",
+      "title": "[월간 ETF] 11月, ‘ACE KPOP포커스’ 수익률 톱 30.62%...K팝·인도 ETF 강...",
+      "description": "설태현 DB증권 연구위원은 에서 ‘엔터테인먼트 업종에서는 신인 라인업 가동과 핵심 아티스트 활동 다변화가 진행되고 있다’고 분석했다. JYP Ent.의 신규 보이그룹 데뷔와 주력 아티스트의 솔로 활동...",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203876",
+      "source": "www.thevaluenews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T13:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6016c7",
+      "title": "DB손보 ‘보행자사고 특약’ 가입 100만건",
+      "description": "DB손해보험이 교통사고 전문 한문철 변호사와 공동 개발한 특약이 인기를 끌고 있다. DB손보는 자동차보험 가입시 선택할 수 있는 ‘보행자사고 변호사자문비용 지원 특별약관’ 누적가입이 출시 15개월 만에 100만건...",
+      "url": "https://www.naeil.com/news/read/610750?ref=naver",
+      "source": "www.naeil.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:08:00+09:00"
+    },
+    {
+      "id": "DB저축은행-c45318",
+      "title": "DB저축은행, 연 3.3% 보통예금 한도 2배로…최대 2억원",
+      "description": "|중앙이코노미뉴스 정재혁 기자|DB저축은행은 1일부터 'DreamBig보통예금'의 연 3.3% 금리 적용 한도를 1억원에서 2억원으로 늘린다고 밝혔다. [사진=DB저축은행] DB저축은행은 1일부터 'DreamBig보통예금'의 연 3.3% 금리...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=567825",
+      "source": "www.joongangenews.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T13:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8aa124",
+      "title": "DB손보, 한문철TV 협업 '보행자사고 자문 특약' 100만건 돌파",
+      "description": "현대경제신문 함동희 기자 | DB손해보험이 한문철 변호사와 공동 개발한 보행자사고 변호사자문 특약의 누적 가입 건수 100만건을 돌파했다. 오는 6일부터는 보장 횟수도 기존 연간 1회에서 최대 2회로 확대한다....",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=268439",
+      "source": "www.finomy.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T13:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b1f511",
+      "title": "보험업계, 고객 권익 보호 장치 강화",
+      "description": "DB손해보험은 보행자사고 변호사 자문 특약의 가입이 100만건을 넘었고, 12월 6일부터 보장을 넓힌다. 신한라이프는 지난달 30일 서울 본사에서 '2026 고객컨설턴트 발표회'를 열었다고 1일 밝혔다. 천상영 사장과 임직원...",
+      "url": "https://www.pressman.kr/news/articleView.html?idxno=104758",
+      "source": "www.pressman.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T12:48:00+09:00"
+    },
+    {
+      "id": "DB저축은행-c74899",
+      "title": "[은행] 우리은행 예·적금 금리 최대 0.25%p 인상·최고 연 8% 적금 출시...",
+      "description": "1일 은행권에 따르면 우리은행은 주요 예·적금 금리를 최대 0.25%포인트 인상하고 최고 연 8% 금리의 적금을 출시했으며 DB저축은행은 연 3.3% 금리 적용 한도를 2억원으로 확대했다. 신한은행과 한화금융은 고객...",
+      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2398192",
+      "source": "www.webeconomy.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T12:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f6b999",
+      "title": "[보험업계 동향] 한화금융ㆍDB손해보험ㆍ신한라이프(12.01)",
+      "description": "확정 DB손해보험이 한문철 변호사와 함께 만든 '보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)'의 누적 가입이 지난달 30일 100만건을 넘었다. 지난해 8월 21일 출시 이후 1년3개월 만이다. 이 특약은...",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804128",
+      "source": "www.weeklytoday.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T12:26:00+09:00"
+    },
+    {
+      "id": "DB저축은행-feb0d3",
+      "title": "[금융권 소식] 신한은행ㆍ우리은행ㆍDB저축은행(12.1)",
+      "description": "■ DB저축은행, 드림빅 보통예금 연 3.3% 금리 적용 한도 2억원으로 확대 DB저축은행은 수시입출금 상품인 'DreamBig 보통예금'의 연 3.3% 금리 적용 한도를 기존 1억원에서 2억원으로 확대한다고 밝혔다. 예치금액 2억원...",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804075",
+      "source": "www.weeklytoday.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T12:26:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0edc90",
+      "title": "DB손해보험 '한문철 특약' 가입 100만 건 돌파 : 보행자 사고 변호사 자...",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 자동차보험 '보행자사고 변호사자문 특약'의 누적 가입 건수가 출시 1년3개월 만에 100만 건을 넘어섰다. 이 특약은 보행자나 자전거 등과의 교통사고로 과실 분쟁이...",
+      "url": "https://www.huffingtonpost.kr/article/262545",
+      "source": "www.huffingtonpost.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T12:16:00+09:00"
+    },
+    {
+      "id": "DB자산운용-51c6b2",
+      "title": "[데이터 뉴스] 금융사 연수비 ②: ETF 운용사 17곳, 연수비 29억원…증가...",
+      "description": "이 밖에 DB자산운용(1억1844만원)과 신한자산운용(1억203만원)까지 모두 7곳이 올해 1~9월 연수비로 1억원 이상을 썼다. ◆ 1인당 연수비 삼성 235.9만원…한국투자신탁 92.3만원으로 2위 임직원 수를 고려해도...",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=203705",
+      "source": "www.thevaluenews.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-01T11:30:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e793df",
+      "title": "DB하이텍, 삼성·TSMC 떠난 8인치 '풀가동'… 3분기 영업이익률 22%",
+      "description": "대형 파운드리(반도체 위탁생산) 업체들이 발을 빼는 8인치 시장에서 DB하이텍이 공장을 사실상 풀가동하고 있다. TSMC와 삼성전자가 12인치 첨단 공정에 집중하며 8인치 생산을 줄이는 사이, 인공지능(AI)...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304228",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T11:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-40e55d",
+      "title": "DB손보 \"'보행자사고 변호사 자문 특약' 누적 가입 100만건 넘어\"",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 보행자사고 변호사 자문 특약의 누적 가입 건수가 100만건을 넘어섰다고 1일 밝혔다. DB손보에 따르면 지난해 8월 21일 출시된 '보행자사고 변호사자문비용 지원 특별약관'은...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329205",
+      "source": "www.thepublic.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T11:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7959c5",
+      "title": "DB손해보험, 보행자 사고 법률지원 강화…변호사 자문 특약 가입 100만건...",
+      "description": "사진=DB손해보험. DB손해보험이 보행자 사고 과실 분쟁에 대비한 법률 지원을 확대한다. 관련 특약 가입이 100만건을 넘어선 데 맞춰 보험기간 중 보장 횟수를 두 배로 늘리기로 했다. DB손해보험은 한문철 변호사와 공동...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430796",
+      "source": "daily.hankooki.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T11:24:00+09:00"
+    },
+    {
+      "id": "DB생명-8e425b",
+      "title": "DB생명, KCPI 우수기업 선정… GA와 손잡고 판매현장 소비자보호 강화",
+      "description": "올해 KCPI에서 생명보험 산업 우수 등급을 받은 DB생명은 소비자가 상품을 설명받고 가입하는 법인보험대리점(GA) 현장에서부터 불편과 오인을 줄이는 데 공을 들이고 있다. DB생명은 2021년부터 GA를 직접 방문해 민원...",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=402024",
+      "source": "www.fntoday.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T11:12:00+09:00"
+    },
+    {
+      "id": "DB증권-ba7e55",
+      "title": "KB금융·하나금융지주 주목…배당·자사주 소각에 밸류업 부각",
+      "description": "증권업종에서는 미래에셋증권과 유안타증권, DB증권, 키움증권이 밸류업 관련주로 거론된다. 증시 거래대금과 자산관리 수익, 투자은행(IB) 사업의 회복 여부가 실적에 영향을 미치는 가운데 다우데이타도 금융·IT 관련...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509940",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-01T11:06:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ba7e55",
+      "title": "KB금융·하나금융지주 주목…배당·자사주 소각에 밸류업 부각",
+      "description": "반도체와 IT 분야에서는 SK하이닉스와 DB하이텍, ISC 등이 관심을 받고 있다. SK하이닉스는 AI 메모리 시장 성장에 따른 실적 확대가 핵심 투자 요인이다. DB하이텍은 반도체 파운드리 사업의 수익성과 가동률이 중요하며...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509940",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T11:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-cfd119",
+      "title": "보험업권, 증안펀드 증액 방향에 공감…출자 여력 살핀다",
+      "description": "손해보험업권에서는 삼성화재가 1950억원, 현대해상 1050억원, DB손해보험 1000억원, 메리츠화재 500억원을 각각 약정했다. 보험사들은 대체로 기존 약정액에 대해서는 납입이 가능하다는 취지로 회신했다. 다만 추가 출자...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014355500?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T11:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a4110f",
+      "title": "DB손보-한문철 콜라보 통했다… ‘보행자사고 변호사자문 특약’ 100만건...",
+      "description": "DB손해보험이 국내 대표 교통사고 전문 법률가 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'(내편남편 특약) 누적가입건수가 지난달 기준 100만건을 돌파했다고 밝혔다. 고객 성원에...",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062082?sid=101",
+      "source": "www.dt.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:59:00+09:00"
+    },
+    {
+      "id": "DB손해보험-43fb86",
+      "title": "DB손보, 한문철 협업 통했다…변호사자문 특약 100만건 가입",
+      "description": "포쓰저널 박소연 기자 이미지=DB손해보험 DB손해보험이 한문철 변호사와의 협업을 통해 운전자들의 교통사고 과실 분쟁에 대응하는 법률 지원 서비스를 제공하며 가입 성과를 거두고 있다. 보행자와의 사고뿐 아니라...",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2123091",
+      "source": "www.4th.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:58:00+09:00"
+    },
+    {
+      "id": "DB하이텍-34cecc",
+      "title": "전력반도체 관련주 신바람… AI 데이터센터·전기차 전력 효율 수요 확...",
+      "description": "전력반도체 생산 분야에서는 DB하이텍도 관련 기업으로 꼽힌다. 아날로그 및 전력관리 반도체 생산 경험을 바탕으로 전력반도체 수요 확대와 파운드리 가동률 변화가 향후 실적에 미칠 영향이 관심사다. 전력반도체...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509931",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T10:54:00+09:00"
+    },
+    {
+      "id": "DB하이텍-a7f069",
+      "title": "설계·제조·패키징 '삼박자' 호조…비메모리 관련주에 매수 봇물",
+      "description": "삼성전자와 SK하이닉스, DB하이텍을 비롯해 세미파이브, 알파칩스, 오픈엣지테크놀로지, 퀄리타스반도체, 아나패스, 에이디테크놀로지, 어보브반도체, 지니틱스, 아이앤씨, 에이직랜드, 아이언디바이스, 앤씨앤...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509930",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T10:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f6eb83",
+      "title": "DB손보, ‘내편남편 특약’ 누적 가입 수 100만 건 돌파…“보험 영업 채...",
+      "description": "실 데이터 입증할 개별 상품 데이터 공개 요청은 정작 거부…사측, “개별 수치 공개는 불가” 한문철TV 협업 성과 강조…영업채널 성과 평가에는 선 그어 DB손해보험(005830)이 한문철 변호사와 공동 개발한...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838470",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1a3983",
+      "title": "DB손해보험, 보행자사고 특약 100만건 돌파…DB생명, GA 소비자보호 강화",
+      "description": "DB손보, 12월 6일부터 변호사 자문비용 보장 연 1회→최대 2회 확대 DB생명, 제휴 GA 14개사와 소비자보호 협업 성과 공유·내부통제 논의 ▲ DB손해보험의 '보행자사고 변호사자문비용 지원 특약' 누적 가입 건수가...",
+      "url": "https://sateconomy.co.kr/news/view/1065574327365894",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:46:00+09:00"
+    },
+    {
+      "id": "DB생명-1a3983",
+      "title": "DB손해보험, 보행자사고 특약 100만건 돌파…DB생명, GA 소비자보호 강화",
+      "description": "DB생명은 법인보험대리점(GA)과 협력해 금융소비자 보호와 내부통제 강화에 나섰다. 1일 보험업계에 따르면 DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입...",
+      "url": "https://sateconomy.co.kr/news/view/1065574327365894",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T10:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8ced3b",
+      "title": "DB손보, 보행자사고 법률지원 특약 가입 100만건 돌파… 보장 횟수도 확...",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 보행자사고 변호사자문비용 지원 특약의 누적 가입 건수가 100만건을 넘어섰다/ DB손해보험 제공 DB손해보험이 교통사고 발생 시 운전자의 법률적 대응을 지원하기 위해 선보인...",
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159639",
+      "source": "www.koreaittimes.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:36:00+09:00"
+    },
+    {
+      "id": "DB저축은행-6099cb",
+      "title": "DB저축銀, 파킹통장 한도 2억원으로 확대…금리 3.3%",
+      "description": "별도 우대조건 없이 금리 혜택 제공 아주경제=김윤섭 기자 angks678@ajunews.com DB저축은행이 파킹통장(수시입출금 통장)의 고금리 적용 한도를 두 배로 확대한다. [사진=DB저축은행] DB저축은행이 파킹통장(수시입출금...",
+      "url": "https://www.ajunews.com/view/20261201101814350",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T10:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c0964a",
+      "title": "DB손보, 보행자사고 변호사자문 특약 100만건 돌파…보장 확대",
+      "description": "라이센스뉴스 = 이소라 기자 | DB손해보험이 교통사고 과실분쟁에 대응하는 운전자의 법률비용 지원 범위를 넓힌다. DB손해보험은 지난달 30일 기준 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입 건수가...",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212316",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a44c5d",
+      "title": "수익성 우려에… 교보생명, 악사손보 인수 장기 검토로 선회",
+      "description": "삼성화재·DB손해보험·현대해상·KB손해보험 등 대형 손보사 4곳의 올해 1~10월 누적 자동차보험 손해율은 단순 평균 84.3%로 집계됐다. 최근 자동차보험 업황이 악화하며 손익분기점으로 여겨지는 80%를 상회하고 있다....",
+      "url": "https://n.news.naver.com/mnews/article/366/0001208456?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8a5242",
+      "title": "[보험브리핑] 한화금융 PLUS, 'PLUS 63 멤버십' 출시 외",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특약'의 누적 가입 건수가 지난달 30일 기준 100만건을 넘어섰다고 1일 밝혔다. 이 특약은 보행자와 자전거·개인형 이동장치(PM)·킥보드 관련...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644455",
+      "source": "www.seoulfn.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:26:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7ef429",
+      "title": "[인사] DB하이텍·DB글로벌칩",
+      "description": "◇ 부사장 승진 △공정개발센터장 최용건 ◇ 상무 신규 선임 △기술개발실 개발3팀장 정주환 [DB글로벌칩] ◇ 상무 신규 선임 △Nebula AI 사업담당 김대봉",
+      "url": "https://n.news.naver.com/mnews/article/031/0001079891?sid=105",
+      "source": "www.inews24.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T10:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-cc295f",
+      "title": "DB손보 '보행자사고 변호사자문 특약' 가입 100만건 돌파",
+      "description": "보행자 사고 이후 과실비율을 둘러싼 분쟁에 대비하기 위해 변호사 자문을 보장하는 자동차보험 특약에 대한 관심이 높아지고 있다 DB손해보험은 지난달 30일 기준 교통사고 전문 법률가 한문철 변호사와 함께 개발한...",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94140",
+      "source": "www.insnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-84c7cb",
+      "title": "DB손해보험 '보행자사고 변호사자문 특약', 누적 가입 100만건 돌파",
+      "description": "DB손해보험이 교통사고 과실 분쟁에 대비해 출시한 보험 특약의 누적 가입 건수가 100만건을 넘어섰다. DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입 건수가...",
+      "url": "http://www.kdfnews.com/news/articleView.html?idxno=191641",
+      "source": "www.kdfnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5f1559",
+      "title": "DB손보 ‘보행자사고 변호사자문 특약‘ 누적가입 100만건",
+      "description": "DB손해보험의 ‘보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)’ 누적가입건수가 100만 건을 돌파했다. DB손보는 교통사고 전문 법률가 한문철 변호사와 공동 개발한 해당 특약이 이 같은 성과를 냈다고 1일...",
+      "url": "https://www.g-enews.com/view.php?ud=202612010955418503a6e8311f64_1",
+      "source": "www.g-enews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-75ac74",
+      "title": "DB손해보험 '보행자사고 변호사자문 특약', 출시 1년3개월 만에 100만건...",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)' 누적가입건수가 지난 11월 30일 기준 100만건을 돌파했다고 밝혔다. 지난해 8월 21일 출시된 이 특약은 출시 약...",
+      "url": "https://www.pennmike.com/news/articleView.html?idxno=133186",
+      "source": "www.pennmike.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:08:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7fc3d8",
+      "title": "DB손보 ‘한문철 특약’ 1년3개월 만에 가입 100만건…보장 연 2회로 늘...",
+      "description": "DB손해보험은 한문철 변호사와 함께 개발한 ‘보행자사고 변호사자문비용 지원 특별약관(내편남편 특약)’의 누적 가입 건수가 지난달 30일 기준 100만건을 넘었다고 1일 밝혔다. 이 특약은 지난해 8월 21일 출시됐고...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002730805?sid=101",
+      "source": "biz.heraldcorp.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:07:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5098a2",
+      "title": "DB손보, 보행자사고 변호사자문 특약 가입 100만건 돌파",
+      "description": "DB손해보험이 교통사고 전문 법률가 한문철 변호사와 함께 만든 '보행자사고 변호사자문비용 지원 특별약관' 가입이 100만건을 넘어섰다. 지난해 8월 출시 이후 1년 3개월만이다. 1일 DB손보에 따르면 이 특약은 보행자뿐...",
+      "url": "http://www.newscape.co.kr/news/articleView.html?idxno=126211",
+      "source": "www.newscape.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T10:06:00+09:00"
+    },
+    {
+      "id": "DB하이텍-f8fb48",
+      "title": "[인사] DB그룹",
+      "description": "◇ 승진 ▲ DB하이텍 공정개발센터장 최용건 ◇ 상무 신규 선임 ▲ DB그룹 홍보실장 강종호 ▲ DB하이텍 기술개발실 개발3팀장 정주환 ▲ DB글로벌칩 Nebula AI 사업담당 김대봉 ▲ DB월드 리츠추진팀장 겸...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=644456",
+      "source": "www.seoulfn.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T10:03:00+09:00"
+    },
+    {
+      "id": "DB손해보험-69e976",
+      "title": "DB손해보험, 보행자사고 변호사자문 특약 100만건 돌파",
+      "description": "문화경제 CNB저널 | CNB저널 | 씨앤비저널 DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입 건수가 지난달 30일 기준 100만건을 돌파했다고 1일 밝혔다. 지난해 8월...",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=323252",
+      "source": "www.cnbizm.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c199cf",
+      "title": "DB손보, '한문철 특약' 인기…1년 3개월 만에 100만건",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특약'의 누적 가입 건수가 100만건을 넘어섰다. DB손해보험은 국내 대표 교통사고 전문 법률가 한문철 변호사와 공동 개발한 '보행자사고...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=370956",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e47b9a",
+      "title": "DB손보, 한문철TV 협업한 '보행자사고 변호사자문 특약' 누적가입 100만...",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관' 누적가입건수가 어제 100만 건을 돌파했다. 보행자 뿐 아니라 자전거, 개인형 이동장치(PM), 킥보드 등과의 사고에서 당사자 간...",
+      "url": "https://www.globale.co.kr/news/articleView.html?idxno=41953",
+      "source": "www.globale.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0d7464",
+      "title": "스폰서드 콘텐트 - 기업이 사회공헌을 위해 자원봉사센터를 찾는 이유",
+      "description": "안전  보험회사가 찾은 답, 생활 속 안전 DB손해보험은 보험회사가 가장 잘할 수 있는 사회공헌을 '안전'에서 찾았다. 센터는 이를 시민이 일상에서 실천할 수 있는 활동으로 구체화했다. 센터와 DB손해보험은 가정 내 화재...",
+      "url": "https://www.forbeskorea.co.kr/news/articleView.html?idxno=403002",
+      "source": "www.forbeskorea.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d90f14",
+      "title": "DB손해보험, 한문철TV 특약 가입 100만건 돌파…보장 연 2회로 확대",
+      "description": "더트래커 강혜림 기­자 raak@thetracker.co.kr 더트래커 = 강혜림 기자DB손해보험이 보행자 사고 관련 법률 분쟁에 대비한 운전자 보험 보장을 확대한다. 한문철 변호사와 공동 개발한 특약이 출시 1년여 만에 누적 가입...",
+      "url": "https://thetracker.co.kr/View.aspx?No=4337132",
+      "source": "thetracker.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0b133d",
+      "title": "한문철 변호사 손잡은 DB손보 특약, 1년 3개월 만에 100만 돌파",
+      "description": "DB손해보험이 한문철 변호사와 손잡고 내놓은 보행자 사고 법률 지원 특약이 출시 1년여 만에 가입자 100만명을 넘어섰다. DB손해보험(대표 정종표)은 교통사고 전문 법률가인 한문철 변호사와 공동 기획한 '보행자사고...",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141368",
+      "source": "www.newslock.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f14823",
+      "title": "DB손보·한문철 협업 통했다…보행자사고 특약 가입 100만건 돌파",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특약'의 누적 가입 건수가 지난달 30일 기준 100만건을 돌파했다고 1일 밝혔다. 이 특약은 자동차와 보행자, 자전거, 개인형 이동장치(PM)...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304169",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3ff291",
+      "title": "DB손보, 보행자사고 변호사자문 특약 가입 100만건 돌파…보장 확대",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 보행자사고 변호사자문비용 지원 특약 보장 범위 강화에 나섰다. DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'(내편남편 특약)의...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=219080",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:24:00+09:00"
+    },
+    {
+      "id": "DB하이텍-70732b",
+      "title": "[인사] DB그룹 임원",
+      "description": "◇DB ▲강 종 호(그룹 홍보실장) ◇DB하이텍 <부사장 승진> ▲최 용 건(공정개발센터장) <상무 선임> ▲정 주 환(기술개발실 개발3팀장) ◇DB글로벌칩 <상무 선임> ▲김 대 봉(Nebula AI 사업담당) ◇DB월드 <상무 선임...",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889019",
+      "source": "www.getnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-01T09:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2f5f33",
+      "title": "DB손보, 보행자사고 변호사자문 특약 100만건 돌파",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'의 누적 가입 건수가 지난달 30일 기준 100만건을 넘어섰다. DB손보는 오는 6일 책임개시 계약부터 해당 특약의 보장 횟수를 기존...",
+      "url": "http://www.press9.kr/news/articleView.html?idxno=87327",
+      "source": "www.press9.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9879ac",
+      "title": "DB손보, 보행자사고 변호사자문 특약 100만건 돌파…출시 1년3개월 만",
+      "description": "6일부터 사고당 50만원·연간 최대 2회 보장 아주경제=김지윤 기자 yoon0930@ajunews.com DB손해보험이 교통사고 과실 분쟁에 대비할 수 있는 변호사자문 특약의 보장 범위를 확대한다. DB손해보험은 한문철 변호사와 공동...",
+      "url": "https://www.ajunews.com/view/20261201090632957",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-aaca4f",
+      "title": "DB손해보험, 보행자사고 변호사자문 특약 보장 확대",
+      "description": "출시 약 1년3개월 만에 누적 가입 100만 건 돌파DB손해보험이 교통사고 과실 분쟁에 따른 운전자의 법률비용 부담을 줄이기 위해 변호사자문비용 지원 특약의 보장 횟수를 확대한다. 1일 DB손해보험에 따르면 회사가...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=142206",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3be43b",
+      "title": "손보사 8곳, 기본자본비율 80% 미만…대형사 2곳 콜옵션 요건 미달",
+      "description": "대형사 가운데 DB손해보험(95.4%)과 현대해상(81.3%)은 80%를 넘겼지만 요구자본만큼의 기본자본은 갖추지 못했다. 대형 5개사 중 기본자본비율이 100%를 웃돈 곳은 삼성화재(210.3%)뿐이었다. 삼성화재도...",
+      "url": "https://www.raonnews.com/news/article.html?no=63220",
+      "source": "www.raonnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:10:00+09:00"
+    },
+    {
+      "id": "DB손해보험-09673d",
+      "title": "[월간 보험업계기상도]11월 보험업계, 교보생명 ‘하락 전환’…미래에...",
+      "description": "DB손해보험도 ‘하락 전환’으로 집계됐다. 둘째 주 누적 연결 순이익이 1조5605억원으로 전년 동기보다 10.5% 늘어 ‘맑음’을 받았고 후반에는 초기 실손보험 할인제도 안내와 계열 운용사 펀드 투자 약정에 각각...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=838343",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:08:00+09:00"
+    },
+    {
+      "id": "DB저축은행-96aa76",
+      "title": "웰컴저축 3분기 순익 1위…OK·한투 순익 90% 이상 날아가",
+      "description": "DB저축은행은 연체율이 2.28%로 가장 낮았다. PF 대출 잔액 축소에도 PF 연체율이 늘어나는 현상도 나타나고 있다. 교보SBI저축은행의 PF 대출 잔액은 242억원에서 167억원으로 감소했지만 연체액은 31억원에서...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447351",
+      "source": "news.einfomax.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-01T09:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e2497f",
+      "title": "DB손보, 보행자사고 변호사자문 특약 100만건 돌파…보장 확대",
+      "description": "DB손해보험이 한문철 변호사와 공동 개발한 보행자사고 변호사자문비용 지원 특약의 누적 가입 건수가 100만건을 넘어섰다. DB손보는 지난달 30일 기준 '보행자사고 변호사자문비용 지원 특별약관'(내편남편 특약)의...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003161278?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f215b6",
+      "title": "DB손보, 보행자사고 변호사 자문 특약 100만건 돌파…연 2회로 보장 확대",
+      "description": "DB손해보험은 한문철 변호사와 공동 개발한 '보행자사고 변호사자문비용 지원 특별약관'이 지난달 30일 기준 누적 가입 100만건을 넘어섰다고 1일 밝혔다. 지난해 8월 21일 출시 이후 약 1년 3개월 만이다. 오는 6일 보장이...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003491623?sid=101",
+      "source": "www.etnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c85520",
+      "title": "DB손보, '보행자사고 변호사 자문비' 가입 100만건 돌파",
+      "description": "DB손해보험이 교통사고 전문 법률가 한문철 변호사와 공동 개발한 자동차보험 '보행자사고 변호사 자문비용 지원 특약' 가입 건수가 100만건을 돌파했다. 1일 DB손보에 따르면 지난해 8월 21일 출시한 보행자사고 변호사...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314545",
+      "source": "www.fetv.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-940f97",
+      "title": "DB손보 '한문철 특약' 100만건 돌파…6일부터 보장 횟수 연 2회로 확대",
+      "description": "보행자나 전동킥보드 등과의 교통사고 발생 시 억울한 과실 비율 산정과 법적 분쟁을 막아주는 DB손해보험의 법률 지원 특약이 출시 1년3개월 만에 100만명의 선택을 받았다. DB손해보험은 고객 성원에 힘입어 이달...",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88670",
+      "source": "www.pointe.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-01T09:02:00+09:00"
+    },
+    {
+      "id": "DB생명-7dc741",
+      "title": "[뉴스 앤 데이터] <1>생명보험 7사 이사회 10명 중 7명 독립이사…삼성...",
+      "description": "삼성생명과 DB생명에서는 대표이사와 경영지원실장이 이사회에 참여한다. 교보생명의 사내이사는 기획·지원 업무를 총괄하는 신창재 대표이사와 보험사업을 담당하는 조대규 대표이사 사장이다. 미래에셋생명은...",
+      "url": "https://www.seoultimes.news/news/article.html?no=2000102697",
+      "source": "www.seoultimes.news",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T09:00:00+09:00"
+    },
+    {
+      "id": "DB생명-0f9e1e",
+      "title": "생보사 기본자본비율 22곳 중 20곳 하락…대형사도 기준선 미달",
+      "description": "2분기에는 금리 상승으로 보험계약부채 평가액이 줄면서 동양생명과 DB생명 등의 기본자본비율이 높아졌다. 교보생명은 금리 상승으로 금융상품 평가손실이 커진 점을 지급여력비율 하락 원인으로 들었다....",
+      "url": "https://www.raonnews.com/news/article.html?no=63215",
+      "source": "www.raonnews.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T08:24:00+09:00"
+    },
+    {
+      "id": "DB생명-24fc56",
+      "title": "자회사형 GA, 계열사 의존도 제각각…상품 판매전략 차이 뚜렷",
+      "description": "이어 KB라이프 4.5%, 신한라이프 3.9%, 미래에셋생명 2.4%, DB생명 2.2% 순으로 나타났다. 최근 1년 누적 실적에서도 한화생명의 비중은 77.1%에 달했다. 반면 AIA프리미어파트너스는 비계열 보험사들이 판매 상위권을...",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110754",
+      "source": "www.fins.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-01T08:08:00+09:00"
+    },
     {
       "id": "DB생명-74877e",
       "title": "[BS모닝] 전문가 위촉부터 GA 협력까지…생보업계, 소비자보호 강화",
@@ -27,15 +1395,6 @@ const NEWS_DATA = {
       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611271504080960104160",
       "source": "www.thebell.co.kr",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-12-01T07:02:00+09:00"
-    },
-    {
-      "id": "DB저축은행-72e3d5",
-      "title": "[더벨]DB하이텍, 공정개발센터 신설 '최용건 부사장 주축'",
-      "description": "앞서 DB하이텍은 DB저축은행이 보유한 토지와 건물을 취득하면서 추론용 엣지 AI 데이터센터 건설을 예고했다. 이미 학습된 AI 모델을 기반으로 고객에게 실시간 서비스를 제공하는 시설이다. DB하이텍은 자사와...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301057076640107133",
-      "source": "www.thebell.co.kr",
-      "subsidiary": "DB저축은행",
       "publishedAt": "2026-12-01T07:02:00+09:00"
     },
     {
@@ -345,12 +1704,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-30T16:39:00+09:00"
     },
     {
-      "id": "DB손해보험-b25b31",
+      "id": "DB하이텍-b25b31",
       "title": "주주환원 기대에 금융·지주사 관심…SK스퀘어 기업가치 재평가",
-      "description": "삼성화재와 DB손해보험은 보험 손익과 투자 수익, 자본 적정성이 주주환원 여력을 좌우한다. 서울보증보험과 NICE평가정보도 금융·보증 및 신용정보 사업의 안정적인 수익 기반과 자본 효율성이 관심 요인이다. 금융주의...",
+      "description": "DB하이텍은 파운드리 업황과 수익성 회복 여부가 실적을 좌우하는 만큼 밸류업 정책과 본업의 경쟁력을 함께 살펴야 한다. AI 서버와 데이터센터 투자 확대 기대는 이수페타시스의 상승 배경으로 꼽힌다. 이수페타시스는...",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509674",
       "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB손해보험",
+      "subsidiary": "DB하이텍",
       "publishedAt": "2026-11-30T16:36:00+09:00"
     },
     {
@@ -360,15 +1719,6 @@ const NEWS_DATA = {
       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453271",
       "source": "www.businesspost.co.kr",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-11-30T16:36:00+09:00"
-    },
-    {
-      "id": "DB하이텍-b25b31",
-      "title": "주주환원 기대에 금융·지주사 관심…SK스퀘어 기업가치 재평가",
-      "description": "DB하이텍은 파운드리 업황과 수익성 회복 여부가 실적을 좌우하는 만큼 밸류업 정책과 본업의 경쟁력을 함께 살펴야 한다. AI 서버와 데이터센터 투자 확대 기대는 이수페타시스의 상승 배경으로 꼽힌다. 이수페타시스는...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509674",
-      "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB하이텍",
       "publishedAt": "2026-11-30T16:36:00+09:00"
     },
     {
@@ -552,15 +1902,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-11-30T13:58:00+09:00"
     },
     {
-      "id": "DB손해보험-040a28",
-      "title": "LG이노텍 13% 급등에 키움증권도 '질풍노도'… 코리아 밸류업 종목에 무...",
-      "description": "삼성화재와 DB손해보험 역시 보험업의 안정적인 이익 창출력과 주주환원 정책이 투자 판단의 주요 요소로 꼽힌다. 전력 인프라 관련 종목에도 관심이 이어진다. 효성중공업과 HD현대일렉트릭, LS ELECTRIC은 글로벌...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509559",
-      "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-11-30T13:56:00+09:00"
-    },
-    {
       "id": "DB하이텍-040a28",
       "title": "LG이노텍 13% 급등에 키움증권도 '질풍노도'… 코리아 밸류업 종목에 무...",
       "description": "반도체 분야에서는 SK하이닉스와 삼성전자를 비롯해 DB하이텍, 동진쎄미켐, 피에스케이, 주성엔지니어링, 파크시스템스, 코미코, 티씨케이, 한미반도체, 리노공업, 넥스틴, HPSP, 솔브레인, 한솔케미칼 등이 관련 종목으로...",
@@ -594,15 +1935,6 @@ const NEWS_DATA = {
       "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5988",
       "source": "www.newsmap.co.kr",
       "subsidiary": "DB생명",
-      "publishedAt": "2026-11-30T13:48:00+09:00"
-    },
-    {
-      "id": "DB증권-495aab",
-      "title": "\"저PBR 지주사도 다시 보자\"… HD현대·POSCO홀딩스 밸류업 기대감 부각",
-      "description": "미래에셋증권과 DB증권, 유안타증권도 관련 종목군에 포함된다. 증시 거래 활성화에 따른 수익 개선 기대와 함께 자본정책 변화가 주가에 영향을 미칠 수 있는 분야다. 반도체와 정보기술 분야에서는 SK하이닉스와 ISC...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509557",
-      "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB증권",
       "publishedAt": "2026-11-30T13:48:00+09:00"
     },
     {
