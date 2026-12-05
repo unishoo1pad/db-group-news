@@ -1,7 +1,79 @@
-// 자동 생성 파일 — 2026-12-05
+// 자동 생성 파일 — 2026-12-06
 const NEWS_DATA = {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "articles": [
+    {
+      "id": "DB손해보험-e6090d",
+      "title": "국내 보험사 해외법인 10년새 28→40곳…한화생명 3배 확대, DB손보 美 확...",
+      "description": "손보사 중에서는 DB손해보험이 5곳에서 8곳으로 3곳(60.0%) 늘려 증가 폭이 가장 컸다. DB손보는 2020년 미국 투자자문 법인을 세우고 2021년 미국 손해사정업체 존뮬렌을 인수한 데 이어, 국내 보험사 가운데 처음으로...",
+      "url": "https://www.ceoscoredaily.com/page/view/2026112821254530305",
+      "source": "www.ceoscoredaily.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-06T07:00:00+09:00"
+    },
+    {
+      "id": "DB자산운용-78d403",
+      "title": "[이주의 상장ETF] 커버드콜·국고채·파운드리·美반도체·마이크론",
+      "description": "12월 둘째 주 하나자산운용, DB자산운용, NH아문디자산운용, 키움투자자산운용, 신한자산운용의 상장지수펀드(ETF) 5개 종목이 8일 유가증권시장(코스피)에 상장한다. ◆ 1Q 200커버드콜액티브 하나자산운용의 '1Q...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002678",
+      "source": "it.chosun.com",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-06T06:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-cd98fe",
+      "title": "시가 3.3배 챙긴 이병철 다올 회장… 다시 불붙은 ‘의무공개매수’ 딜...",
+      "description": "지분 9.73%를 가진 2대주주 DB손해보험은 이 회장과 경영권 분쟁을 벌였던 김기수 전 대표 측 지분을 사들여 현재 자리에 오른 곳입니다. 이번 딜에서도 인수 후보로 거론됐지만 프리미엄을 나눌 기회는 얻지 못한 것으로...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689769?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-06T06:02:00+09:00"
+    },
+    {
+      "id": "DB증권-90d6a6",
+      "title": "[2027 증시 앵글⑭] 이병건 DB증권 센터장 \"내년 증시 상고하저…상반기...",
+      "description": "<편집자 주> 이병건 DB증권 리서치센터장이 2027년 국내 증시 전망을 제시했다. [사진=DB증권 / 편집=챗GPT, 뉴스투데이] [뉴스투데이=김소연 기자] \"내년 국내 증시는 상고하저 흐름을 예상합니다. 상반기에는 실적에 비해...",
+      "url": "https://www.news2day.co.kr/article/20261204500007",
+      "source": "www.news2day.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-06T04:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c97c2e",
+      "title": "[단독] 사이먼글로벌보험중개 해킹…주민번호·질병 진단명 유출 위험,...",
+      "description": "사이먼글로벌보험중개는 지난 12월 1일 이창수 전 DB손해보험 부사장을 신임 대표이사로 선임했으며, 12월 3일 개인정보 유출 사고에 대한 사과문을 공개했다. 회사는 보험사나 금융기관을 사칭하는 전화·문자·이메일에...",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=209980",
+      "source": "www.dailysecu.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-05T16:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-cf6c42",
+      "title": "한은, 극한 기후충격 시 손보 9곳 추가 손실 54.7조 추정",
+      "description": "분석 대상 손보사는 삼성화재·현대해상·DB손해보험·KB손해보험·메리츠화재·한화손해보험·롯데손해보험·흥국화재·NH농협손해보험이다. 이번 손실액은 2026~2030년 정상적인 상황을 가정한 기준 시나리오 대비...",
+      "url": "http://sateconomy.co.kr/news/view/1065574435320868",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-05T09:58:00+09:00"
+    },
+    {
+      "id": "DB생명-9cc320",
+      "title": "\"보험금 신속 지급이 경쟁력\"…보험사들 AI로 속도 높인다",
+      "description": "생명보험사들도 심사 자동화를 통해 지급 효율을 높이고 있다. 교보생명의 신속 지급 소요 시간은 0.24일, DB생명은 0.30일로 집계됐다. 교보생명은 AI 자동 심사 시스템과 광학문자인식(OCR) 기술을 활용해 청구 서류...",
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432416",
+      "source": "daily.hankooki.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-05T09:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-58a03d",
+      "title": "보험사 연말 자본확충 러시…흥국화재 최대 1,500억원 추진",
+      "description": "삼성화재·DB손해보험·현대해상·KB손보 등 대형 손보사 4곳의 평균인 223.50%보다 25.50%포인트 낮다. 경과조치는 신지급여력제도 도입에 따른 보험사의 급격한 자본 부담을 완화하기 위해 마련된 제도다. 흥국화재는...",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110822",
+      "source": "www.fins.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-05T08:08:00+09:00"
+    },
     {
       "id": "DB손해보험-0a0892",
       "title": "과실분쟁·드론 사고까지… 손보사 '보장 사각지대' 공략",
@@ -165,12 +237,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-04T16:56:00+09:00"
     },
     {
-      "id": "DB증권-860ae9",
+      "id": "DB캐피탈-860ae9",
       "title": "[증권社 인사추적] 48세 전무·50세 부사장… 리서치 수장 3명 승진·1명...",
-      "description": "미래에셋증권,삼성증권,SK증권,대신증권,DB증권,IBK투자증권,증권업계,정기임원인사,인사추적 증권사 6곳의 2027년도 정기 임원인사 현황 및 주요 인선 내용. 사진=AI 생성 이미지 증권업계의 올해 연말 인사에서...",
+      "description": "박재범은 SF부문장 상무를 거쳐 올해 3월 DB캐피탈 대표이사로 이동했다. 최문석 경영기획본부장은 1974년 11월생으로 만 52세다. 중앙대학교에서 경영학 석사학위를 받았으며 HMC투자증권을 거쳐 2008년 9월 8일...",
       "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085581",
       "source": "www.newsclaim.co.kr",
-      "subsidiary": "DB증권",
+      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-12-04T16:52:00+09:00"
     },
     {
@@ -180,15 +252,6 @@ const NEWS_DATA = {
       "url": "https://www.joongangenews.com/news/articleView.html?idxno=568982",
       "source": "www.joongangenews.com",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-12-04T16:52:00+09:00"
-    },
-    {
-      "id": "DB캐피탈-860ae9",
-      "title": "[증권社 인사추적] 48세 전무·50세 부사장… 리서치 수장 3명 승진·1명...",
-      "description": "박재범은 SF부문장 상무를 거쳐 올해 3월 DB캐피탈 대표이사로 이동했다. 최문석 경영기획본부장은 1974년 11월생으로 만 52세다. 중앙대학교에서 경영학 석사학위를 받았으며 HMC투자증권을 거쳐 2008년 9월 8일...",
-      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085581",
-      "source": "www.newsclaim.co.kr",
-      "subsidiary": "DB캐피탈",
       "publishedAt": "2026-12-04T16:52:00+09:00"
     },
     {
@@ -372,15 +435,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-04T13:02:00+09:00"
     },
     {
-      "id": "DB손해보험-ec4780",
-      "title": "[iN The Scene] 정종표 DB손보 대표 ‘사람살리는금융’ 캠페인 동참",
-      "description": "인더뉴스 문승현 기자ㅣ정종표 DB손해보험 대표는 \"고객과 사회로부터 신뢰받는 보험사로 금융취약계층 보호와 안전하고 건강한 금융환경 조성에 앞장서겠다\"고 말했다. 정종표 대표는 서민금융진흥원 주관 '사람 살리는...",
-      "url": "https://www.inthenews.co.kr/news/article.html?no=95491",
-      "source": "www.inthenews.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-04T11:50:00+09:00"
-    },
-    {
       "id": "DB증권-ec4780",
       "title": "[iN The Scene] 정종표 DB손보 대표 ‘사람살리는금융’ 캠페인 동참",
       "description": "가치 바탕으로 금융소비자 보호와 상생금융 실천 중요성을 알리고 보험사로서 사회적 책임을 다하기 위해 지속적으로 노력하고 있다. 정종표 대표는 릴레이 다음 주자로 곽봉석 DB증권 대표를 추천했다. 사진ㅣDB손해보험",
@@ -424,15 +478,6 @@ const NEWS_DATA = {
       "source": "www.pinpointnews.co.kr",
       "subsidiary": "DB하이텍",
       "publishedAt": "2026-12-04T10:12:00+09:00"
-    },
-    {
-      "id": "DB손해보험-d94966",
-      "title": "[사회공헌] BNK경남은행 등 7개 기관, 스타트업 해외 진출 협약…LG유플...",
-      "description": "BNK부산은행은 초록우산과 아동·청소년 지원을 위한 업무협약을 체결했고, 정종표 DB손해보험 대표는 '사람 살리는 금융' 릴레이 캠페인에 동참했다. 사진=BNK경남은행 BNK경남은행은 지난 3일 김해...",
-      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105392",
-      "source": "www.dailypop.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-04T10:06:00+09:00"
     },
     {
       "id": "DB증권-d94966",
@@ -514,15 +559,6 @@ const NEWS_DATA = {
       "source": "www.etoday.co.kr",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-04T08:12:00+09:00"
-    },
-    {
-      "id": "DB손해보험-95e987",
-      "title": "90억 들여 경영권 지켰는데 7개월만에 다올 파는 이병철",
-      "description": "이후 지난해 4월 김 전 대표 측이 보유 지분 상당 부분을 DB손해보험에 넘기면서 경영권 분쟁은 소강 국면에 접어들었다. 올해 4월에는 이 회장이 김 전 대표 측 지분 3.75%(228만2608주)를 주당 3945원에 장외 매입했다. 약...",
-      "url": "https://n.news.naver.com/mnews/article/243/0000106690?sid=101",
-      "source": "economist.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-04T08:01:00+09:00"
     },
     {
       "id": "DB증권-95e987",
