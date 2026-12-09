@@ -1,6 +1,1023 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "articles": [
+    {
+      "id": "DB증권-b98b67",
+      "title": "미래에셋증권, 12월 증권사 브랜드평판 빅데이터 1위…한국투자·삼성증...",
+      "description": "이어 유안타증권, SK증권, 하나증권, DB증권, 교보증권, IBK투자증권, 신영증권, LS증권, 다올투자증권, 부국증권, 아이엠증권, 케이프투자증권 순으로 분석됐다. 미래에셋증권의 세부 지표는 △참여지수 89만7221...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612100750023569d0a8833aad_23",
+      "source": "www.thebigdata.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T07:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-56b218",
+      "title": "보험사 가용자본 27조원 감소…지급여력 두 분기째 하락",
+      "description": "반대로 DB손해보험은 7.7%p 상승한 212.0%였다. 현대해상은 1.4%p 오른 210.4%, KB손해보험은 3.3%p 높아진 190.7%로 나타났다. 업권 전체의 비율이 하락하는 가운데서도 회사별 자본·위험액 변화에 따라 지표가 엇갈렸다....",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317360",
+      "source": "www.straightnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T07:32:00+09:00"
+    },
+    {
+      "id": "DB증권-1ed350",
+      "title": "[브랜드평판] 미래에셋증권, 증권사 12월 1위... 한국투자증권, 삼성증권...",
+      "description": "하나증권 ▲DB증권 ▲교보증권 ▲IBK투자증권 ▲신영증권 ▲LS증권 ▲다올투자증권 ▲부국증권 ▲아이엠증권 ▲케이프투자증권 순이다. 구창환 한국기업평판연구소 소장은 \"증권사 브랜드 빅데이터가...",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57286",
+      "source": "www.enetnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T07:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7d090a",
+      "title": "한미 금리차 다시 1%p…KB금융·신한지주 웃고 성장주는 부담",
+      "description": "보험업종에서는 삼성생명, 삼성화재, DB손해보험 등이 관심 대상이다. 시장금리 상승은 보험사의 신규 채권 투자수익률과 장기 운용수익 개선에 긍정적으로 작용할 수 있다. 그러나 기존 보유 채권의 평가손익과...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512760",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T07:10:00+09:00"
+    },
+    {
+      "id": "DB증권-8c7ddc",
+      "title": "[리스트] 대덕 배당수익률 8.4%, 더 높은 곳은?.. 고배당주 20선",
+      "description": "■ 고배당주 20선 - 금융 금융 기업으로 한정한 고배당주로는 서울보증보험, LS증권, 한양증권, JB금융지주, 기업은행, BNK금융지주, 한국토지신탁, 삼성카드, DB증권, 다올투자증권, 한국금융지주, 한국캐피탈...",
+      "url": "https://www.itooza.com/common/iview.php?no=2026120916042617556",
+      "source": "www.itooza.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T07:00:00+09:00"
+    },
+    {
+      "id": "DB증권-31c872",
+      "title": "증권사 브랜드 빅데이터 13.13% 감소…미래에셋증권 선두 유지",
+      "description": "6위 이하 순위는 NH투자증권, 한화투자증권, 대신증권, 메리츠증권, 유진투자증권, 키움증권, 현대차증권, 유안타증권, SK증권, 하나증권, DB증권, 교보증권, IBK투자증권, 신영증권, LS증권, 다올투자증권, 부국증권...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512755",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T06:58:00+09:00"
+    },
+    {
+      "id": "DB생명-080999",
+      "title": "주가 하락에 보험사 지급여력비율 214.9%로 2분기 연속 하락",
+      "description": "경과조치 미적용 시 푸본 현대생명(60.7%)과 KDB생명(71.8%)은 100%를 밑돌았다. 손해보험사에서는 DB손보가 212.0%로 7.7%포인트, 현대해상은 210.4%로 1.4%포인트 상승했다. 반면 삼성화재는 280.8%로 1.9%포인트...",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091808",
+      "source": "www.jnilbo.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T06:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-4d9190",
+      "title": "증권주 바닥 찍었나… 주식 '줍줍' 나선 최대주주들",
+      "description": "DB손해보험도 10월 1일부터 11월 2일까지 DB증권 주식 41만7000주(약 40억원)를 매입했다. 대만 유안타그룹 계열사인 유안타아시아는 10월 말부터 거의 매일 유안타증권 주식을 1만주 안팎씩 사들여 23만5500주(약 9억원)를...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002979",
+      "source": "it.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T06:30:00+09:00"
+    },
+    {
+      "id": "DB증권-4d9190",
+      "title": "증권주 바닥 찍었나… 주식 '줍줍' 나선 최대주주들",
+      "description": "DB손해보험도 10월 1일부터 11월 2일까지 DB증권 주식 41만7000주(약 40억원)를 매입했다. 대만 유안타그룹 계열사인 유안타아시아는 10월 말부터 거의 매일 유안타증권 주식을 1만주 안팎씩 사들여 23만5500주(약 9억원)를...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002979",
+      "source": "it.chosun.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T06:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9e704d",
+      "title": "담당 설계사 바꾸려니 직접 구해오라고?...보험 설계사 교체 '별따기'",
+      "description": "# 설계사 교체 요구했는데 배정 받을 설계사 코드번호까지 요구 = 경남 양산시에 사는 박 모 씨는 DB손해보험에 담당 설계사 변경을 요청했다가 복잡한 절차로 불편을 겪었다. 고객센터에서는 기존 담당 지점과 상의하라고...",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769776",
+      "source": "www.consumernews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T06:20:00+09:00"
+    },
+    {
+      "id": "DB생명-ec111d",
+      "title": "보험사 가용자본 27조 증발…자본관리 비상",
+      "description": "◇ 동양생명 33.6%p 하락…보험사별 희비 보험사별 지급여력비율 변동 폭도 크게 엇갈렸다. 생보사 가운데 동양생명은 171.7%로 전분기 대비 33.6%p 급락했다. 처브라이프(-26.5%p), DB생명(-18.9%p), 농협생명(-18.8%p)...",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110885",
+      "source": "www.fins.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T06:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-110b30",
+      "title": "보험사 3분기 킥스비율 214.9%…2분기 연속 하락",
+      "description": "'빅5' 손보사의 경우 경과조치 전 삼성화재 280.8%, DB손해보험 212.0%, 현대해상 210.4%, 메리츠화재 225.2%, KB손해보험 190.7%를 나타냈다. 삼성화재와 메리츠화재가 전 분기 대비 1.9%p와 5.2%p 하락한 반면에, DB손보와...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448841",
+      "source": "news.einfomax.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T06:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d620aa",
+      "title": "주가 하락에 보험사 자본 여력 뒷걸음…생보사 22곳 중 18곳 하락",
+      "description": "DB손해보험은 212.0%로 7.7%포인트, 현대해상은 210.4%로 1.4%포인트 상승했다. 하나손해보험은 194.1%로 41.9%포인트 오른 반면 카카오페이손해보험은 192.5%로 23.4%포인트 떨어졌다. 경과조치를 적용하기 전 보험업계...",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423093?sid=101",
+      "source": "www.edaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T06:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-17ddd9",
+      "title": "보험사 3분기 지급여력비율 214.9%…주가 하락에 소폭 악화",
+      "description": "DB손해보험(212.0%)과 현대해상(210.4%), KB손해보험(190.7%)은 각각 7.7%p, 1.4%p, 3.3%p 상승했다. 롯데손해보험은 152.5%로 전분기보다 9.4%p 떨어졌다. 경과조치를 적용하기 전 전체 보험사의 킥스 비율은 202.2%로...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003164644?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T06:01:00+09:00"
+    },
+    {
+      "id": "DB생명-17ddd9",
+      "title": "보험사 3분기 지급여력비율 214.9%…주가 하락에 소폭 악화",
+      "description": "동양생명은 171.7%로 전분기보다 33.6%p 떨어졌으며 NH농협생명과 DB생명도 각각 18.8%p, 18.9%p 하락했다. 주요 손보사 중에서는 삼성화재(280.8%)와 메리츠화재(225.2%)가 각각 1.9%p, 5.2%p 하락했다. DB손해보험(212.0%)과...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003164644?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T06:01:00+09:00"
+    },
+    {
+      "id": "DB손해보험-23b954",
+      "title": "한화손보, 車보험 매출 첫 1조 눈앞…캐롯 통합 효과",
+      "description": "삼성화재(27.8%), DB손해보험(21.5%), 현대해상(19.6%), KB손해보험(16%)에 이어 업계 5위 규모다. 한화손보의 자동차보험 매출액 성장세는 지난해 10월 인터넷 전업 자회사 캐롯손보와 통합한 데 따른 결과다. 캐롯손보는...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=314860",
+      "source": "www.fetv.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T06:00:00+09:00"
+    },
+    {
+      "id": "DB생명-a3aafa",
+      "title": "3분기 보험사 지급여력비율 0.3%p 하락…주가 하락에 가용자본↓",
+      "description": "주가 하락에 따른 자본 감소로 보험회사들의 지급여력비율(K-ICS·킥스)이 소폭 하락했다. 보험사들의... 처브라이프는 229.6%로 26.5%p, DB생명은 285.9%로 18.9%p 하락했다. 농협생명도 377.6%로 18.8%p 낮아졌다. 반면...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014374043?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T06:00:00+09:00"
+    },
+    {
+      "id": "DB생명-f459ff",
+      "title": "보험사 지급여력비율 214.9%…주가 하락에 가용자본 27조 ‘뚝’",
+      "description": "보험사의 지급여력비율(킥스)이 주가 하락 여파로 소폭 떨어졌다. 순이익을 냈지만 보유 주식 가치가... DB생명(285.9%)과 농협생명(377.6%)도 각각 18.9%p, 18.8%p 내렸다. 경과 조치를 빼면 푸본 현대생명(60.7%)과...",
+      "url": "https://n.news.naver.com/mnews/article/029/0003063766?sid=101",
+      "source": "www.dt.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T06:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-6e470d",
+      "title": "정부, AI 데이터센터 입주 규제 풀고 반도체팹 전력-용수시설 인허가 단...",
+      "description": "또 DB하이텍이 충북 음성군 상우산업단지에서 검토 중인 전력반도체 파운드리 추가 투자와 관련해 내년 하반기(7∼12월) 국가수도기본계획에 필요한 공업용수 배분량을 반영하기로 했다. 삼성전자의 경기 지역 반도체...",
+      "url": "https://n.news.naver.com/mnews/article/020/0003768682?sid=101",
+      "source": "www.donga.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T04:33:00+09:00"
+    },
+    {
+      "id": "DB하이텍-c11e2a",
+      "title": "9300억 송전망 첫발…호남 반도체 '24시간 전기' 관건",
+      "description": "삼성전자와 DB하이텍 등에서 36년간 반도체 산업에 종사한 이봉렬 전문가는 \"해외 사례를 보면 여건이 갖춰질 경우 반도체 공장은 비교적 짧은 기간에 건설할 수 있다\"며 \"군공항 부지는 넓고 평평한 데다 주변에 산이...",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091175",
+      "source": "www.jnilbo.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T00:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-449d98",
+      "title": "경북 스타트업 6곳, LIG D&A·수자원공사·에코프로파트너스와 기술 검증...",
+      "description": "올해는 LIG D&A와 한국수자원공사, 에코프로파트너스, DB손해보험 등 4곳이 수요기업으로 참여했고, 선정된 스타트업 6곳이 기업별 협업 과제를 수행했다. 방산 분야에서는 나보로스가 LIG D&A와 함께 유무인 체계와 개인...",
+      "url": "https://platum.kr/archives/300627",
+      "source": "platum.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T21:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8eb1fa",
+      "title": "'16조 투자' 막는 규제 다 푼다…'AI 강국' 도약 속도전",
+      "description": "DB하이텍은 불확실한 용수 공급 탓에 충북 음성 산업단지에 1조5천억원 규모의 전력반도체 파운드리 투자를 하는 결정을 늦춘 상태였습니다. 정부는 오늘 비상경제장관회의에서 이같은 문제를 다 풀기로 했습니다. SK의...",
+      "url": "https://n.news.naver.com/mnews/article/437/0000524796?sid=101",
+      "source": "news.jtbc.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T20:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-deb498",
+      "title": "[공시] 12월 10일, 코스피 상장사 56개 종목 자사주 매수 신청",
+      "description": "종목) △DB하이텍(000990) 매수 30,000주, 장중 △대한방직(001070) 매수 5,000주, 장중 △BYC(001460) 매수 300주, 장중 △BYC우(001465) 매수 20주, 장중 △SNT다이내믹스(003570) 매수 9,600주, 장중 △한신공영...",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=733356",
+      "source": "www.newstnt.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T20:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9a81b4",
+      "title": "[업앤다운]보험주 등락 교차…삼성화재 0.87%↓·한화손보 1.46%↑",
+      "description": "DB손해보험은 전 거래일 17만6500원에서 900원(0.51%) 하락한 17만5600원, 롯데손해보험은 전 거래일 2670원에서 10원(0.37%) 내린 2660원에 마감했다. 에이플러스에셋은 전 거래일 1만5700원에서 50원(0.32%) 하락한...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=839858",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T18:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-f84d44",
+      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…전력 등 애로 해소 나선다",
+      "description": "DB하이텍이 충북 음성 상우산단에서 검토한 1조5,000억원 규모의 전력반도체 생산능력 확충 및 파운드리 구축 사업도 지원한다. 정부는 내년 하반기 국가수도기본계획에 용수 수요 시기를 고려한 공업용수 배분량을...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=219914",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T18:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-428747",
+      "title": "경북 스타트업 6곳, 대·중견기업·공기업과 기술 실증",
+      "description": "올해 사업에는 LIG D&A와 한국수자원공사, 에코프로파트너스, DB손해보험 등 4개 수요기업이 참여했으며, 스타트업 6개사가 선정돼 기업별 협업 과제를 수행했다. 주요 실증 사례로는 ㈜나보로스가 LIG D&A와 함께 유...",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093733",
+      "source": "www.kyongbuk.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T18:08:00+09:00"
+    },
+    {
+      "id": "DB손해보험-33f049",
+      "title": "넥스트투자조합, 반려동물 AI 헬스케어 기업 십일리터에 첫 투자",
+      "description": "삼성전자 스마트싱스의 펫 케어 기능에 적용됐으며 DB손해보험과 펫보험도 선보였다. 넥스트투자조합은 포럼 회원 13명이 출자해 설립했다. 하태경 회장과 김병준 사무국장이 공동 업무집행조합원(GP)을 맡고, 회원 11명이...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612091743593381204ead0791_12",
+      "source": "www.lawissue.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T17:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1bb4e7",
+      "title": "한국기업거버넌스포럼, 자본시장 개혁 이끈 5인 최종 선정",
+      "description": "수상자는 방경만 KT&G 대표이사 사장, 이훈기 더불어민주당 국회의원, 노종화 경제개혁연구소 연구위원, 민수아 DB손해보험 독립이사, 조슬기나 아시아경제 기자 등이다. 경영자 부문 수상자인 방경만 사장은 전략적...",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612091736543144a837df6494_18",
+      "source": "www.fntimes.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T17:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-223aae",
+      "title": "경북도창조경제혁신센터, 스타트업 오픈이노베이션 PoC 성과 공유",
+      "description": "올해 사업에는 LIG D&A와 한국수자원공사, 에코프로파트너스, DB손해보험 등 4개 수요기업이 참여했으며, 6개 스타트업이 선정돼 기업별 현장 과제를 수행했다. 주요 협업 사례로 ㈜나보로스는 LIG D&A와 유무인체계 및...",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=733114",
+      "source": "www.hidomin.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T17:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-6ea3da",
+      "title": "\"16조 기업투자\" … 충청·영남 메가프로젝트도 속도",
+      "description": "충북 음성 상우산단에서는 DB하이텍의 1조5000억원 규모 전력반도체 생산시설 투자를 지원한다. 정부는 내년 하반기 국가수도기본계획에 공업용수 수요 시기를 반영해 물 공급의 불확실성을 줄일 방침이다. 삼성전자가...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005775629?sid=101",
+      "source": "www.mk.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T17:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-f21663",
+      "title": "정부 기업투자 지원 가속도…AI 데이터센터 입주 규제 완화한다",
+      "description": "또 DB하이텍이 충북 음성군 상우산업단지에서 검토 중인 전력반도체 파운드리 추가 투자와 관련해 내년 하반기(7~12월) 국가수도기본계획에 필요한 공업용수 배분량을 반영하기로 했다. 삼성전자의 경기 지역 반도체 팹...",
+      "url": "https://n.news.naver.com/mnews/article/020/0003768542?sid=101",
+      "source": "www.donga.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T17:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-618016",
+      "title": "[Biz&Law] DB손보, 美 침수 보험금 분쟁 본안에서 다툰다",
+      "description": "DB손해보험이 미국에서 불거진 침수 보험금 소송의 본안 재판을 준비하게 됐다. 지난 7일(현지시간) 미국 뉴욕 동부 연방지방법원에 따르면 뉴욕 아파트 단지 소유·운영사 아크로폴리스 가든스 리얼티(Acropolis Gardens...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733146",
+      "source": "www.the-biz.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T16:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7e196e",
+      "title": "[보험주 흔들②] 손보주, 보험손익 개선에도 CSM·배당 여력 부담",
+      "description": "삼성화재는 57만4,000원으로 같은 기간 10.4% 내린 반면 DB손해보험은 17만6,500원으로 7.3% 상승했다. 세 회사의 주가 흐름이 엇갈린 배경에는 당기 실적뿐 아니라 미래 이익 기반인 신계약 CSM과 주주환원 정책의...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=219512",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T16:56:00+09:00"
+    },
+    {
+      "id": "DB생명-27f513",
+      "title": "교보생명, 12월 생명보험 브랜드평판 1위...2위 미래에셋·3위 삼성생명",
+      "description": "교보생명이 생명보험 브랜드평판 빅데이터 분석에서 1위 자리에 올랐다. 교보생명은 1958년 설립된... KB라이프생명, DB생명, 메트라이프생명, KDB생명, 푸본현대생명, AIA생명, ABL생명, 아이엠라이프 순서로...",
+      "url": "https://www.insight.co.kr/news/585477",
+      "source": "www.insight.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T16:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5f6b9c",
+      "title": "당국은 내리라는데 적자 쌓이는 車보험…인상도 인하도 난항",
+      "description": "올해 1~10월 삼성화재·DB손해보험·현대해상·KB손해보험 등 대형 손보 4사의 자동차보험 누적 평균 손해율은 84.3%로 집계됐다. 통상 업계에서는 사업비 등을 고려해 자동차보험 손해율 80% 안팎을 손익분기점으로 본다....",
+      "url": "https://n.news.naver.com/mnews/article/008/0005453091?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T16:45:00+09:00"
+    },
+    {
+      "id": "DB손해보험-91a50b",
+      "title": "[코스피 지수선물 옵션] 삼성전자·SK하이닉스 선물 동반 하락…현대모...",
+      "description": "보험주인 삼성화재와 DB손해보험도 약세를 보였다. 증권주 역시 부진했다. 미래에셋증권과 NH투자증권, 한국금융지주, 삼성증권, 키움증권이 모두 하락했다. 카카오뱅크는 상승했다. 인터넷과 통신, IT 서비스...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512653",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T16:42:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0bf532",
+      "title": "코스피서 외국인 1조 던져...FOMC 경계감에 '5300선 이탈'",
+      "description": "삼성전기(-2.17%), DB하이텍(-1.79%), 한솔케미칼(-1.41%)도 약세였다. 이는 반도체 업황에 대한 신뢰가 흔들린 때문. 점이 부담이었다. 해외 주요 반도체 관련 전문가 및 기업들이 인공지능(AI) 수요 둔화로 메모리...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305925",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T16:24:00+09:00"
+    },
+    {
+      "id": "DB하이텍-51c348",
+      "title": "[마감시황] \"외국인 1조 던졌다\"…코스피 5260선으로 밀려",
+      "description": "이수페타시스(-3.50%), 삼성전기(-2.17%), DB하이텍(-1.79%), 한솔케미칼(-1.41%)도 약세였다. 반도체 업황에 대한 시각이 흔들린 점이 부담이었다. 번스타인과 BNP파리바, 트렌드포스, D램익스체인지 등이 AI 수요 둔화로...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569988",
+      "source": "www.joongangenews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T16:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-374453",
+      "title": "20조로는 ‘역부족’...김성식 예보 사장 “예금보험기금 60조는 돼야”",
+      "description": "이번에도 매각이 좌절되면 재매각 대신 손보 '빅5'(삼성화재·DB손해보험·메리츠화재·현대해상·KB손해보험)로 계약이 이전될 전망이다. OK금융이 인수를 완료한 뒤 사법 리스크가 발생해도 예별손보가 예보의 품으로...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261209021020954",
+      "source": "www.ekn.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T16:10:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8f833a",
+      "title": "[마감시황]美 FOMC 앞두고 하락한 韓 증시...5260피 사수로 마감",
+      "description": "시가총액 상위 종목 가운데서도 SK스퀘어(-4.29%), 삼성전기(-2.17%), 이수페타시스(-3.50%), DB하이텍(-1.79%), 한솔케미칼(-1.41%) 등 반도체 업종 전반이 약세를 기록했다. 코스닥도 전 거래일 대비 0.67% 하락한 724.63에...",
+      "url": "https://www.ajunews.com/view/20261209155354501",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T16:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-622b59",
+      "title": "DB손보, DB증권 주식 1만8천주 추가 매수…지분 38.68%로 늘어",
+      "description": "DB손보 직접 지분율 29.91%…9월21일 공시 대비 58만929주 증가 장내매수로 최대주주 측 보유 비중 확대…추가 취득은 미정 ▲ DB증권 [토요경제] DB증권의 최대주주인 DB손해보험이 장내매수를 통해 지분을...",
+      "url": "https://sateconomy.co.kr/news/view/1065593160533639",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T15:56:00+09:00"
+    },
+    {
+      "id": "DB증권-622b59",
+      "title": "DB손보, DB증권 주식 1만8천주 추가 매수…지분 38.68%로 늘어",
+      "description": "DB손보 직접 지분율 29.91%…9월21일 공시 대비 58만929주 증가 장내매수로 최대주주 측 보유 비중 확대…추가 취득은 미정 ▲ DB증권 [토요경제] DB증권의 최대주주인 DB손해보험이 장내매수를 통해 지분을...",
+      "url": "https://sateconomy.co.kr/news/view/1065593160533639",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T15:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-a296a5",
+      "title": "정부, AI 데이터센터·반도체 규제 풀어 16.4조원 투자 앞당긴다",
+      "description": "DB하이텍이 음성 상우산단에서 검토 중인 1조5천억원 규모 차세대 전력반도체 파운드리 투자는 용수 공급 불확실성으로 결정이 늦어져 왔다. 정부는 하반기 국가수도계획에 공업용수 배분량을 반영하고, 삼성전자가...",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=888724",
+      "source": "www.gokorea.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T15:56:00+09:00"
+    },
+    {
+      "id": "DB증권-c4be9a",
+      "title": "쿠콘, AI·글로벌페이·정산·월렛 중심 신사업 확대 ··· 글로벌 시장...",
+      "description": "DB증권은 촤근 '트렌드에 맞는 체질 개선' 보고서를 발표하고, AI가 상품 탐색부터 결제까지 수행하는 에이전틱 커머스와 스테이블코인을 글로벌 결제 시장의 주요 트렌드로 꼽으며, 쿠콘(대표 김종현)이 이에...",
+      "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301073",
+      "source": "www.datanet.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T15:42:00+09:00"
+    },
+    {
+      "id": "DB자산운용-80c825",
+      "title": "[주간스타트업동향] 이노디테크, AI 치아교정 SW로 ‘소프트웨어 산업인...",
+      "description": "관련 특허 5건을 확보하고 2건을 추가 출원 중이며, 서울대학교병원, 국방신속획득기술연구원, DB자산운용, 롯데물산 등 공공·금융·의료·민간 분야에 솔루션을 공급하고 있다. 민승정 대표는 “AI와 로봇 시대에는...",
+      "url": "https://it.donga.com/110102/",
+      "source": "it.donga.com",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-09T15:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6ea13c",
+      "title": "아시아경제 조슬기나 기자, '제5회 기업거버넌스 대상' 수상",
+      "description": "부문별로 ▲방경만 KT&G 대표(경영자 부문) ▲이훈기 더불어민주당 의원(공직자 부문) ▲노종화 경제개혁연구소 연구위원(학자·전문가 부문) ▲ 민수아 DB손해보험 독립이사(독립이사 부문) ▲ 조슬기나 아시아경제 기자...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005854217?sid=102",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T15:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5319aa",
+      "title": "[2027 보험사 자본③] 고객도 자본도 놓칠 수 없다...보험사의 딜레마",
+      "description": "DB손해보험의 경우 2024년 17.1배였던 신계약 CSM 배수가 지난해 16.3배로 낮아졌다. 올해 들어서도 1분기 16.2배, 2분기 15.9배에 이어 3분기에는 13.7배까지 떨어졌다. 삼성화재 역시 2024년 3분기 누적 기준 15.1배였던 신계약...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114459",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T15:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-c4dce8",
+      "title": "사용후배터리 산업 기반 만든다",
+      "description": "또 DB하이텍이 1조5000억원을 투입해 충북 음성에 8인치 전력반도체 생산 능력 확충 및 12인치 상생파운드리(위탁 생산)를 구축하는 사업은 내년 하반기 국가수도기본계획에 용수 시기를 고려한 공업 용수 배분량을 반영해...",
+      "url": "https://www.viva100.com/article/20261209500714",
+      "source": "www.viva100.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T14:58:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b103cf",
+      "title": "16.4조 기업투자 지원…AIDC·반도체 규제 푼다",
+      "description": "음성 상우산단에는 DB하이텍이 1조5000억원 규모 차세대 전력반도체 파운드리 투자를 검토해 왔으나, 불확실한 용수 공급 탓에 결정이 지연됐다. 이에 정부는 내년 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수...",
+      "url": "https://www.ekn.kr/web/view.php?key=20261209020180909",
+      "source": "www.ekn.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T14:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-a6405b",
+      "title": "당진ㆍ울산 AIDC 규제 풀고 인허가 단축…16.4조 투자 속도",
+      "description": "DB하이텍이 충북 음성 상우산단에 추진하는 1조5000억원 규모 '전력반도체 파운드리'는 하루 3만㎥의 공업용수를 추가로 확보해야 하지만, 한강권역 다목적댐에 여유 물량이 없어 투자 결정이 미뤄져 왔다. 정부는 내년...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091405064440629",
+      "source": "www.dnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T14:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d65e11",
+      "title": "DB증권 지분 30% 코앞…DB손보, 배당·지배력 두 토끼 노려",
+      "description": "최대주주인 DB손해보험이 DB증권 지분 30%의 문턱까지 다가섰다. DB손해보험은 2026년 12월 7일 1만주, 8일 8000주를 장내에서 사들여 총 1만8000주(0.04%)를 추가 취득했다. 9일 전자공시스템에 따르면 DB손해보험의 단독...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371623",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T14:36:00+09:00"
+    },
+    {
+      "id": "DB증권-e5b609",
+      "title": "DB증권 \"쿠콘, AI·글로벌 결제중심 사업체질 개선…글로벌 결제트렌드...",
+      "description": "DB증권은 4일 발간한 '트렌드에 맞는 체질 개선' 보고서에서 AI가 상품 탐색부터 결제까지 수행하는 에이전틱 커머스(Agentic Commerce)와 스테이블코인을 글로벌 결제 시장의 주요 트렌드로 꼽으며, 쿠콘(대표 김종현)...",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000832",
+      "source": "www.intn.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T14:36:00+09:00"
+    },
+    {
+      "id": "DB증권-d65e11",
+      "title": "DB증권 지분 30% 코앞…DB손보, 배당·지배력 두 토끼 노려",
+      "description": "최대주주인 DB손해보험이 DB증권 지분 30%의 문턱까지 다가섰다. DB손해보험은 2026년 12월 7일 1만주, 8일 8000주를 장내에서 사들여 총 1만8000주(0.04%)를 추가 취득했다. 9일 전자공시스템에 따르면 DB손해보험의 단독...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371623",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T14:36:00+09:00"
+    },
+    {
+      "id": "DB하이텍-5ae39a",
+      "title": "16.4조원 기업투자 속도 낸다…AI 데이터센터·반도체 규제 개선",
+      "description": "DB하이텍이 충북 음성 상우산업단지에 검토 중인 1조5000억원 규모의 차세대 전력반도체 파운드리 투자는 용수 공급의 불확실성으로 최종 결정이 지연돼 왔다. 정부는 하반기 국가수도계획에 해당 사업의 용수 수요 시기를...",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026120914173240952",
+      "source": "www.newsway.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T14:24:00+09:00"
+    },
+    {
+      "id": "DB증권-ef0b80",
+      "title": "[더벨]메리츠증권, 발행어음 운용 '내부 IB 딜' 우선",
+      "description": "DB증권 리서치센터는 대형주 수급 쏠림이 완화될 때 코스닥이 상대적으로 강세를 보여 왔다고 분석했다. 지금 코스닥이 먼저 바닥을 다진 만큼 내년 이후에는 여러 종목이 고르게 움직이는 종목 장세가 펼쳐질 수 있다고...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071044434480103130",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T14:22:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b83357",
+      "title": "문혁수 LG이노텍 사장, '제36회 해동기술상' 수상자 선정",
+      "description": "역대 해동기술상 수상자로는 △2025년 장성진 ㈜와이씨 대표이사 △2024년 김병훈 LG전자 최고기술책임자(CTO) 부사장 △2023년 곽노정 SK하이닉스 대표이사 사장 △2022년 최창식 ㈜DB하이텍 대표이사 부회장 △2021년...",
+      "url": "https://n.news.naver.com/mnews/article/421/0009335337?sid=101",
+      "source": "www.news1.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T14:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-019ee9",
+      "title": "정부, 16.4조 투자 프로젝트 지원···AIDC·반도체 규제 완화",
+      "description": "DB하이텍이 음성 상우산단에 검토 중인 1조5000억 원 규모의 차세대 전력반도체 파운드리 투자를 뒷받침하기 위해 하반기 국가수도계획에 공업용수 배분량을 반영한다. 삼성전자 경기 반도체 팹의 하수 재이용...",
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269599",
+      "source": "www.whitepaper.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T13:54:00+09:00"
+    },
+    {
+      "id": "DB저축은행-080777",
+      "title": "해킹도 벅찬데 AI 에이전트 결제까지 확산…카드사 보안 대응 과제는",
+      "description": "앞선 지난 10월에는 신한은행을 시작으로 KB국민은행·하나은행·BNK부산은행 등 은행권과 예가람·웰컴·OK·DB저축은행, 현대캐피탈, 산은캐피탈, 새마을금고중앙회, 대신증권, 미래에셋증권 등 전 금융권으로 침해사고가...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014372662?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-09T13:53:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0d7000",
+      "title": "보험연수원, AI 스타트업 발굴 지원… '넥스트투자포럼' 1호 투자 확정",
+      "description": "삼성전자 스마트싱스 '펫 케어' 기능도 탑재했으며, DB손해보험과 공동으로 펫보험을 선보인 바 있다. 십일리터는 현재 투자 후 기업가치 약 200억원을 기준으로 시리즈 A 투자 유치를 진행하고 있다. 시리즈 A는...",
+      "url": "https://www.insnews.co.kr/news/articleView.html?idxno=94313",
+      "source": "www.insnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T13:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0bb805",
+      "title": "넥스트투자포럼, 반려동물 AI 기업 십일리터에 첫 투자",
+      "description": "삼성전자 스마트싱스의 '펫 케어' 기능에도 탑재됐으며 DB손해보험과 공동으로 펫보험 상품을 선보이기도 했다. 십일리터는 이번 투자 이후 기업가치 약 200억원 규모를 목표로 시리즈A 투자 유치를 진행하고 있다....",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329294",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T13:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-bf3a69",
+      "title": "손해율 안정에 보험사 실적 개선 기대… DB손보 주주환원 주목",
+      "description": "임 연구원은 보험업종 최선호주로 주주환원 확대 가능성이 거론되는 DB손해보험과 삼성생명을 제시했다. 삼성생명은 삼성증권·화재 등 삼성그룹 금융계열사 기업가치 제고(밸류업) 계획 공시의 최대 수혜주로...",
+      "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89653",
+      "source": "www.ekoreanews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T13:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-648b26",
+      "title": "넥스트투자포럼, 첫 투자처로 반려동물 AI 헬스케어 기업 십일리터 선정",
+      "description": "삼성전자 스마트싱스의 펫 케어 기능에도 적용됐으며 DB손해보험과 공동으로 펫보험을 출시한 바 있다. 현재 투자 후 기업가치 약 200억 원 규모로 시리즈A 투자를 유치하고 있다. 넥스트투자조합은 포럼 회원 13명이...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143411",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T13:34:00+09:00"
+    },
+    {
+      "id": "DB증권-c08fba",
+      "title": "“쿠콘, AI 데이터 전환 가속…글로벌 결제시장 공략 확대”",
+      "description": "DB증권은 지난 4일 발간한 보고서를 통해 에이전틱 커머스와 스테이블코인이 글로벌 결제시장의 핵심 흐름으로 부상하면서 쿠콘의 사업구조 변화에 주목할 필요가 있다고 분석했다. 쿠콘은 AI 에이전트가 별도의...",
+      "url": "http://www.datanews.co.kr/news/article.html?no=148084",
+      "source": "www.datanews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T13:04:00+09:00"
+    },
+    {
+      "id": "DB생명-429aa4",
+      "title": "생명보험 2026년 12월 브랜드평판...교보생명, 미래에셋생명, 삼성생명 ...",
+      "description": "KB라이프생명, DB생명, 메트라이프생명, KDB생명, 푸본현대생명, AIA생명, ABL생명, 아이엠라이프 순이었다. 생명보험 브랜드평판 1위를 기록한 교보생명 브랜드는 참여지수 355,352 미디어지수 298,531...",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230462",
+      "source": "www.energy-news.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T12:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-534289",
+      "title": "iM증권 \"보험사 배당 재개까지 시간 필요, 해약환급금준비금 개편 논의...",
+      "description": "준비금을 쌓고도 배당할 이익이 남은 삼성생명과 삼성화재, DB손해보험은 2025년 결산까지 배당을 이어갔지만 현대해상과 한화생명, 한화손해보험 등은 2023년 결산배당을 마지막으로 2년 연속 배당을 하지 않았다. 현재...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454017",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T11:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d605ee",
+      "title": "넥스트투자포럼, 반려동물 AI 헬스케어 기업에 첫 투자",
+      "description": "삼성전자 스마트싱스에 ‘펫 케어’ 기능이 탑재됐으며 DB손해보험과 공동으로 펫보험을 출시했다. 현재 투자 후 기업가치(포스트머니 밸류에이션) 약 200억원을 기준으로 시리즈A 투자 유치를 진행 중이다....",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612090145",
+      "source": "www.sentv.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T11:36:00+09:00"
+    },
+    {
+      "id": "DB증권-9bc7e8",
+      "title": "DB증권 \"쿠콘, AI·글로벌 결제 중심 사업 체질 개선\"…3분기 매출 16.9% ...",
+      "description": "DB증권은 4일 발간한 '트렌드에 맞는 체질 개선' 보고서에서 AI가 상품 탐색부터 결제까지 수행하는 에이전틱 커머스(Agentic Commerce)와 스테이블코인을 글로벌 결제 시장의 주요 트렌드로 꼽았다. 이어 쿠콘(대표...",
+      "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255859",
+      "source": "www.nextdaily.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T11:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cc4c3b",
+      "title": "AI·반도체 등 막혔던 투자 16.4조 투입",
+      "description": "DB하이텍은 충북 음성 상우산업단지에 1조 5000억 원 규모의 차세대 전력반도체 파운드리 투자를 검토해 왔다. DB하이텍은 8인치 신규 생산시설의 2028년 6월 양산과 12인치 상생 파운드리의 2031년 가동을 목표로 하고 있다....",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367267",
+      "source": "www.smedaily.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T11:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-17bbdd",
+      "title": "보험금 대신 변호사·간병인 보내는 보험…금감원 심사 강화",
+      "description": "현재 하나손해보험과 DB손해보험, KB손해보험, 메리츠화재 등이 관련 상품을 선보인 상태다. 이를 두고 대한변호사협회는 보험사가 특정 법무법인에 사건을 연결해주는 방식이 변호사법상 불법 알선에 해당할 소지가 있다며...",
+      "url": "https://n.news.naver.com/mnews/article/009/0005775346?sid=101",
+      "source": "www.mk.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T11:20:00+09:00"
+    },
+    {
+      "id": "DB생명-009463",
+      "title": "생명보험 브랜드평판 2026년 12월 빅데이터…1위 교보생명·2위 미래에셋...",
+      "description": "KB라이프생명, DB생명, 메트라이프생명, KDB생명, 푸본현대생명, AIA생명 순으로 분석됐다. 생명보험 브랜드평판 1위를 기록한 교보생명 브랜드는 참여지수 355,352, 미디어지수 298,531, 소통지수 447,131...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634704",
+      "source": "www.cbci.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T11:18:00+09:00"
+    },
+    {
+      "id": "DB증권-752693",
+      "title": "쿠콘, AI 데이터·글로벌 결제 신사업 확대…미래 성장동력 확보 나서",
+      "description": "DB증권은 공공 마이데이터 프로젝트 수주에 따른 초기 투입 비용과 MCP·AI 데이터 사업에 대한 선제적 투자로 수익성이 일시적으로 하락한 것으로 분석했다. 페이먼트 부문은 위챗페이와 알리페이 등 글로벌...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578801137768",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T11:14:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e1a923",
+      "title": "정부, 16조4,000억 기업투자 지원…AI·반도체 규제 완화",
+      "description": "DB하이텍이 음성 상우산단에 검토 중인 1조 5,000억 원 규모의 차세대 전력반도체 파운드리 투자를 뒷받침하기 위해 하반기 국가수도계획에 공업용수 배분량을 반영한다. 삼성전자 경기 반도체 팹의 하수 재이용...",
+      "url": "https://www.goodnews1.com/news/articleView.html?idxno=467219",
+      "source": "www.goodnews1.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T11:14:00+09:00"
+    },
+    {
+      "id": "DB증권-265566",
+      "title": "DB증권 \"쿠콘, AI·글로벌 결제 중심으로 사업 재편\"…3분기 매출 17%↑",
+      "description": "DB증권은 12월4일 낸 보고서 '트렌드에 맞는 체질 개선'에서 쿠콘이 에이전틱 커머스(Agentic Commerce)와 스테이블코인이라는 글로벌 결제 흐름에 발 빠르게 대응하고 있다고 분석했다. 에이전틱 커머스는 AI가 상품...",
+      "url": "https://n.news.naver.com/mnews/article/138/0002251475?sid=105",
+      "source": "www.ddaily.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T11:05:00+09:00"
+    },
+    {
+      "id": "DB하이텍-f047ca",
+      "title": "정부, 16.4조 투자 빗장 푼다…AI·반도체 속도전",
+      "description": "■ DB하이텍 1.5조 투자 용수 지원…삼성전자 반도체 팹도 인허가 신속 처리 반도체 분야에서는 생산시설 운영에 필요한 공업용수 공급 문제를 해결하는 데 정책 지원이 집중된다. 대표적인 사업은 DB하이텍이 충북 음성...",
+      "url": "https://www.mstoday.co.kr/news/articleView.html?idxno=200734",
+      "source": "www.mstoday.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T11:04:00+09:00"
+    },
+    {
+      "id": "DB증권-cfe6d9",
+      "title": "3기 신도시 보상·공사비 늘자… LH, 내년 공사채 순발행 18조원 전망",
+      "description": "DB증권, 올해 순발행은 11조원 안팎 예상 LH, 18일 이사회서 내년 발행계획 심의 내년 부채비율 280.7% 전망… 30.1%P↑ 한국토지주택공사(LH)가 내년 공사채를 18조원가량 순발행할 것이라는 전망이 나왔다. 만기가 돌아온...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001210425?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T11:03:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4a2471",
+      "title": "정부, 16.4조 기업투자 지원… AI·반도체·배터리 규제 푼다",
+      "description": "DB하이텍이 충북 음성 상우산단에 추진하는 1조 5000억원 규모의 차세대 전력반도체 파운드리 투자는 용수 공급의 불확실성으로 결정이 지연돼왔다. 정부는 하반기 국가수도계획에 실제 용수 수요 시기를 고려한 공업용수...",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3455914",
+      "source": "www.newscj.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T11:00:00+09:00"
+    },
+    {
+      "id": "DB증권-d7beac",
+      "title": "'내년 2월 시행' STO가 뭐길래...증권사들 일제히 출격 준비",
+      "description": "NH투자증권, 키움증권, 대신증권, 교보증권, 우리투자증권, DB증권, IBK투자증권 등 13개 증권사는 코스콤이 추진하는 토큰증권 플랫폼 '코스토'에 참여해 연합 플랫폼 구축에 나섰다. 업계 관계자는 \"각 증권사별로...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=275138",
+      "source": "www.asiaa.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-09T10:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8847c9",
+      "title": "[사고와 보상 8] 일상생활배상책임보험, 보상되지 않는 것은 어디까진가",
+      "description": "▶감수 : 동국대 손해사정 최고위과정 백주민 주임교수 (www.d-cad.kr) 김태윤 대표 손해사정법인 솔루션㈜ 대표 동국대 손해사정 최고위과정 제1기 원우 경희대학교 법학대학 법학과 졸업 2004~2019년 DB손해보험 보상과 지점장...",
+      "url": "http://www.lec.co.kr/news/articleView.html?idxno=753162",
+      "source": "www.lec.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T10:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-91a03d",
+      "title": "정부, 16.4兆 기업 투자길 터준다…AI·반도체·배터리 지원",
+      "description": "DB하이텍은 음성 상우산단에 차세대 전력반도체 파운드리 투자(1조5000억원 규모)를 검토해왔으나, 불확실한 용수 공급 탓에 결정이 지연됐다. 이에 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수 배분량을...",
+      "url": "http://www.seouleconews.com/news/articleView.html?idxno=95537",
+      "source": "www.seouleconews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T10:50:00+09:00"
+    },
+    {
+      "id": "DB하이텍-d0b166",
+      "title": "정부, AI·반도체·배터리 16.4조 투자",
+      "description": "DB하이텍이 전력반도체 투자를 검토해 온 음성 상우산단의 공업용수 물량을 국가 수도계획에 반영한다. 삼성전자의 경기지역 반도체 공장에 물을 댈 하수 재이용 사업은 심의와 인허가를 서두른다. 광양 세풍산단은...",
+      "url": "https://www.bigtanews.co.kr/article/view/big202612090014",
+      "source": "www.bigtanews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T10:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-040ac4",
+      "title": "십일리터, 스마트폰 사진으로 반려동물 질환 분석…삼성전자·DB손보와...",
+      "description": "십일리터는 DB손해보험과 협력해 '라이펫 펫보험'을 출시했다. 반려동물의 건강 상태에 관한 데이터를 보험서비스와 연결하는 것으로, 질환 발생 이후 의료비를 보장하는 보험과 일상적인 건강관리 기술을 결합한...",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141832",
+      "source": "www.e-science.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T10:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9bdec0",
+      "title": "한화손보, 포용금융 실천·일과 가정 양립 지원",
+      "description": "DB손해보험의 자회사인 DBCSI손해사정도 지난해 12월 가족친화기업 인증 유효기간을 연장했다. 고객을 대상으로 한 포용금융 사업도 확대되고 있다. 삼성화재, 현대해상, KB손해보험, NH농협손해보험 등은 지난해부터...",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212798",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T10:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7f0657",
+      "title": "정부, 16.4조 기업투자 속도전 … AI 데이터센터·반도체 규제 푼다",
+      "description": "DB하이텍은 음성 상우산단에 차세대 전력반도체 파운드리 투자를 검토해 왔으나, 용수 공급이 불확실해 결정이 지연되고 있는 상황이다. 이에 내년 하반기 국가수도기본계획에 용수 수요 시기를 고려한 공업용수...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950119.html",
+      "source": "biz.newdaily.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T10:30:00+09:00"
+    },
+    {
+      "id": "DB하이텍-80465d",
+      "title": "정부, 16.4조 기업투자 '규제 빗장' 푼다…AI·반도체·배터리 지원",
+      "description": "DB하이텍은 충북 음성 상우산단에 1조5000억원 규모의 차세대 전력반도체 파운드리 투자를 검토해왔지만, 불확실한 용수 공급 문제로 투자 결정이 지연됐다. 정부는 하반기 국가수도계획에 기업의 용수 수요 시기를 고려한...",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=156302",
+      "source": "www.ziksir.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T10:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e01305",
+      "title": "생보협회, 임기 끝났는데 퇴임 미정…회추위 구성도 '무소식'",
+      "description": "현재 NH농협생명·KB라이프생명·교보생명·신한EZ손해보험·DB손해보험 등 생·손보 협회 주요 회원사의 CEO들이 임기 만료를 앞두고 있다. 회원사 CEO들이 회추위에 참여하는 구조인 만큼 각사의 인선 일정이 협회장...",
+      "url": "https://www.topdaily.kr/articles/113380",
+      "source": "www.topdaily.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T10:25:00+09:00"
+    },
+    {
+      "id": "DB저축은행-6c0d92",
+      "title": "금융권 해킹 확산 속 현대카드도 뚫렸다…가맹점주 정보 80만건 유출",
+      "description": "이후 예가람저축은행·웰컴저축은행·OK저축은행·DB저축은행과 현대캐피탈, 산은캐피탈, 새마을금고중앙회, 대신증권, 미래에셋증권 등으로 사고가 확산했다. 이번 현대카드 사고로 금융권의 보안 관리와 개인정보 보호...",
+      "url": "https://www.newspost.kr/news/articleView.html?idxno=228265",
+      "source": "www.newspost.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-09T10:22:00+09:00"
+    },
+    {
+      "id": "DB하이텍-78890e",
+      "title": "16.4조 기업투자 길 터준다…AI센터 입주규제 풀고 반도체 용수 지원",
+      "description": "DB하이텍은 음성 상우산단에 차세대 전력반도체 파운드리 투자(1조5천억원 규모)를 검토해왔지만 불확실한 용수 공급 탓에 결정이 지연됐다. 이에 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수 배분량을...",
+      "url": "https://n.news.naver.com/mnews/article/215/0001275534?sid=101",
+      "source": "www.wowtv.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T10:19:00+09:00"
+    },
+    {
+      "id": "DB하이텍-c9d8e0",
+      "title": "정부, AI 데이터센터·반도체 등 16.4조원 기업투자 '빗장' 푼다",
+      "description": "1조5000억원 규모의 차세대 전력반도체 파운드리 투자를 검토 중인 DB하이텍(음성 상우산단)을 위해 하반기 국가수도계획에 공업용수 배분량을 반영하고, 삼성전자 경기 반도체 팹의 안정적 용수 확보를 위한 하수 재이용...",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126468",
+      "source": "www.delighti.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T10:12:00+09:00"
+    },
+    {
+      "id": "DB생명-a8a911",
+      "title": "교보생명, 12월 생명보험 브랜드평판 1위…미래에셋·삼성생명 추격",
+      "description": "한국기업평판연구소가 2026년 11월 9일부터 한 달간 생명보험사 브랜드 빅데이터 1334만1055개를 분석한... 이외에도 DB생명, 메트라이프생명, KDB생명, 푸본현대생명, AIA생명, ABL생명, 아이엠라이프가 뒤를 이었다....",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283243",
+      "source": "www.businesskorea.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T10:06:00+09:00"
+    },
+    {
+      "id": "DB하이텍-fca039",
+      "title": "정부, 16.4조원 공급…AIDC·반도체·이차전지 투자 속도 높인다",
+      "description": "충북 음성 상우산단에 1조5000억원 규모의 차세대 전력반도체 파운드리 투자를 검토 중인 DB하이텍을 위해 올 하반기 국가수도계획에 공업용수 배분량을 반영하기로 했다. 삼성전자가 경기 지역 반도체 팹(생산 공장)의...",
+      "url": "http://www.newscape.co.kr/news/articleView.html?idxno=126402",
+      "source": "www.newscape.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-43c894",
+      "title": "정부, AI 데이터센터·반도체 등 16조4천억원 투자 속도…입주·용수 규...",
+      "description": "DB하이텍은 음성 상우산단에서 1조 5,000억 원 규모의 차세대 전력반도체 파운드리 투자를 검토해왔지만 용수 공급의 불확실성으로 결정이 늦어졌다. 정부는 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수...",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404909",
+      "source": "www.fntoday.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-a9a8f8",
+      "title": "정부, AI·반도체·배터리 지원...16조원대 기업 프로젝트 속도",
+      "description": "음성 상우산단에 차세대 전력반도체 파운드리 투자(1조5000억원 규모)를 검토하다가 불확실한 용수 공급 탓에 결정이 지연된 DB하이텍에 대해서는 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수 배분량을...",
+      "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83059",
+      "source": "www.newsfc.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cefe0c",
+      "title": "사용후 배터리·반도체·데이터센터 규제 풀고 '한국형 에코디자인' 도...",
+      "description": "DB하이텍은 음성 상우산단에 차세대 전력반도체 파운드리 투자(1조5000억원)를 검토해왔지만 불확실한 용수 공급 탓에 결정이 지연됐다. 이에 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수 배분량을 반영키로...",
+      "url": "https://www.livebiz.today/news/articleView.html?idxno=207396",
+      "source": "www.livebiz.today",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0ac25a",
+      "title": "키움증권, 소방공무원 눈 수술 지원사업 전달식 개최",
+      "description": "운영하는 소상공인 사업장을 지원하는 '라이즈 히어로 스토어' 사업을 2년 연속 진행한다. DB손해보험은 지난달, 임직원과 가족 100여명이 참여한 봉사활동을 통해 소방공무원에게 감사 쿠키와 손편지를 전달한 바 있다.",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212776",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-09T09:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-1d9427",
+      "title": "정부, 16.4조 기업투자 지원…AI·반도체 규제 푼다",
+      "description": "DB하이텍은 충북 음성 상우산단에 1조5000억원 규모의 차세대 전력반도체 위탁생산(파운드리) 시설 투자를 검토해 왔다. 다만 공업용수 공급의 불확실성으로 투자 결정에 어려움을 겪었다. 정부는 2027년 하반기...",
+      "url": "https://www.asiatime.co.kr/article/20261209500087",
+      "source": "www.asiatime.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e5ab13",
+      "title": "바퀴 달린 디지털 플랫폼으로 재편되는 자동차 시장…유비벨록스·HL만...",
+      "description": "차량용 반도체 사업과 관련된 DB하이텍은 차익 실현 매물이 나오며 약보합권에 머물고 있다. 차량용 인포테인먼트 소프트웨어 기업 인포뱅크와 카메라·통신 모듈 사업을 영위하는 LG이노텍도 소폭 내림세를 나타내고...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512400",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:36:00+09:00"
+    },
+    {
+      "id": "DB생명-d5abaf",
+      "title": "생명보험 12월 브랜드평판 1위 교보생명...2·3위 미래에셋·삼성생명",
+      "description": "생명보험 브랜드평판 2026년 12월 빅데이터 분석결과, 1위는 교보생명으로 나타났다. 이어 2위는... 라이나생명, KB라이프생명, DB생명, 메트라이프생명, KDB생명, 푸본현대생명, AIA생명, ABL생명, 아이엠라이프 순이었다.",
+      "url": "https://n.news.naver.com/mnews/article/123/0002395745?sid=101",
+      "source": "www.joseilbo.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T09:31:00+09:00"
+    },
+    {
+      "id": "DB생명-43b188",
+      "title": "[빅데이터투데이] 생명보험 2026년 12월 브랜드평판 랭킹... 1위 교보생명...",
+      "description": "교보생명이 2026년 12월 생명보험 브랜드평판 빅데이터 분석에서 1위를 차지했다. 한국기업평판연구소... KB라이프생명, DB생명, 메트라이프생명, KDB생명, 푸본현대생명, AIA생명, ABL생명, 아이엠라이프 순으로...",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404544",
+      "source": "www.fntoday.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T09:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-909488",
+      "title": "정부, 16조 4,000억원 기업투자 지원…당진·울산 AI 데이터센터 건립 속...",
+      "description": "DB하이텍이 충북 음성에서 추진하는 1조 5,000억원 규모의 전력반도체 투자와 관련해 생산시설 증설 및 신규 공장 구축에 필요한 용수 확보 방안을 마련한다. 정부는 2027년 하반기 수립하는 국가수도기본계획에 기업의...",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=850898",
+      "source": "www.jemin.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-bce24f",
+      "title": "정부, AI 데이터센터·반도체 등 16.4조 원 기업투자 촉진",
+      "description": "DB하이텍은 음성 상우산단에 차세대 전력반도체 파운드리 투자(1조5천억원 규모)를 검토해왔지만, 불확실한 용수 공급 탓에 결정이 지연됐습니다. 이에 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수 배분량을...",
+      "url": "https://n.news.naver.com/mnews/article/056/0012309555?sid=101",
+      "source": "news.kbs.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:17:00+09:00"
+    },
+    {
+      "id": "DB하이텍-04c59b",
+      "title": "정부, 16.4조 기업 투자 길 터준다…AI·반도체 규제 완화",
+      "description": "DB하이텍은 충북 음성 상우산단에 1조5000억원 규모의 차세대 전력반도체 파운드리 투자를 검토해 왔으나 용수 공급의 불확실성으로 투자 결정이 지연됐다. 정부는 용수 수요 시기를 고려한 공업용수 배분량을...",
+      "url": "https://magazine.hankyung.com/job-joy/article/202612098276d",
+      "source": "magazine.hankyung.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8dd050",
+      "title": "정부, 16.4조 기업투자 '속도전'…AI·반도체·배터리 규제 풀어 길 터준...",
+      "description": "DB하이텍이 충북 음성 상우산단에 1조5천억원 규모 차세대 전력반도체 파운드리 투자를 검토해왔지만, 용수 공급 불확실성으로 최종 결정이 미뤄져 왔다. 정부는 하반기 국가수도계획에 해당 수요 시기를 반영한 공업용수...",
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69164",
+      "source": "www.newsroad.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:06:00+09:00"
+    },
+    {
+      "id": "DB하이텍-811df2",
+      "title": "'첨단·신산업' 사업화 기반...政, 16조4천억 '민간 투자' 물꼬",
+      "description": "불확실한 용수 공급 탓에 투자 결정이 지연됐던 DB하이텍의 음성 상우산단 차세대 전력반도체 파운드리 사업(1조5천억원 규모)을 위해 하반기 국가수도계획에 용수 수요 시기를 고려한 공업용수 배분량을 반영하기로 했다....",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230977",
+      "source": "www.youthdaily.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T09:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-053256",
+      "title": "정부, 16조 4000억 원 기업투자 지원…AI·반도체·배터리 규제 완화",
+      "description": "충북 음성 상우산단에서 1조 5000억 원 규모의 차세대 전력반도체 파운드리 투자를 검토 중인 DB하이텍의 용수 수요를 국가수도계획에 반영한다. 삼성전자가 추진 중인 하수 재이용 민간투자사업의 심의와 인허가 절차도...",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612090022",
+      "source": "www.sentv.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:50:00+09:00"
+    },
+    {
+      "id": "DB저축은행-7f5c62",
+      "title": "현대카드, 가맹점주 80만명 개인정보 유출…관계 당국에 즉시 신고",
+      "description": "지난 10월 신한은행을 필두로 KB국민은행·하나은행·BNK부산은행 등 주요 시중·지방은행을 비롯해 예가람·웰컴·OK·DB저축은행, 현대캐피탈, 산은캐피탈, 새마을금고중앙회, 대신증권, 미래에셋증권 등 업권을 가리지 않고...",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89060",
+      "source": "www.pointe.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-09T08:44:00+09:00"
+    },
+    {
+      "id": "DB하이텍-800a9e",
+      "title": "AI센터 입주규제 풀고 반도체에 용수···정부, 16.4조 투자 지원",
+      "description": "공업용수 확보 문제로 투자 결정이 늦어진 DB하이텍의 충북 음성 전력반도체 공장도 지원 대상에 올랐다. 정부는 9일 이형일 부총리 겸 재정경제부 장관 주재로 열린 비상경제장관회의에서 이 같은 내용의 '3차 현장중심...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645303",
+      "source": "www.seoulfn.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:38:00+09:00"
+    },
+    {
+      "id": "DB하이텍-d2573c",
+      "title": "정부, AI 데이터센터·반도체 등 16.4조 기업투자 촉진…신산업 육성도...",
+      "description": "SK AI데이터센터·삼성·DB하이텍… 16조4000억 투자 물꼬 우선 현장에 묶여 있던 16조4000억원 규모 첨단산업 프로젝트의 걸림돌을 걷어낸다. SK그룹 등이 충청·영남권 메가프로젝트의 하나로 충남 당진 석문산단과 울산...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005853834?sid=101",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:37:00+09:00"
+    },
+    {
+      "id": "DB하이텍-0b70c2",
+      "title": "당진·울산 14조 데이터센터...입지·전력 걸림돌 없앤다",
+      "description": "DB하이텍이 충북 음성 상우산단에서 추진 중인 1조 5000억 원 규모의 전력반도체 파운드리 투자와 관련해서는 내년 하반기 국가수도기본계획에 용수 수요를 반영하기로 했다. 삼성전자의 경기 지역 반도체 생산시설에...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690894?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:23:00+09:00"
+    },
+    {
+      "id": "DB하이텍-e683bf",
+      "title": "정부, AI 데이터센터·반도체 등 16조4000억 기업투자 촉진...신산업 육성...",
+      "description": "음성 상우산단의 경우 DB하이텍이 차세대 전력반도체 파운드리 투자가 검토해왔지만 용수 공급이 불확실해 결정이 지연되어 왔다. 이에 정부는 내년 하반기 국가 수도기본계획에 용수 수요 시기를 고려한 공업용수...",
+      "url": "https://n.news.naver.com/mnews/article/023/0004014281?sid=101",
+      "source": "www.chosun.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:18:00+09:00"
+    },
+    {
+      "id": "DB자산운용-ade3eb",
+      "title": "[In&Out] 정몽규家 87% 가진 HDC운용…가신 경영 바통터치",
+      "description": "반면 주식과 채권 등 전통자산 운용 부문은 키움투자자산운용, 삼성자산운용, 흥국자산운용, DB자산운용 등을 거친 외부 금융 전문인력들이 맡고 있다. 이사회와 경영관리, 그룹의 주력 사업과 접점이 있는 부동산투자...",
+      "url": "https://dealsite.co.kr/articles/174313",
+      "source": "dealsite.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-09T08:12:00+09:00"
+    },
+    {
+      "id": "DB생명-d6ebfe",
+      "title": "교보생명, 생명보험 브랜드평판 2026년 12월...1위",
+      "description": "국내 생명보험사의 브랜드 관련 빅데이터가 전월보다 소폭 증가한 가운데 교보생명이 12월 브랜드평판... 이어 흥국생명, NH농협생명, 동양생명, 라이나생명, KB라이프생명, DB생명, 메트라이프생명, KDB생명...",
+      "url": "http://www.beyondpost.co.kr/view.php?ud=20261209075716604146a9e4dd7f_30",
+      "source": "www.beyondpost.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-09T08:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-328044",
+      "title": "정부, 16.4조 AI·반도체 기업투자 속도전…입주·전력 애로 해소",
+      "description": "DB하이텍이 충북 음성 상우산단에서 검토한 1조5천억원 규모의 전력반도체 생산능력 확충 및 파운드리 구축 사업도 지원한다. 정부는 내년 하반기 국가수도기본계획에 용수 수요 시기를 고려한 공업용수 배분량을 반영해...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448649",
+      "source": "news.einfomax.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ac616c",
+      "title": "정부, 16.4조원 기업투자 길 터준다…AI·반도체·배터리 지원",
+      "description": "DB하이텍은 음성 상우산단에 차세대 전력반도체 파운드리 투자(1조5천억원 규모)를 검토해왔으나, 불확실한 용수 공급 탓에 결정이 지연됐다. 이에 하반기 국가수도계획에 용수 수요시기를 고려한 공업용수 배분량을...",
+      "url": "https://n.news.naver.com/mnews/article/001/0016487802?sid=101",
+      "source": "www.yna.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-09T08:00:00+09:00"
+    },
     {
       "id": "DB생명-62d501",
       "title": "교보생명, 12월 생명보험 브랜드평판 1위…미래에셋·삼성생명 순",
@@ -353,15 +1370,6 @@
       "publishedAt": "2026-12-08T16:00:00+09:00"
     },
     {
-      "id": "DB증권-a6e8c3",
-      "title": "AK홀딩스·LG화학도 두 자릿수 상승…밸류업주에 무슨 이유 터졌나",
-      "description": "DB증권과 미래에셋증권, 키움증권, 유안타증권도 증권업종의 자본 효율성 개선과 주주환원 확대 기대를 반영할 수 있는 종목이다. 반면 메리츠금융지주와 카카오뱅크는 장중 하락세를 보이고 있다. 금융주 전반에...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512134",
-      "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-08T15:34:00+09:00"
-    },
-    {
       "id": "DB하이텍-a6e8c3",
       "title": "AK홀딩스·LG화학도 두 자릿수 상승…밸류업주에 무슨 이유 터졌나",
       "description": "반도체와 전자 분야에서는 SK하이닉스와 DB하이텍, ISC, LG이노텍, LG전자, LG디스플레이 등이 밸류업 테마에 포함된다. SK하이닉스는 고대역폭메모리(HBM) 등 고부가 메모리 시장 성장과 투자 효율성이 중요하며, DB하이텍은...",
@@ -407,6 +1415,15 @@
       "publishedAt": "2026-12-08T13:50:00+09:00"
     },
     {
+      "id": "DB손해보험-ed1a9a",
+      "title": "금감원, 보험사 경영공시 대폭 강화…금리·주가 충격에 자본증권까지 ...",
+      "description": "이번 개선안은 올해 3월부터 10월까지 삼성생명·동양생명·메트라이프생명·DB손해보험·한화손해보험·코리안리 등 보험사 6곳과 보험연구원이 참여한 태스크포스(TF) 논의를 거쳐 도출됐다. 2023년 보험계약 국제회계기준...",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=325490",
+      "source": "www.ppss.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-08T13:41:00+09:00"
+    },
+    {
       "id": "DB손해보험-dbb816",
       "title": "보험사 사업비 예실차 공시 신설…실손 예실차는 세대별 따로 공개",
       "description": "TF에는 삼성생명·동양생명·메트라이프생명·DB손해보험·한화손해보험·코리안리가 참여했다. 옛 회계기준(IFRS4)에서 7년이던 계약체결비 상각기간은 새 회계기준(IFRS17) 도입 이후 보험기간 전체로 늘었다. 사업비 집행...",
@@ -423,15 +1440,6 @@
       "source": "biz.newdaily.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-12-08T12:46:00+09:00"
-    },
-    {
-      "id": "DB손해보험-976687",
-      "title": "DB손해보험, AI 기반 고객서비스 혁신 가속…금융소비자 보호·상생금융...",
-      "description": "지난 11월 25일 서울 코엑스에서 열린 제52회 국가품질경영대회에서 DB손해보험 임직원들이 국가품질혁신상 고객만족부문 대통령 표창을 수상하고 기념촬영을 하고 있다. (사진=DB손해보험) DB손해보험이 인공지능(AI)을...",
-      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=159896",
-      "source": "www.koreaittimes.com",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-08T12:44:00+09:00"
     },
     {
       "id": "DB증권-976687",
