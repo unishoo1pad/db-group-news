@@ -1,7 +1,1024 @@
-// 자동 생성 파일 — 2026-12-10
+// 자동 생성 파일 — 2026-12-11
 const NEWS_DATA = {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "articles": [
+    {
+      "id": "DB증권-6b9bcf",
+      "title": "증권업계, 잇단 해킹에 초긴장...사전 차단·조기 탐지 '총력'",
+      "description": "DB증권도 금융보안원과 연계한 보안관제를 강화하고 기존 침해 사고에 사용된 공격 IP를 차단하는 등 유사한 공격에 대응하고 있다. 메리츠증권은 현재까지 어떠한 침해 정황도 확인되지 않았다며 고객정보와 자산을...",
+      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721981",
+      "source": "www.digitaltoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-11T07:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-aadb7f",
+      "title": "DB손해보험 10일 3.53% 하락…기관 352억원 순매도",
+      "description": "DB손해보험(005830)은 10일 유가증권시장에서 전 거래일보다 6200원(3.53%) 내린 16만9400원에 거래를 마쳤다. 한국거래소와 연합인포맥스 자료를 인용한 연합뉴스의 장 마감 집계에 따르면 기관은 이날...",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=419979",
+      "source": "www.vegannews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-11T07:26:00+09:00"
+    },
+    {
+      "id": "DB저축은행-64a526",
+      "title": "[브랜드평판] 교보SBI저축은행, 저축은행 12월 1위... 웰컴저축은행, OK저...",
+      "description": "다올저축은행 ▲DB저축은행 ▲우리금융저축은행 ▲NH저축은행 ▲모아저축은행 ▲푸른저축은행 ▲예가람저축은행 ▲스마트저축은행 ▲대신저축은행 ▲고려저축은행 ▲애큐온저축은행 ▲삼호저축은행...",
+      "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57336",
+      "source": "www.enetnews.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-11T07:26:00+09:00"
+    },
+    {
+      "id": "DB저축은행-27748e",
+      "title": "교보SBI저축은행, 브랜드평판 1위…OK저축은행 40% 급등",
+      "description": "이후 키움저축은행, BNK저축은행, 다올저축은행, DB저축은행, 우리금융저축은행, NH저축은행, 모아저축은행, 푸른저축은행, 예가람저축은행, 스마트저축은행, 대신저축은행, 고려저축은행, 애큐온저축은행...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513178",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-11T06:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8ee1f3",
+      "title": "[2026 보험업계 10대 뉴스] 5세대 실손 출시, 설계사 1200%룰...국내외 대...",
+      "description": "신한금융그룹의 롯데손해보험 인수 추진과 우리금융그룹의 동양생명·ABL생명 통합이 본격화됐으며 삼성화재와 DB손해보험은 조 단위 규모의 해외 M&A를 통해 글로벌 시장 공략에 나섰다.▲병원 내 보험금 청구센터...",
+      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=770096",
+      "source": "www.consumernews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-11T06:10:00+09:00"
+    },
+    {
+      "id": "DB손해보험-172a2b",
+      "title": "겨울비·폭설에 車보험 손해율 촉각…내년 보험료는",
+      "description": "손해보험업계에 따르면 삼성화재·현대해상·DB손해보험·KB손해보험 등 대형 손보사 4곳의 올해 1~10월 자동차보험 누적 손해율은 단순 평균 84.3%로 전년 동기보다 1.4%포인트(p) 하락했다. 손해율은 보험료 수입 대비...",
+      "url": "https://www.kukinews.com/article/view/kuk202612100207?mtm_campaign=naver",
+      "source": "www.kukinews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-11T06:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-40814c",
+      "title": "‘장타왕’ 서요섭, 2년 군백기 마침표…“2027시즌 첫 승으로 건재함 ...",
+      "description": "그는 “군 복무로 인한 공백기에도 믿고 기다려준 후원사(DB손해보험)의 기대에 부응하기 위해서라도 반드시 좋은 성적으로 보답해야 한다”고 강조했다. 팬들에 대한 인사도 빼놓지 않았다. “2년이라는 시간 동안...",
+      "url": "https://m.sports.naver.com/golf/article/005/0001890643",
+      "source": "www.kmib.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-11T06:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a0eff2",
+      "title": "메리츠·DB증권도 합류… 증권업계, '사람 살리는 금융' 확산",
+      "description": "같은 날 곽봉석 DB증권 대표도 정종표 DB손해보험 대표의 지목을 받아 캠페인에 참여했다. DB증권은 금융취약계층 보호와 건전한 금융문화 확산을 위한 금융회사의 사회적 책임을 강조했다. 증권업계 캠페인 참여는...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364156",
+      "source": "www.biztribune.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T23:04:00+09:00"
+    },
+    {
+      "id": "DB증권-a0eff2",
+      "title": "메리츠·DB증권도 합류… 증권업계, '사람 살리는 금융' 확산",
+      "description": "ㅣ 메리츠증권 메리츠증권과 DB증권이 불법사금융 피해 예방과 금융취약계층 보호를 위한 '사람 살리는 금융' 캠페인에 나란히 동참했다. 금융투자업계 전반에서도 금융소비자 보호와 사회적 책임을 강조하는 움직임이...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364156",
+      "source": "www.biztribune.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T23:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-99bf49",
+      "title": "[단독] 삼성화재, AI용 상품 안내 페이지 열어… 'AI 검색' 고객 공략",
+      "description": "DB손해보험·현대해상·KB손해보험·메리츠화재 등 나머지 대형 손보사 4곳 본사와 다이렉트 사이트에서는 AI용 안내 페이지나 오픈AI 광고용 봇 허용 설정이 전무하다. 다른 보험사 사례로는 한화손해보험에 합병된...",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46216",
+      "source": "www.s-journal.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T22:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6ada23",
+      "title": "[분석] 보험사 곳간 분기만에 27조 줄었다…연말 배당 괜찮을까",
+      "description": "DB손해보험은 212.0%, 삼성생명은 209.2%로 각각 7.7%p, 1.1%p 상승했다. 증권가에서는 충분한 자본 여력을 갖춘 보험사들이 잉여자본을 어떻게 활용할지에 주목하고 있다. 현금배당과 자사주 매입·소각뿐 아니라 해외 보험사...",
+      "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821607",
+      "source": "www.startuptoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T22:00:00+09:00"
+    },
+    {
+      "id": "DB증권-8d23b2",
+      "title": "[증시 인싸잇] SK케미칼, 545억 자사주 소각 승부수…실적 개선 업고 4일...",
+      "description": "DB증권은 10일 SK케미칼의 목표주가를 기존 8만 원에서 7만 원으로 하향 조정했으며, 삼성증권은 11월 30일 목표주가 5만 8000원을 유지했다. 모두 투자의견은 매수(BUY)다. SK케미칼의 기업가치를 평가할 때는 자체...",
+      "url": "https://www.mediawatch.kr/news/article.html?no=262101",
+      "source": "www.mediawatch.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T21:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d36ddb",
+      "title": "곽봉석 DB증권 대표, '사람 살리는 금융' 릴레이 참여",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목으로 이번 릴레이에 참여했다. 곽 대표는 \"금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다\"며 \"DB증권도 금융회사의...",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154845",
+      "source": "www.bizwnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T21:24:00+09:00"
+    },
+    {
+      "id": "DB증권-d36ddb",
+      "title": "곽봉석 DB증권 대표, '사람 살리는 금융' 릴레이 참여",
+      "description": "곽봉석 DB증권 대표가 10일 오전 여의도 본사에서 '사람 살리는 금융' 캠페인 참여를 기념하고 있다. 사진=DB증권 DB증권은 곽봉석 대표이사가 10일 오전 여의도 본사에서 서민금융진흥원이 주관하는 '사람 살리는 금융...",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154845",
+      "source": "www.bizwnews.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T21:24:00+09:00"
+    },
+    {
+      "id": "DB하이텍-20a2b3",
+      "title": "[공시] 12월 11일, 코스피 상장사 54개 종목 자사주 매수 신청",
+      "description": "종목) △DB하이텍(000990) 매수 30,000주, 장중 △BYC(001460) 매수 300주, 장중 △BYC우(001465) 매수 3주, 장중 △대한제당(001790) 매수 50,000주, 장중 △한신공영(004960) 매수 5,000주, 장중 △넥센(005720) 매수...",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=733586",
+      "source": "www.newstnt.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T20:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-919a14",
+      "title": "[업앤다운]보험주 하락…에이플러스 0.26%↑",
+      "description": "DB손해보험은 전 거래일 17만5600원에서 6200원(3.53%) 하락한 16만9400원, 코리안리는 전 거래일 1만2900원에서 220원(1.71%) 내린 1만2680원에 마감했다. 인카금융서비스는 전 거래일 1만830원에서 100원(0.92%) 하락한...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=840034",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T19:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-839a70",
+      "title": "[위클리오늘] 보험사 킥스 214.9%, 2분기 연속 하락···가용자본 27조3...",
+      "description": "DB손해보험(212.0%)과 한화생명(173.2%)은 각각 7.7%p, 5.2%p 올랐고 삼성생명(209.2%)과 현대해상(210.4%)도 소폭 개선됐다. 반면 메리츠화재(225.2%)는 5.2%p, 신한라이프(206.9%)는 3.5%p, 삼성화재(280.8%)는 1.9%p 내렸다....",
+      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805252",
+      "source": "www.weeklytoday.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T17:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-18315e",
+      "title": "곽봉석 DB증권 대표, '사람 살리는 금융' 동참",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 이번 캠페인에 이름을 올렸다. 캠페인에는 금융회사와 공공기관 등이 차례로 참여하고 있다. 불법사금융 피해 예방과 금융취약계층 보호를 목표로 금융의 사회적...",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669807",
+      "source": "www.kfenews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T17:22:00+09:00"
+    },
+    {
+      "id": "DB증권-18315e",
+      "title": "곽봉석 DB증권 대표, '사람 살리는 금융' 동참",
+      "description": "DB증권은 곽봉석 대표이사가 서민금융진흥원 주관 '사람 살리는 금융' 릴레이 캠페인에 동참했다고 10일 밝혔다. 사진=DB증권 한국금융경제신문=박상민 기자 | DB증권은 곽봉석 대표이사가 불법사금융 피해를 막기 위해...",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669807",
+      "source": "www.kfenews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T17:22:00+09:00"
+    },
+    {
+      "id": "DB증권-74f882",
+      "title": "쿠콘, AI 데이터·글로벌 결제 신사업 확대…3분기 매출 16.9%↑",
+      "description": "DB증권은 4일 발표한 '트렌드에 맞는 체질 개선' 보고서에서 AI가 상품 탐색부터 결제까지 담당하는 에이전틱 커머스(Agentic Commerce)와 스테이블코인을 글로벌 결제 시장의 핵심 흐름으로 지목하며, 쿠콘(대표...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778481",
+      "source": "www.gukjenews.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T17:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-986bb6",
+      "title": "[코스피 지수선물 옵션] 반도체·로봇·방산주 웃었다…삼성전자에 거래...",
+      "description": "DB손해보험과 삼성카드는 약세였다. 메리츠금융지주는 소폭 상승했다. 인터넷과 통신, 소프트웨어 분야에서는 NAVER와 카카오가 상승했다. LG씨엔에스와 SK텔레콤도 오름세를 나타냈으며 LG유플러스 역시 상승했다....",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513069",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0edaac",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...대신증권·한화투자증권·DB증권",
+      "description": "곽봉석 대표이사는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다. 곽봉석 대표이사는 “금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다”며...",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204260",
+      "source": "www.thevaluenews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:34:00+09:00"
+    },
+    {
+      "id": "DB증권-0edaac",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...대신증권·한화투자증권·DB증권",
+      "description": "또 DB증권이 서민금융진흥원 주관 ‘사람 살리는 금융’ 릴레이 캠페인에 동참했다. ◆ 대신증권, 주주우대서비스 출시…MTS 주주우대 홈 신설 대신증권(대표이사 진승욱)이 MTS(모바일트레이딩시스템) 화면에 주주우대...",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204260",
+      "source": "www.thevaluenews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T16:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f2e1ed",
+      "title": "증시 부진에 보험사도 타격…지급여력비율 214.9%",
+      "description": "하나손해보험은 41.9%포인트 오른 194.1%를 기록했으며 DB손해보험과 한화손해보험도 각각 7.7%포인트, 3.2%포인트 개선됐다. 금융당국은 내년 기본자본비율 제도 시행을 앞두고 보험사의 자본 규모뿐 아니라 자본의...",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131554",
+      "source": "www.ntoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:22:00+09:00"
+    },
+    {
+      "id": "DB생명-f2e1ed",
+      "title": "증시 부진에 보험사도 타격…지급여력비율 214.9%",
+      "description": "보험사별로는 지급여력비율의 희비가 엇갈렸다. 생보사 가운데 동양생명은 171.7%로 전분기 대비 33.6%포인트 하락했다. 처브라이프(229.6%)와 DB생명(285.9%), NH농협생명(377.6%)도 각각 26.5%포인트, 18.9%포인트, 18.8...",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131554",
+      "source": "www.ntoday.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T16:22:00+09:00"
+    },
+    {
+      "id": "DB하이텍-04392f",
+      "title": "AI 시대 데이터센터 유치 경쟁…전력·입지 확보가 관건",
+      "description": "충북 음성 상우산업단지에서는 DB하이텍이 1조5000억원 규모의 차세대 전력반도체 파운드리(반도체 위탁생산) 투자를 검토해 왔다. 그러나 공업용수 공급의 불확실성으로 투자 결정이 지연됐다. 정부는 2027년 하반기...",
+      "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82523",
+      "source": "www.issuenbiz.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T16:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-560f30",
+      "title": "[거래소 외국인] 한화오션·일진전기·LS ELECTRIC 매도… 전력·조선주...",
+      "description": "금융주 가운데서는 메리츠금융지주와 KB금융, DB손해보험, 우리금융지주, 하나금융지주, 삼성화재가 외국인 순매수 명단에 포함됐다. 메리츠금융지주는 증권과 보험을 중심으로 금융사업을 전개하고 있으며, KB금융과...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513041",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-48bcf0",
+      "title": "보험사 가용자본 석 달 새 27조원 줄었다…기본자본 취약사 더 흔들려",
+      "description": "대형사 중에서는 삼성생명·한화생명·DB손해보험·현대해상·KB손해보험의 비율이 올랐고 교보생명·삼성화재·메리츠화재는 떨어졌다. 보험사 간 자본 여력의 차이는 기본자본비율에서 더 선명하게 드러났다....",
+      "url": "https://thetracker.co.kr/View.aspx?No=4352495",
+      "source": "thetracker.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:11:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c46b60",
+      "title": "“주가 하락에 보험사 자본여력 감소”…지급여력비율 214.9%로 하락",
+      "description": "손해보험사에서는 삼성화재가 280.8%, DB손해보험이 212.0%, 현대해상이 210.4%, 메리츠화재가 225.2%, KB손해보험이 190.7%를 기록했다. 롯데손해보험은 152.5%로 전 분기보다 9.4%포인트 하락했다. 카카오페이손해보험도...",
+      "url": "https://n.news.naver.com/mnews/article/138/0002251712?sid=101",
+      "source": "www.ddaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:07:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e5772b",
+      "title": "[거래소 기관] 대덕전자·삼성전기·SK하이닉스 집중 매수…반도체에 돈...",
+      "description": "금융주 가운데서는 메리츠금융지주와 삼성생명, KB금융, 우리금융지주, DB손해보험, 하나금융지주, 삼성화재가 순매도 대상에 올랐다. 신한지주가 순매수 명단에 포함된 것과 대조적이다. 금융업종 전반에 대한 일률적인...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513037",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-08e45b",
+      "title": "DB증권 곽봉석 대표, '사람 살리는 금융' 캠페인 동참",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 이번 캠페인에 참여했다. 곽 대표는 \"금융은 단순한 자금 중개 기능을 넘어 고객의 소중한 자산과 일상을 보호하는 역할을 해야 한다\"며 \"DB증권도 금융회사의 사회적...",
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160013",
+      "source": "www.koreaittimes.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T16:00:00+09:00"
+    },
+    {
+      "id": "DB증권-08e45b",
+      "title": "DB증권 곽봉석 대표, '사람 살리는 금융' 캠페인 동참",
+      "description": "곽봉석 DB증권 대표가 10일 오전 여의도 본사에서 '사람 살리는 금융' 캠페인에 동참하며 기념촬영을 하고 있다/ DB증권 제공 DB증권은 곽봉석 대표이사가 서민금융진흥원이 주관하는 '사람 살리는 금융' 릴레이 캠페인에...",
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160013",
+      "source": "www.koreaittimes.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T16:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-bd879d",
+      "title": "[마감시황] 불확실성 덜어낸 증시, 5400 찍고 숨 고르기",
+      "description": "삼성전자, SK하이닉스, DB하이텍에 매수세가 들어왔고, 삼성전기, LG이노텍, 이수페타시스 등 IT하드웨어주도 저가 매수에 올랐다. AI 보안 수요 기대로 LG씨엔에스, 삼성에스디에스, 포스코DX 등 소프트웨어주도...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570322",
+      "source": "www.joongangenews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T16:00:00+09:00"
+    },
+    {
+      "id": "DB하이텍-25c44b",
+      "title": "반도체 훈풍에도 외국인은 팔았다...코스피, 3% 급등 출발 뒤 상승폭 축...",
+      "description": "삼성전자와 SK하이닉스, DB하이텍 등에 매수세가 유입됐다. 삼성전기와 LG이노텍, 이수페타시스 등 IT하드웨어주도 저가매수세에 상승 흐름을 나타냈다. 소프트웨어 관련주 역시 강세를 보였다. AI 보안 수요 확대...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2029641",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T15:44:00+09:00"
+    },
+    {
+      "id": "DB증권-418d33",
+      "title": "필라델피아 반도체지수 급등 효과… LG이노텍·SK하이닉스 매입 봇물 터...",
+      "description": "키움증권과 미래에셋증권, DB증권, 유안타증권이 상승 종목군에 포함된다. 반면 은행과 금융지주에서는 KB금융과 신한지주, 하나금융지주, BNK금융지주, JB금융지주, iM금융지주, 우리금융지주, 기업은행, 메리츠금융지주...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513007",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T15:32:00+09:00"
+    },
+    {
+      "id": "DB하이텍-418d33",
+      "title": "필라델피아 반도체지수 급등 효과… LG이노텍·SK하이닉스 매입 봇물 터...",
+      "description": "DB하이텍과 LG전자, LG디스플레이를 비롯해 드림텍과 파트론 등 전자부품 관련 종목도 상승 종목군에 포함된다. ISC와 이녹스첨단소재는 하락 종목에 이름을 올려 업종 내에서도 주가 흐름이 갈린다. 전력기기와 산업재...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513007",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T15:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-dbec77",
+      "title": "[Biz&Law] DB손보, 美 '허위 고지' 의혹 가입자에 합의금 반환 청구 추진",
+      "description": "DB손해보험 미국지점(이하 DB손보)이 몰래 상업 시설을 운영한 의혹을 받는 가입자를 상대로 대신 낸 합의금과 소송 비용을 돌려받기 위한 절차에 나섰다. 지난 8일(현지시간) 미국 캘리포니아주(州) 중부...",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733207",
+      "source": "www.the-biz.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T15:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3cbaf6",
+      "title": "곽봉석 DB증권 대표 '사람 살리는 금융' 캠페인 동참",
+      "description": "DB증권은 곽 대표이사가 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다고 10일 밝혔다. 이 캠페인은 금융회사와 공공기관 등이 참여해 불법사금융 피해를 예방하고 금융취약계층을 보호하며, 금융의...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570303",
+      "source": "www.joongangenews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T15:20:00+09:00"
+    },
+    {
+      "id": "DB증권-3cbaf6",
+      "title": "곽봉석 DB증권 대표 '사람 살리는 금융' 캠페인 동참",
+      "description": "|중앙이코노미뉴스 임이랑 기자|곽봉석 DB증권 대표이사가 10일 오전 여의도 본사에서 '사람 살리는 금융' 캠페인에 동참하며 기념촬영을 하고 있다. [사진=DB증권]  DB증권(대표이사 곽봉석)의 곽봉석 대표이사가...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=570303",
+      "source": "www.joongangenews.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T15:20:00+09:00"
+    },
+    {
+      "id": "DB하이텍-97f4cc",
+      "title": "총 16조4000억원 대규모 현장대기 프로젝트 조기 추진에 기대 높아",
+      "description": "반도체 분야에서도 DB하이텍이 1조5000억원을 들여 충북 음성 상우산단에 건립하는 차세대 전력반도체 파운드리 공장에 대한 공업용수에 불확실성이 큰 문제였다. 그러나 정부의 이번 조치에 따라 2027년 하반기...",
+      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108714",
+      "source": "www.womentimes.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T14:58:00+09:00"
+    },
+    {
+      "id": "DB증권-ff85da",
+      "title": "DB증권 \"미 연준 금리 추가 인상 1회 그칠 것\"",
+      "description": "연준의 점도표는 내년 두 차례 추가 인상을 시사했지만, DB증권은 추가 인상이 1회에 그칠 것으로 전망했다. 박성우 DB증권 애널리스트는 10일 발표한 보고서 '중립금리 따라 한 번 더 올리고 동결 전망'에서 중립금리...",
+      "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38851",
+      "source": "www.junggi.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T14:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-9021b8",
+      "title": "DB하이텍, 1.5조 투자 본격화…전력반도체 사업 속도",
+      "description": "DB하이텍이 1조5천억 원 규모의 전력반도체 투자를 본격화할 전망입니다.정부가 오늘 충북 음성 상우산단의 공업용수 공급 문제를 해결하겠다고 밝힌건데요.취재 결과 DB하이텍은 이미 차세대 전력반도체 생산시설...",
+      "url": "https://news.mtn.co.kr/article/2026121013544724972",
+      "source": "news.mtn.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T14:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7ad41b",
+      "title": "배당·자사주 소각 확대 기대… 코리아 밸류업 관련주 '고공행진'",
+      "description": "금융업종에서는 키움증권과 한국금융지주, 삼성증권, 미래에셋증권을 비롯해 KB금융, 하나금융지주, 신한지주, 메리츠금융지주, 삼성화재, DB손해보험, JB금융지주, 우리금융지주 등이 이름을 올린다. 배당 확대와...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512966",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:44:00+09:00"
+    },
+    {
+      "id": "DB하이텍-7ad41b",
+      "title": "배당·자사주 소각 확대 기대… 코리아 밸류업 관련주 '고공행진'",
+      "description": "반도체 분야에서는 SK하이닉스와 삼성전자, DB하이텍, 리노공업, 한미반도체 등이 관련주로 꼽힌다. AI 반도체와 고부가 메모리 수요 확대, 반도체 설비투자 회복 기대가 업종 전반의 성장 동력으로 작용한다....",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512966",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T14:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-79d1ca",
+      "title": "브랜드에 감성을, 광고에 AI를…손보사 마케팅 '다각화'",
+      "description": "DB손해보험은 안전퀴즈와 가족약속 백일장 등 고객 참여형 콘텐츠를 운영하고 있다. 올해 관련 캠페인 참여 인원은 448만명으로 집계됐다. DB손보는 지난달 '제19회 대한민국 소통어워즈'에서 국회...",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212891",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9c5756",
+      "title": "곽봉석 DB증권 대표, ‘사람 살리는 금융’ 합류…금융취약계층 보호 강...",
+      "description": "이달 초까지 100여개 유관기관이 참여했으며 곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다. 곽봉석 대표이사는 “금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을...",
+      "url": "https://www.socialvalue.kr/news/view/1065590140027097",
+      "source": "www.socialvalue.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a9398b",
+      "title": "가용자본 27조 줄어도 보험사 킥스비율 0.3%p 하락 그쳤지만…동양생명...",
+      "description": "DB손해보험(212.0%)과 현대해상(210.4%), KB손해보험(190.7%)은 오히려 7.7%p, 1.4%p, 3.3%p 높아졌다. 동양생명 킥스 비율은 171.7%로, 생보사 가운데 하락 폭이 가장 컸다. 경과조치 적용 후 기준으로는 처브라이프(229.6...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357021",
+      "source": "www.greened.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:18:00+09:00"
+    },
+    {
+      "id": "DB증권-9c5756",
+      "title": "곽봉석 DB증권 대표, ‘사람 살리는 금융’ 합류…금융취약계층 보호 강...",
+      "description": "DB증권이 불법사금융 피해 예방과 포용금융 가치 확산을 위한 금융권 공동 캠페인에 합류했다. DB증권은 곽봉석 대표이사가 10일 오전 서울 여의도 본사에서 서민금융진흥원 주관 ‘사람 살리는 금융’ 릴레이 캠페인에...",
+      "url": "https://www.socialvalue.kr/news/view/1065590140027097",
+      "source": "www.socialvalue.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T14:18:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9b994d",
+      "title": "곽봉석 DB증권 대표, '사람 살리는 금융' 릴레이 캠페인 동참",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다. 곽 대표는 \"금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다\"며 \"DB증권도 금융회사의 사회적...",
+      "url": "https://n.news.naver.com/mnews/article/629/0000560450?sid=101",
+      "source": "news.tf.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e2c09e",
+      "title": "[CEO 직썰] 곽봉석 DB증권 대표이사 \"금융취약계층 보호·건전한 금융문...",
+      "description": "보호하기 위해 금융회사와 공공기관 등이 함께하는 공익 활동이다. 금융의 사회적 책임과 포용금융의 가치를 확산하기 위해 마련됐으며, 곽봉석 대표이사는 정종표 DB손해보험 대표이사의 지목을 받아 참여했다.",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=156519",
+      "source": "www.ziksir.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:16:00+09:00"
+    },
+    {
+      "id": "DB증권-9b994d",
+      "title": "곽봉석 DB증권 대표, '사람 살리는 금융' 릴레이 캠페인 동참",
+      "description": "불법사금융 피해 예방·금융취약계층 보호 앞장 DB증권은 곽봉석 대표이사가 불법사금융 피해 예방과 금융취약계층 보호를 위한 '사람 살리는 금융' 릴레이 캠페인에 참여했다고 10일 밝혔다. 서민금융진흥원이 주관하는...",
+      "url": "https://n.news.naver.com/mnews/article/629/0000560450?sid=101",
+      "source": "news.tf.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T14:16:00+09:00"
+    },
+    {
+      "id": "DB증권-e2c09e",
+      "title": "[CEO 직썰] 곽봉석 DB증권 대표이사 \"금융취약계층 보호·건전한 금융문...",
+      "description": "곽봉석 DB증권 대표이사가 10일 오전 여의도 본사에서 '사람 살리는 금융' 캠페인에 동참하며 기념촬영을 하고 있다. [DB증권]  \"금융회사의 사회적 책임을 바탕으로 금융취약계층 보호와 건전한 금융문화 확산에 힘쓰겠다....",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=156519",
+      "source": "www.ziksir.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T14:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-889593",
+      "title": "곽봉석 DB증권 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 동참했다. 곽 대표는 “금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다”며 “DB증권도 금융회사의 사회적...",
+      "url": "https://www.etoday.co.kr/news/view/2659384",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T14:14:00+09:00"
+    },
+    {
+      "id": "DB증권-889593",
+      "title": "곽봉석 DB증권 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "description": "이투데이=정수천 기자 | DB증권은 곽봉석 대표이사가 불법사금융 피해 예방과 금융취약계층 보호를 위한 ‘사람 살리는 금융’ 릴레이 캠페인에 참여했다고 10일 밝혔다. 서민금융진흥원이 주관하는 이번 캠페인은...",
+      "url": "https://www.etoday.co.kr/news/view/2659384",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T14:14:00+09:00"
+    },
+    {
+      "id": "DB하이텍-afbe01",
+      "title": "TSMC 디자인하우스·AI 반도체 IP 부각… 에이직랜드·오픈엣지테크놀로...",
+      "description": "DB하이텍과 삼성전자는 파운드리 사업을 영위하며, 가온칩스와 에이디테크놀로지는 반도체 설계 및 디자인하우스 사업을 중심으로 성장 기회를 모색한다. 리노공업과 두산테스나는 반도체 검사·테스트 분야에서 사업을...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512945",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T14:12:00+09:00"
+    },
+    {
+      "id": "DB하이텍-97f3ef",
+      "title": "전력반도체 SiC·GaN 모멘텀 부각… DB하이텍·삼성전자 꿋꿋이 우상향",
+      "description": "반도체 제조와 파운드리 분야에서는 DB하이텍과 삼성전자가 상승세를 나타낸다. 전력반도체 생산 기반과 반도체 제조 기술 경쟁력에 대한 기대가 관련 종목의 투자심리에 반영되는 모습이다. 반도체 검사·분석 기업...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512933",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T13:58:00+09:00"
+    },
+    {
+      "id": "DB생명-4d448e",
+      "title": "KDB생명, 매각 대신 합병 카드…1조원대 자본확충 부담은 누가 지나",
+      "description": "10일 금융권에 따르면 산업은행과 기업은행은 각각 자회사로 두고 있는 KDB생명과 IBK연금보험을 합병하는 방안을 검토하고 있다. KDB생명 타워 전경 [사진=뉴스핌DB] 산업은행은 2010년 금호아시아나그룹 구조조정...",
+      "url": "https://www.newspim.com/news/view/20261210000669",
+      "source": "www.newspim.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T13:55:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2d511b",
+      "title": "보험사 1.4조 합산 순이익 내고도 가용자본 27조 줄었다 : 지급여력비율...",
+      "description": "대형 손해보험사 가운데 DB손해보험(212.0%)은 7.7%포인트, KB손해보험(190.7%)은 3.3%포인트, 현대해상(210.4%)은 1.4%포인트 상승했고 삼성화재(280.8%)는 1.9%포인트, 메리츠화재(225.2%)는 5.2%포인트 하락했다. 금감원은 국내외...",
+      "url": "https://www.huffingtonpost.kr/article/262814",
+      "source": "www.huffingtonpost.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b52a04",
+      "title": "보험사 3분기 지급여력비율 214.9%…주가 하락에 가용자본 27.3조원 감소",
+      "description": "반면 DB손해보험은 212.0%로 7.7%p 상승했으며 현대해상은 210.4%, KB손해보험은 190.7%로 각각 1.4%p, 3.3%p 개선됐다. 금융시장 변동성이 확대되면서 보험사의 자본건전성 관리 부담도 커질 것으로 보인다. 보험회사는 장기...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750424",
+      "source": "www.polinews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-34f3af",
+      "title": "보험사 가용자본 27조 감소…지급여력비율 214.9%",
+      "description": "손보사에서는 DB손해보험이 212.0%로 7.7%p, KB손해보험이 190.7%로 3.3%p, 현대해상이 210.4%로 1.4%p 올랐다. 삼성화재는 280.8%로 1.9%p, 메리츠화재는 225.2%로 5.2%p 하락했다. 하나손해보험은 152.1%에서 194.1%로 41.9%p...",
+      "url": "https://www.news2day.co.kr/article/20261210500190",
+      "source": "www.news2day.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:36:00+09:00"
+    },
+    {
+      "id": "DB생명-34f3af",
+      "title": "보험사 가용자본 27조 감소…지급여력비율 214.9%",
+      "description": "경과조치를 빼고 보면 KDB생명(71.8%)과 푸본현대생명(60.7%)은 100%에 못 미쳤다. 이 두 곳은 경과조치 적용사로, 경과조치 후 비율은 각각 180.6%, 210.2%다. 손보사에서는 DB손해보험이 212.0%로 7.7%p, KB손해보험이 190....",
+      "url": "https://www.news2day.co.kr/article/20261210500190",
+      "source": "www.news2day.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T13:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8c11fa",
+      "title": "[더벨][자본시장 대전환 시동] 자대위, 이해충돌 관리 '제척 기준'이 관...",
+      "description": "다올투자증권 2대 주주인 DB손해보험(지분 9.73%)은 얼라인파트너스자산운용이 올해 주주제안을 낸 회사다. 유진투자증권이 지분을 사들인 주요주주 명단은 공개되지 않아 DB손보가 매각에 참여했는지는 확인되지 않았다....",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612080805440020108883",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9e8f81",
+      "title": "KB증권, 지역아동에 4.1억원 물품 지원…DB증권은 '사람 살리는 금융' 동...",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다. 곽 대표는 \"금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다\"며 \"금융취약계층 보호와 건전한...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2029461",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:26:00+09:00"
+    },
+    {
+      "id": "DB증권-9e8f81",
+      "title": "KB증권, 지역아동에 4.1억원 물품 지원…DB증권은 '사람 살리는 금융' 동...",
+      "description": "KB증권은 발달장애인 표준사업장에서 생산한 물품을 구매해 지역 아동과 취약계층 가정에 전달했고, DB증권은 불법사금융 피해 예방을 위한 '사람 살리는 금융' 캠페인에 동참했다. KB증권, 지역사회 아동에 브라보비버...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2029461",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T13:26:00+09:00"
+    },
+    {
+      "id": "DB손해보험-62292e",
+      "title": "[증권소식] 대신증권, 주주우대서비스 출시…KB·메리츠·DB증권 사회공...",
+      "description": "DB증권, 금융취약계층 보호 릴레이 캠페인 참여 DB증권(대표 곽봉석)은 곽봉석 대표가 정종표 DB손해보험 대표의 지목을 받아 서민금융진흥원의 '사람 살리는 금융' 릴레이 캠페인에 참여했다고 10일 밝혔다. DB증권은...",
+      "url": "https://sateconomy.co.kr/news/view/1065576832563049",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:20:00+09:00"
+    },
+    {
+      "id": "DB증권-62292e",
+      "title": "[증권소식] 대신증권, 주주우대서비스 출시…KB·메리츠·DB증권 사회공...",
+      "description": "대신증권, 20개 상장사 주주에 생활 혜택…KB증권, 장애인 생산품 4억1000만원 기부 메리츠·DB증권, 불법사금융 예방 캠페인 동참…금투협, IB 실무교육 모집 증권업계가 주주 혜택과 금융취약계층 지원을 확대하는...",
+      "url": "https://sateconomy.co.kr/news/view/1065576832563049",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T13:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c96df8",
+      "title": "보험사 가용자본 27조 감소…동양생명·롯데손보 지급여력비율 하락",
+      "description": "DB손해보험과 KB손해보험, 현대해상은 각각 7.7%p, 3.3%p, 1.4%p 상승했다. 경과조치 적용 전후 지급여력비율 격차도 확대됐다. 보험업계 전체의 경과조치 적용 전 지급여력비율은 202.2%로 전분기보다 1.4%p 하락했다....",
+      "url": "https://sateconomy.co.kr/news/view/1065574485747959",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T13:16:00+09:00"
+    },
+    {
+      "id": "DB생명-c96df8",
+      "title": "보험사 가용자본 27조 감소…동양생명·롯데손보 지급여력비율 하락",
+      "description": "보험사별 자본건전성 지표도 엇갈렸다. 생보사 22곳 가운데 18곳의 지급여력비율이 하락했다. 동양생명은 205.3%에서 171.7%로 33.6%p 떨어졌다. 처브라이프와 DB생명, NH농협생명도 각각 26.5%p, 18.9%p, 18.8%p 하락했다....",
+      "url": "https://sateconomy.co.kr/news/view/1065574485747959",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T13:16:00+09:00"
+    },
+    {
+      "id": "DB생명-0aaff0",
+      "title": "보험사 3분기 지급여력비율 214.9%…주가 하락에 0.3%p↓",
+      "description": "서울 영등포구 여의도에 위치한 금감원 표지석  한스경제 DB | 서울=한스경제 이지영 기자 |  국내 보험... DB생명과 NH농협생명도 각각 285.9%, 377.6%로 각각 18.9%p, 18.8%p 낮아졌다 반면 라이나생명은 357.3%로 전분기...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892631",
+      "source": "www.hansbiz.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T12:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-840d49",
+      "title": "보험사 지급여력비율 214.9%…전분기比 0.3%포인트 하락",
+      "description": "반면 신한라이프는 206.9%로 3.5%포인트 내렸으며, 교보생명 역시 199.0%로 1.7%포인트 하락하며 200% 선을 밑돌았다 손해보험사의 경우 DB손해보험이 212.0%로 전 분기 대비 7.7%포인트 뛰었고, KB손해보험은 3.3...",
+      "url": "http://www.segyebiz.com/newsView/20261209515298?OutUrl=naver",
+      "source": "www.segyebiz.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T12:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-9b18d2",
+      "title": "시스템반도체 관련주 강세…파두·고영·리노공업 상승, 오디텍 보합",
+      "description": "에이직랜드(7.93%), 아이씨티케이(5.31%), 아이에이(3.72%), DB하이텍(3.52%), 세미파이브(2.92%), 가온칩스(2.18%) 등도 강세다. 반면 사피엔반도체(-4.08%), LB세미콘(-2.75%), 한미반도체(-2.10%), 테크윙(-1.18%) 등은 하락세를...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635129",
+      "source": "www.cbci.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T11:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-28aced",
+      "title": "3분기 보험사 지급여력비율 0.3%p↓…2개 분기 연속 하락세",
+      "description": "그에 비해 DB손해보험은 212.0%로 7.7%p 상승했고. 현대해상과 KB손해보험도 210.4%, 190.7%로 각각 1.4%p, 3,3%p 상승했다. 금감원은 국내외 금융시장 변동성 확대에 대응하기 위해 보험사가 충분한 지급여력을 선제...",
+      "url": "http://www.efnews.co.kr/news/articleView.html?idxno=134667",
+      "source": "www.efnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T11:48:00+09:00"
+    },
+    {
+      "id": "DB증권-4cdaaa",
+      "title": "매파 같은 매파 아닌 연준…국내 전문가들, 추가 인상 셈법 제각각",
+      "description": "박성우 DB증권 연구원은 3월 한 차례 인상 후 동결을, 문다운 한국투자증권 연구원은 1분기 한 차례 인상 후 동결을 예상했다. 박준우 하나증권 연구원은 1월과 4월 두 차례 인상으로 전망을 바꿨고, 김명실 iM증권...",
+      "url": "https://www.etoday.co.kr/news/view/2659325",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T11:46:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3c0a59",
+      "title": "보험사 지급여력비율 214.9%…2분기 연속 하락",
+      "description": "손보사별로는 DB손해보험이 212.0%로 7.7%포인트 하락했다. 현대해상은 210.4%로 1.4%포인트 올랐고, 삼성화재는 280.8%로 1.9%포인트, 메리츠화재는 210.4%로 5.2%포인트 각각 떨어졌다. 금감원은 “국내외 금융시장 변동성...",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735251?sid=101",
+      "source": "biz.heraldcorp.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T11:35:00+09:00"
+    },
+    {
+      "id": "DB하이텍-ac5aa3",
+      "title": "매파 FOMC에도 마이크론 11%↑…국내 반도체 '덩실'",
+      "description": "이 시각 현재 오픈엣지테크놀로지(11.19%), 동원파츠(7.87%), 티에스이(7.46%), 에이직랜드(7.40%), 케이엔더블유(5.19%), DB하이텍(4.70%), 샘씨엔에스(4.69%), 가온칩스(3.92%), 엠디바이스(3.89%) 등이 전일 대비 상승했다. 반도체...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005453511?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T11:34:00+09:00"
+    },
+    {
+      "id": "DB증권-c69856",
+      "title": "KB증권, 장애인의 생산품 구매해 '아동 지원'…증권사들, ESG '강화'",
+      "description": "DB증권은 2025년 7월 브라보비버 파주에 1억5840만원을 투자해 지분 16%를 확보했다고 밝혔다. 당시 DB증권은 투자 지분에 상응하는 규모로 발달장애인이 고용될 예정이라고 설명했다. 사업장의 운영을 지원하기 위해...",
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173935",
+      "source": "www.choicenews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T11:30:00+09:00"
+    },
+    {
+      "id": "DB증권-637a5b",
+      "title": "DB증권, 본사 업무직 신입 채용연계형 인턴 모집",
+      "description": "DB증권이 서울 여의도 본사에서 근무할 업무직 신입 채용연계형 인턴을 모집한다. 모집 직무는 본사의 영업과 사무를 지원하는 업무직이다. 서류 처리와 고객 응대 등 부서의 업무를 보조한다. 전문대 졸업 이상의...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244321",
+      "source": "www.job-post.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T11:28:00+09:00"
+    },
+    {
+      "id": "DB손해보험-14c89e",
+      "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 모두 낮아져",
+      "description": "DB손해보험은 212.0%로 7.7%p 상승했다. 현대해상과 KB손해보험도 각각 210.4%, 190.7%로 1.4%p, 3.3%p 올랐다. 금감원은 \"국내·외 금융시장 변동성 확대에 대응해 보험사가 충분한 지급여력을 확보할 수 있도록...",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=760296",
+      "source": "www.econovill.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T11:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8b7f98",
+      "title": "주가 하락에 보험사 가용자본 27조 증발…지급여력비율 두 분기 연속 하...",
+      "description": "한화손해보험은 231.1%, 메리츠화재는 225.2%, DB손해보험은 212.0%, 현대해상은 210.4%, KB손해보험은 190.7%로 집계됐다. 하나손해보험은 전분기 말 대비 41.9%p 상승한 194.1%를 기록했다. 반면 카카오페이손해보험(-23.4...",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=156495",
+      "source": "www.ziksir.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T11:10:00+09:00"
+    },
+    {
+      "id": "DB생명-8b7f98",
+      "title": "주가 하락에 보험사 가용자본 27조 증발…지급여력비율 두 분기 연속 하...",
+      "description": "경과조치 적용 후 기준 생명보험사 중에서는 NH농협생명(377.6%)과 라이나생명(357.3%)이 300%를 웃돌았다. DB생명은 285.9%, KB라이프생명은 223.3%, 삼성생명은 209.2%, 신한라이프는 206.9%를 기록했다. 삼성생명과...",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=156495",
+      "source": "www.ziksir.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T11:10:00+09:00"
+    },
+    {
+      "id": "DB캐피탈-def926",
+      "title": "[더벨][PF Radar] 와이드크릭, 신사동 엣지데이터센터 본PF 완료",
+      "description": "KB캐피탈과 하나캐피탈, iM캐피탈, 신한캐피탈, DB캐피탈, OK저축은행, 조은저축은행, 웰컴저축은행 등 8개 금융기관이 근저당권자로 이름을 올렸다. 이번 본PF 대주단에도 캐피탈사 등이 참여했다. 지난 10월 브릿지론을...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081014131600107715",
+      "source": "www.thebell.co.kr",
+      "subsidiary": "DB캐피탈",
+      "publishedAt": "2026-12-10T11:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-dff9f6",
+      "title": "곽봉석 DB證 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "description": "곽 대표는 정종표 DB손해보험 대표의 지목을 받아 이번 캠페인에 참여했다. 곽 대표는 “금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다”며 “DB증권도 금융회사의...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691435?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T10:59:00+09:00"
+    },
+    {
+      "id": "DB증권-dff9f6",
+      "title": "곽봉석 DB證 대표, ‘사람 살리는 금융’ 캠페인 동참",
+      "description": "곽봉석 DB증권 대표가 불법사금융 피해 예방과 금융 취약계층 보호를 위한 릴레이 캠페인에 참여했다. DB증권은 곽 대표가 서민금융진흥원이 주관하는 ‘사람 살리는 금융’ 캠페인에 동참했다고 10일 밝혔다. 이번...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691435?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T10:59:00+09:00"
+    },
+    {
+      "id": "DB하이텍-970c3d",
+      "title": "오늘의 메모[12월 11일]",
+      "description": "▲보통주추가상장=우성머티리얼스(011300)(국내CB) ▲주권변경상장=동아지질·BGF·BGF리테일·신도리코·NICE·DB하이텍·삼양홀딩스·선진(주식소각) ▲공모주청약=데스틴파워(주관사 한국) ▲신주배정기준일...",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691436?sid=101",
+      "source": "www.sedaily.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T10:59:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7ae914",
+      "title": "메리츠ㆍDB증권 대표, '사람 살리는 금융' 캠페인 참여",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다. 이번 캠페인에 참여한 곽 대표는 \"금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다\"고 말했다....",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371712",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T10:58:00+09:00"
+    },
+    {
+      "id": "DB증권-83b8c9",
+      "title": "증권사 2026년 12월 브랜드평판...미래에셋증권, 한국투자증권, 삼성증권...",
+      "description": "하나증권, DB증권, 교보증권, IBK투자증권, 신영증권, LS증권, 다올투자증권, 부국증권, 아이엠증권, 케이프투자증권 순이었다. 증권사 브랜드평판 1위를 기록한 미래에셋증권 브랜드는 참여지수 897,221...",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230503",
+      "source": "www.energy-news.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T10:58:00+09:00"
+    },
+    {
+      "id": "DB증권-7ae914",
+      "title": "메리츠ㆍDB증권 대표, '사람 살리는 금융' 캠페인 참여",
+      "description": "◆DB증권, '사람 살리는 금융' 캠페인 동참 곽봉석 DB증권 대표이사는 서민금융진흥원 주관 사람 살리는 금융 릴레이 캠페인에 참여했다고 10일 밝혔다. 곽 대표는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371712",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T10:58:00+09:00"
+    },
+    {
+      "id": "DB생명-0c107e",
+      "title": "보험사 지급여력비율 214.9%…주가 하락에 0.3%p↓",
+      "description": "보험사별로는 자본건전성에 희비가 엇갈렸다. 생보사 중에서는 동양생명의 킥스 비율이 171.7%로 전분기 말 대비 33.6%포인트 떨어졌다. 처브라이프(229.6%)와 DB생명(285.9%), NH농협생명(377.6%)도 각각 26.5%포인트, 18....",
+      "url": "https://www.ajunews.com/view/20261210105207429",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T10:56:00+09:00"
+    },
+    {
+      "id": "DB생명-e80729",
+      "title": "생보·손보 지급여력비율 희비 교차…푸본현대·KDB생명 경과조치 전 10...",
+      "description": "9%p)과 KDB생명(71.8%·-6.8%p)이 100%를 하회했으나 경과조치 적용 후에는 각각 210.2%와 180.6%를 유지했다. 손보사 230.7%로 0.2%p 내려…DB·현대·KB 오르고 삼성·메리츠 소폭 하락 손해보험사의 9월 말 경과조치 후...",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89142",
+      "source": "www.pointe.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T10:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-54d2fb",
+      "title": "메리츠·DB증권 등 '사람 살리는 금융' 릴레이 캠페인 참여",
+      "description": "곽 대표는 정종표 DB손해보험 대표이사의 지목을 받았다. 곽 대표는 \"금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다\"며 \"금융회사의 사회적 책임을 바탕으로...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005453454?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T10:51:00+09:00"
+    },
+    {
+      "id": "DB증권-54d2fb",
+      "title": "메리츠·DB증권 등 '사람 살리는 금융' 릴레이 캠페인 참여",
+      "description": "메리츠증권과 DB증권 등 국내 증권사 대표이사들이 서민금융진흥원의 '사람 살리는 금융' 릴레이 캠페인에 참여했다. 이를 통해 불법 사금융 피해를 예방하고, 금융 취약계층 보호에 앞장서겠다는 계획이다. 10일 관련...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005453454?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T10:51:00+09:00"
+    },
+    {
+      "id": "DB손해보험-936473",
+      "title": "DB증권 곽봉석 대표이사, '사람 살리는 금융' 캠페인 동참",
+      "description": "곽봉석 대표이사는 정종표 DB손해보험 대표이사의 지목을 받아 캠페인에 동참했다. 곽봉석 대표이사는 \"금융은 단순히 자금을 중개하는 역할을 넘어 고객의 소중한 자산과 일상을 지키는 역할을 해야 한다\"며 \"DB증권도...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114490",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T10:36:00+09:00"
+    },
+    {
+      "id": "DB증권-936473",
+      "title": "DB증권 곽봉석 대표이사, '사람 살리는 금융' 캠페인 동참",
+      "description": "DB증권은 곽봉석 대표이사가 서민금융진흥원 주관 '사람 살리는 금융' 릴레이 캠페인에 참여했다고 10일 밝혔다. 이번 캠페인은 불법사금융 피해 예방과 금융취약계층 보호를 위해 금융회사와 공공기관 등이 참여해...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114490",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T10:36:00+09:00"
+    },
+    {
+      "id": "DB하이텍-5abf3a",
+      "title": "SK하이닉스 주가 버팀목 사라지나…20조 자사주 매입 막바지 [칩칩폭폭...",
+      "description": "반면 DB하이텍(4.44%), 리노공업(1.72%), HPSP(1.17%) 등은 상승하면서 대형 반도체주와 소부장주 간 온도 차가 나타났다. ■ 글로벌 지수 SOX: 9,228.14 (+3.29%) 엔비디아: 132.82 (+2.28%) AMD: 437.85 (+4.51%) 마이크론: 739.08 (+11.11...",
+      "url": "https://n.news.naver.com/mnews/article/123/0002395854?sid=101",
+      "source": "www.joseilbo.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T10:34:00+09:00"
+    },
+    {
+      "id": "DB생명-980bf1",
+      "title": "보험사 3분기 킥스비율 214.9%···동양생명 등 낙폭 확대",
+      "description": "처브라이프는 229.6%로 26.5%포인트 떨어졌으며, DB생명은 285.9%로 18.9%포인트, NH농협생명은 377.6%로 18.8%포인트 각각 하락했다. 손보사 중에서는 카카오페이손해보험이 23.4%포인트 내린 192.5%로 낙폭이 컸다. 반면...",
+      "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122785",
+      "source": "www.koreastocknews.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T10:12:00+09:00"
+    },
+    {
+      "id": "DB증권-c86574",
+      "title": "[빅데이터투데이] 증권사 2026년 12월 브랜드평판 랭킹... 1위 미래에셋...",
+      "description": "하나증권, DB증권, 교보증권, IBK투자증권, 신영증권, LS증권, 다올투자증권, 부국증권, 아이엠증권, 케이프투자증권 순으로 집계됐다. 증권사 브랜드평판지수는 참여지수, 미디어지수, 소통지수, 커뮤니티지수...",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=405017",
+      "source": "www.fntoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T09:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c0c900",
+      "title": "보험사 지급여력비율 두 분기째 하락…자본건전성 부담",
+      "description": "반면 DB손해보험(212.0%), 현대해상(210.4%), KB손해보험(190.7%)은 각각 7.7%p, 1.4%p, 3.3%p 상승했다. 금감원은 금융시장 변동성에 대응해 보험사의 자본건전성 관리를 강화할 방침이다. 금감원 관계자는 \"국내외...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329416",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:52:00+09:00"
+    },
+    {
+      "id": "DB증권-c5c8ef",
+      "title": "미래에셋증권, 12월 증권사 브랜드평판 1위…한국투자증권·삼성증권 뒤...",
+      "description": "하나증권, DB증권, 교보증권, IBK투자증권, 신영증권, LS증권, 다올투자증권, 부국증권, 아이엠증권, 케이프투자증권 순으로 나타났다. 한편 최근 3개월간 순위 흐름을 보면 미래에셋증권이 10월부터 12월까지...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=143554",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T09:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e15b5c",
+      "title": "보험사 3분기 지급여력비율 214.9%…전분기比 0.3%p 하락",
+      "description": "주요 손보사는 삼성화재 280.8%, DB손해보험 212.0%, 현대해상 210.4%, 메리츠화재 225.2%, KB손해보험 190.7% 등을 기록했다. 금감원은 국내외 금융시장 변동성 확대에 대응해 보험회사가 충분한 지급여력을 선제적으로...",
+      "url": "https://www.viva100.com/article/20261210500292",
+      "source": "www.viva100.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:50:00+09:00"
+    },
+    {
+      "id": "DB증권-7590fe",
+      "title": "\"연준 금리 인상, 내년 3월 1회 추가 인상 후 동결 전망\"-DB",
+      "description": "DB증권은 10일 미국 중앙은행인 연방준비제도(Fed·연준)가 내년 3월 한 차례 더 금리를 올린 뒤 동결에 나설 것으로 전망했다. 이에 따라 2027년 연준 정책 경로 전망을 기존 ‘동결’에서 ‘3월 1회 추가 인상(4.25~4.50...",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423230?sid=101",
+      "source": "www.edaily.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T09:45:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2215c2",
+      "title": "보험사, 3분기 지급여력비율 214.9%…가용자본 27조 줄어",
+      "description": "DB손해보험은 212.0%로 7.7%포인트, 현대해상은 210.4%로 1.4%포인트 상승했다. 하나손해보험은 194.1%로 41.9%포인트 오른 반면 카카오페이손해보험은 192.5%로 23.4%포인트 떨어졌다. 금감원은 금융시장 변동성이...",
+      "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83086",
+      "source": "www.newsfc.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:44:00+09:00"
+    },
+    {
+      "id": "DB증권-7f6355",
+      "title": "미래에셋증권, 12월 증권사 브랜드평판 선두 유지",
+      "description": "이외에도 DB증권, 교보증권, IBK투자증권, 신영증권, LS증권, 다올투자증권, 부국증권, 아이엠증권, 케이프투자증권 순으로 분석 결과가 나타났다. 상위권 증권사들의 평판지수가 전반적으로 하락세를 보인...",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283368",
+      "source": "www.businesskorea.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-10T09:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ba87e8",
+      "title": "보험사 가용자본 27조 감소…지급여력비율 214.9%",
+      "description": "주요 손보사 중에서는 DB손해보험이 212.0%로 7.7%포인트 상승했다. 현대해상은 210.4%로 1.4%포인트, KB손해보험은 190.7%로 3.3%포인트 올랐다. 삼성화재는 280.8%로 1.9%포인트, 메리츠화재는 225.2%로 5.2%포인트...",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55746",
+      "source": "www.koreareport.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:42:00+09:00"
+    },
+    {
+      "id": "DB하이텍-503de8",
+      "title": "[이 시각 시황] 반도체·로봇주 강세에 코스피 5400선 회복, 연말 랠리 ...",
+      "description": "현재 DB하이텍도 4.5% 4.05% 오르면서 7만 9600원 선에 거래되고 있습니다. 오늘(10일) 또 12월 1일에서 10일 10일 치 수출입 데이터가 나오기 때문에 반도체 쪽 체크하셔야겠습니다. 이어서 투톱과 함께 오늘 반도체 기판도...",
+      "url": "https://n.news.naver.com/mnews/article/374/0000548588?sid=101",
+      "source": "biz.sbs.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T09:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-26e1bc",
+      "title": "주가 하락에 보험사 자본 27조원 감소...K-ICS 2분기 연속 하락",
+      "description": "반면 DB손해보험은 212.0%로 7.7%p 상승했고, 하나손해보험도 194.1%로 41.9%p 개선됐다. 보험사별 지급여력비율은 선택적 경과조치 적용 여부에 따라서도 차이가 난다. 9월 말 기준 생보 12개사와 손보·재보험 6개사 등...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=275333",
+      "source": "www.asiaa.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e45697",
+      "title": "보험사 지급여력비율 214.9%로 '뒷걸음'…2분기 연속 하락",
+      "description": "대형 손보사 중에서는 DB손해보험이 212.0%로 7.7%p 상승했다. 현대해상과 KB손해보험도 각각 1.4%p, 3.3%p 오른 210.4%, 190.7%로 집계됐다. 반면 삼성화재는 1.9%p 하락한 280.8%를 기록했으며 메리츠화재와...",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758576",
+      "source": "www.newsprime.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:18:00+09:00"
+    },
+    {
+      "id": "DB하이텍-81f69f",
+      "title": "'슈퍼 목요일' 뚫은 K-반도체…삼성전자 18만 9400원·SK하이닉스 128만 ...",
+      "description": "이 밖에 삼성전자우, SK스퀘어, 원익홀딩스, 이수페타시스, 제주반도체, 피델릭스, 가온칩스, 세미파이브, 동원파츠, 디아이, 티에프이, 피에스케이홀딩스, 아진엑스텍, DB하이텍, 예스티, 파두, 엘티씨, 심텍홀딩스...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512811",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-10T09:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9836d3",
+      "title": "9월 말 보험사 지급여력비율 214.9%…전분기보다 0.3%p↓",
+      "description": "손보사 중에서는 DB손해보험(212.0%·+7.7%p), 현대해상(210.4%·+1.4%p), KB손해보험(190.7%·+3.3%p) 등이 올랐다. 이에 반해 삼성화재(280.8%·-1.9%p)와 메리츠화재(225.2%·-5.2%p), 롯데손해보험(152.5%·-9.4%p)은 내렸다....",
+      "url": "https://www.jasm.co.kr/news/view/327892/?sc=Naver",
+      "source": "www.jasm.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:04:00+09:00"
+    },
+    {
+      "id": "DB생명-62953c",
+      "title": "보험사 지급여력비율 2분기 연속 하락…주가 약세에 가용자본 27.3조원 ...",
+      "description": "국내 보험사들의 지급여력비율(K-ICS·킥스)이 주가 하락 등의 영향으로 2분기 연속 내림세를 보였다.... 8%p), DB생명(285.9%, △18.9%p), 처브라이프(229.6%, △26.5%p) 등은 낮아졌다. 손보사에서는 DB손보(212.0%, +7.7%p)...",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026121008564525877cc35ccc5c_29",
+      "source": "www.globalepic.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T09:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a83dbd",
+      "title": "주가 하락에 보험사 건전성 주춤…생보사 22곳 중 18곳 하락",
+      "description": "대형사 중에서는 DB손해보험(212.0%)과 현대해상(210.4%)이 올랐고, 삼성화재(280.8%)와 메리츠화재(225.2%)는 소폭 내렸다. 금감원은 “금융시장 변동성이 커질 것에 대비해 보험사들이 충분한 자본 여력을 미리 쌓도록...",
+      "url": "https://n.news.naver.com/mnews/article/023/0004014540?sid=101",
+      "source": "www.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T09:02:00+09:00"
+    },
+    {
+      "id": "DB생명-a83dbd",
+      "title": "주가 하락에 보험사 건전성 주춤…생보사 22곳 중 18곳 하락",
+      "description": "특히 생명보험사는 22곳 중 18곳의 비율이 일제히 하락했다. 동양생명이 171.7%로 한 분기 만에 33.6%포인트나 떨어지며 가장 큰 낙폭을 보였고, 처브라이프(229.6%)와 DB생명(285.9%), NH농협생명(377.6%)도 18~26%포인트대...",
+      "url": "https://n.news.naver.com/mnews/article/023/0004014540?sid=101",
+      "source": "www.chosun.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-10T09:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0a2048",
+      "title": "보험사 3분기 지급여력비율 214.9%…전분기比 0.3%p↓",
+      "description": "손보사에서는 하나손해보험이 194.1%로 41.9%포인트 상승했으며 DB손해보험(212.0%)과 라이나손해보험(283.1%)도 각각 7.7%포인트, 7.2%포인트 올랐다. 카카오페이손해보험(192.5%)은 23.4%포인트 하락했다....",
+      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212842",
+      "source": "www.lcnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T08:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3e4182",
+      "title": "주가 하락에 보험사 자본건전성 악화…3분기 K-ICS 214.9%",
+      "description": "손보사 중에서는 하나손해보험이 194.1%로 41.9%p 상승했으며 DB손해보험과 KB손해보험도 각각 7.7%p, 3.3%p 상승했다. 카카오페이손해보험과 악사손해보험은 각각 23.4%p, 15.5%p 하락했다. 금감원 관계자는 \"국내외...",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305995",
+      "source": "www.financialpost.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-10T08:30:00+09:00"
+    },
     {
       "id": "DB증권-b98b67",
       "title": "미래에셋증권, 12월 증권사 브랜드평판 빅데이터 1위…한국투자·삼성증...",
@@ -66,15 +1083,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-10T06:38:00+09:00"
     },
     {
-      "id": "DB손해보험-4d9190",
-      "title": "증권주 바닥 찍었나… 주식 '줍줍' 나선 최대주주들",
-      "description": "DB손해보험도 10월 1일부터 11월 2일까지 DB증권 주식 41만7000주(약 40억원)를 매입했다. 대만 유안타그룹 계열사인 유안타아시아는 10월 말부터 거의 매일 유안타증권 주식을 1만주 안팎씩 사들여 23만5500주(약 9억원)를...",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002979",
-      "source": "it.chosun.com",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-10T06:30:00+09:00"
-    },
-    {
       "id": "DB증권-4d9190",
       "title": "증권주 바닥 찍었나… 주식 '줍줍' 나선 최대주주들",
       "description": "DB손해보험도 10월 1일부터 11월 2일까지 DB증권 주식 41만7000주(약 40억원)를 매입했다. 대만 유안타그룹 계열사인 유안타아시아는 10월 말부터 거의 매일 유안타증권 주식을 1만주 안팎씩 사들여 23만5500주(약 9억원)를...",
@@ -118,15 +1126,6 @@ const NEWS_DATA = {
       "source": "www.edaily.co.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-12-10T06:02:00+09:00"
-    },
-    {
-      "id": "DB손해보험-17ddd9",
-      "title": "보험사 3분기 지급여력비율 214.9%…주가 하락에 소폭 악화",
-      "description": "DB손해보험(212.0%)과 현대해상(210.4%), KB손해보험(190.7%)은 각각 7.7%p, 1.4%p, 3.3%p 상승했다. 롯데손해보험은 152.5%로 전분기보다 9.4%p 떨어졌다. 경과조치를 적용하기 전 전체 보험사의 킥스 비율은 202.2%로...",
-      "url": "https://n.news.naver.com/mnews/article/119/0003164644?sid=101",
-      "source": "www.dailian.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-10T06:01:00+09:00"
     },
     {
       "id": "DB생명-17ddd9",
@@ -363,15 +1362,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-09T16:02:00+09:00"
     },
     {
-      "id": "DB손해보험-622b59",
-      "title": "DB손보, DB증권 주식 1만8천주 추가 매수…지분 38.68%로 늘어",
-      "description": "DB손보 직접 지분율 29.91%…9월21일 공시 대비 58만929주 증가 장내매수로 최대주주 측 보유 비중 확대…추가 취득은 미정 ▲ DB증권 [토요경제] DB증권의 최대주주인 DB손해보험이 장내매수를 통해 지분을...",
-      "url": "https://sateconomy.co.kr/news/view/1065593160533639",
-      "source": "sateconomy.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-09T15:56:00+09:00"
-    },
-    {
       "id": "DB증권-622b59",
       "title": "DB손보, DB증권 주식 1만8천주 추가 매수…지분 38.68%로 늘어",
       "description": "DB손보 직접 지분율 29.91%…9월21일 공시 대비 58만929주 증가 장내매수로 최대주주 측 보유 비중 확대…추가 취득은 미정 ▲ DB증권 [토요경제] DB증권의 최대주주인 DB손해보험이 장내매수를 통해 지분을...",
@@ -453,12 +1443,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-09T14:40:00+09:00"
     },
     {
-      "id": "DB손해보험-d65e11",
+      "id": "DB증권-d65e11",
       "title": "DB증권 지분 30% 코앞…DB손보, 배당·지배력 두 토끼 노려",
       "description": "최대주주인 DB손해보험이 DB증권 지분 30%의 문턱까지 다가섰다. DB손해보험은 2026년 12월 7일 1만주, 8일 8000주를 장내에서 사들여 총 1만8000주(0.04%)를 추가 취득했다. 9일 전자공시스템에 따르면 DB손해보험의 단독...",
       "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371623",
       "source": "www.ftoday.co.kr",
-      "subsidiary": "DB손해보험",
+      "subsidiary": "DB증권",
       "publishedAt": "2026-12-09T14:36:00+09:00"
     },
     {
@@ -467,15 +1457,6 @@ const NEWS_DATA = {
       "description": "DB증권은 4일 발간한 '트렌드에 맞는 체질 개선' 보고서에서 AI가 상품 탐색부터 결제까지 수행하는 에이전틱 커머스(Agentic Commerce)와 스테이블코인을 글로벌 결제 시장의 주요 트렌드로 꼽으며, 쿠콘(대표 김종현)...",
       "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000832",
       "source": "www.intn.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-09T14:36:00+09:00"
-    },
-    {
-      "id": "DB증권-d65e11",
-      "title": "DB증권 지분 30% 코앞…DB손보, 배당·지배력 두 토끼 노려",
-      "description": "최대주주인 DB손해보험이 DB증권 지분 30%의 문턱까지 다가섰다. DB손해보험은 2026년 12월 7일 1만주, 8일 8000주를 장내에서 사들여 총 1만8000주(0.04%)를 추가 취득했다. 9일 전자공시스템에 따르면 DB손해보험의 단독...",
-      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371623",
-      "source": "www.ftoday.co.kr",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-09T14:36:00+09:00"
     },
