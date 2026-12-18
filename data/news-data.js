@@ -1,7 +1,1267 @@
-// 자동 생성 파일 — 2026-12-18
+// 자동 생성 파일 — 2026-12-19
 const NEWS_DATA = {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "articles": [
+    {
+      "id": "DB하이텍-93bcc7",
+      "title": "통 크게 6억달러 쐈다...마이크론 속내는 [B급기자의 B급리포트]",
+      "description": "반면 DB하이텍에는 경쟁 부담이 생겼다. DB하이텍은 올해 4분기 SiC·GaN 파운드리 양산을 목표로 하고 있다. 마이크론과 울프스피드가 미국 내 GaN 개발에 손을 잡으면서 미국의 자체 생산 움직임이 위협 요인이 될 수...",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276775?sid=101",
+      "source": "www.wowtv.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-19T08:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9d3c88",
+      "title": "도박장서 만난 50~70대가 어쩌다…진화하는 조직형 자동차보험사기",
+      "description": "DB손해보험은 머신러닝을 활용해 혐의자 간 공모관계는 물론 이들과 의료기관, 자동차 정비업체 등 보험 관련 거래처 간 공모관계까지 분석하고 있다. 데이터 분석을 통해 포착한 보험사기 의심 사례를 전국 단위...",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427884?sid=101",
+      "source": "www.edaily.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-19T07:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7ee487",
+      "title": "[2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화",
+      "description": "삼성화재·DB손해보험·현대해상·KB손해보험·메리츠화재 등 5개 대형 손보사의 올해 1~10월 자동차보험 누적 손해율은 평균 83.9%로, 전년 동기(85.5%)보다 1.6%p 하락했다. 강수량 감소에 따른 자연재해 피해 축소와...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982",
+      "source": "www.hansbiz.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-19T06:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0c7fb9",
+      "title": "64조원 해약준비금 절반 줄어드나…보험사 배당 재개 기대",
+      "description": "미뤄둔 법인세가 변수...첫해 환입이 관건 DB증권은 대형 손해보험사 5곳(삼성화재·DB손해보험·현대해상·KB손해보험·메리츠화재)이 해약준비금의 80%를 풀면 내야 할 법인세만 약 4조원에 달할 것으로 추산했다. 세...",
+      "url": "https://www.kukinews.com/article/view/kuk202612180128?mtm_campaign=naver",
+      "source": "www.kukinews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-19T06:02:00+09:00"
+    },
+    {
+      "id": "DB증권-0c7fb9",
+      "title": "64조원 해약준비금 절반 줄어드나…보험사 배당 재개 기대",
+      "description": "미뤄둔 법인세가 변수...첫해 환입이 관건 DB증권은 대형 손해보험사 5곳(삼성화재·DB손해보험·현대해상·KB손해보험·메리츠화재)이 해약준비금의 80%를 풀면 내야 할 법인세만 약 4조원에 달할 것으로 추산했다. 세...",
+      "url": "https://www.kukinews.com/article/view/kuk202612180128?mtm_campaign=naver",
+      "source": "www.kukinews.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-19T06:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7beb65",
+      "title": "같은 귀국편인데 보험금은 제각각⋯해외여행보험 가입 전 확인할 것은?",
+      "description": "본지가 삼성화재·현대해상·DB손해보험·카카오페이손보 등 손보사 4곳의 다이렉트 해외여행보험 약관을 분석한 결과 항공기 지연에 따른 보상 방식과 지연 시간 산정 기준 등에 차이가 있는 것으로 파악됐다....",
+      "url": "https://www.etoday.co.kr/news/view/2662796",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-19T06:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3a177d",
+      "title": "외국인, 반도체 투톱 5.3조 팔았다…개인·기관은 삼성전자 매수",
+      "description": "이어 삼성화재(1168억원), 한진칼(965억원), GS(703억원), DB손해보험(583억원), SK스퀘어(544억원), 제일기획(520억원), 셀트리온(498억원), 한화에어로스페이스(464억원) 순이었다. 반도체 대형주에서 매도세를 이어가는...",
+      "url": "https://www.news2day.co.kr/article/20261218500219",
+      "source": "www.news2day.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-19T04:10:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9a22a2",
+      "title": "간병부터 반려동물 내시경까지…손보사, 보장 사각지대 줄인다",
+      "description": "19일 보험업계에 따르면 DB손해보험은 지난 14일 장기간 간병에 따른 환자와 가족의 경제적 부담을 줄이기 위해 '365 간병인일당' 신규 담보를 출시했다. 신규 담보는 간병인 이용 일수에 따라 하루 최대 20만원을 최장...",
+      "url": "https://www.theguru.co.kr/news/article.html?no=111136",
+      "source": "www.theguru.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-19T00:02:00+09:00"
+    },
+    {
+      "id": "DB증권-aa658a",
+      "title": "[특징주] 다비오, 상장 첫날 170%대 급등… AI 공간정보 성장성 주목",
+      "description": "서재호 DB증권 연구원은 \"글로벌 지리공간정보 시장이 데이터 취득 수단 확대와 AI 자동분석 수요 증가에 힘입어 성장하고 있다\"고 평가했다. 다비오 역시 단순 기술 공급에서 벗어나 데이터 분석과 운영, 플랫폼을...",
+      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364665",
+      "source": "www.biztribune.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T23:00:00+09:00"
+    },
+    {
+      "id": "DB증권-32db61",
+      "title": "[12월19일자] 비즈니스포스트 아침의 주요기사",
+      "description": "시험대 ● DB증권 지분 30% 넘긴 DB손보, 김남호 주가 부진 와중 금융계열 지배력 강화 ● 환경단체 한국동서발전 제주 LNG 발전소 인허가 철회 요구, 타당성 재조사 누락 지적 ● [현장] 못 지킨 결심은 반품하고 새해...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454894",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T20:42:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4ba203",
+      "title": "R)[구석구석]반도체 클러스터 유치전.. 빙상 스타 총출동",
+      "description": "충청북도와 청주, 음성, 괴산 등 지자체 4곳은 SK하이닉스와 DB하이텍 등 5개 기업과 업무협약을 맺고 공동 건의문을 채택했습니다. 전남광주 등과 경쟁하는 충북은 다음 달 27일까지 사업계획을 마련해 정부에 지정을...",
+      "url": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261218&SEQUENCE=0122",
+      "source": "news.mbccb.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T20:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ccf695",
+      "title": "[주간 거래소 기관] 삼성전자 삼성전기 현대모비스 LG에너지솔루션 SK에...",
+      "description": "금융주에서는 하나금융지주와 삼성화재, DB손해보험, 우리금융지주, 기업은행, JB금융지주, KB금융이 순매도 상위권에 포함됐다. 앞서 외국인이 삼성화재와 DB손해보험, 하나금융지주, JB금융지주 등을 매수한 것과는...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515926",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T20:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8514ad",
+      "title": "[주간 거래소 외국인] 삼성전자서 빠진 외국인 자금 어디로…GS·삼성화...",
+      "description": "삼성전기와 삼성화재, 한미반도체, DB손해보험도 순매수 상위권에 올랐다. 반면 삼성전자와 SK하이닉스는 외국인 순매도 규모가 가장 컸다. 삼성전자 우선주도 매도 대상에 포함되면서 반도체 대형주에 대한 외국인의...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515925",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T20:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-624741",
+      "title": "충북도·시군·반도체 5개사와 ‘충북 반도체 클러스터 지정’ 맞손",
+      "description": "충북도가 18일 오전 10시 도청 여는마당에서 청주시, 괴산군, 음성군 등 시·군과 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 주요 반도체 기업들과 ‘충북...",
+      "url": "http://www.breaknews.com/1261792",
+      "source": "www.breaknews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T20:14:00+09:00"
+    },
+    {
+      "id": "DB하이텍-944442",
+      "title": "음성군, 상우산단 '충북 반도체 클러스터' 지정 공동 건의",
+      "description": "이날 자리에는 신용한 충북도지사, 이장섭 청주시장, 송인헌 괴산군수와 SK하이닉스, DB하이텍, 네패스, 심텍, SK키파운드리 등 선도기업 5개사 대표가 함께했다. 참석자들은 클러스터 지정을 위한 공동건의문과...",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506296",
+      "source": "www.enewstoday.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T19:45:00+09:00"
+    },
+    {
+      "id": "DB하이텍-6a9a87",
+      "title": "충북도, 지자체-반도체 기업, 클러스터 지정 협약…공동 건의문 채택",
+      "description": "이상석 기자 = 충북도는 18일 도청 여는마당에서 청주시, 괴산군, 음성군과 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 기업과 '충북 반도체 클러스터 지정'을 추진하는 업무협약을 맺었다고 밝혔다. 이들 기관...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785856",
+      "source": "www.gukjenews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T18:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-dedc40",
+      "title": "배당 ETF에 새롭게 담긴 증권·반도체株…주주환원 확대 주목",
+      "description": "국내 은행주를 중심으로 금융주 10개 종목에 투자하는 ‘은행고배당플러스TOP10 ETF’는 DB손해보험과 NH투자증권을 새롭게 담았다. 삼성화재와 한국금융지주는 편출됐다. 특히 NH투자증권은 두 ETF에 동시에 이름을...",
+      "url": "https://www.news2day.co.kr/article/20261218500279",
+      "source": "www.news2day.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:56:00+09:00"
+    },
+    {
+      "id": "DB손해보험-873bca",
+      "title": "배당 확대 가로막는 자본의 벽…보험사 주주환원 이중 부담",
+      "description": "삼성생명·삼성화재·DB손해보험의 이익잉여금 대비 해약환급금준비금 비중은 각각 6%, 29%, 41%로 집계됐다. 이들 3개사는 회계연도 결산배당을 실시했다. 삼성생명은 중기 주주환원율 50% 달성을, 삼성화재는 2028년까지...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220824",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:54:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0a2beb",
+      "title": "[증권 이모저모] 미래에셋운용, 국내 월배당 ETF 2종 12월 정기변경 시행",
+      "description": "국내 대표 은행주를 중심으로 배당 매력도가 높은 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10은 DB손해보험과 NH투자증권을 편입하고 삼성화재와 한국금융지주를 편출했다. ◇ 토스증권...",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294642",
+      "source": "www.goodkyung.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a0b32b",
+      "title": "미래에셋, 월배당 ETF 2종 재편…NH투자증권 동시 편입",
+      "description": "은행주를 중심으로 고배당 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10은 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 제외했다. 두 ETF의 월 주당 분배금도 올해 들어...",
+      "url": "https://www.newsinside.kr/news/articleView.html?idxno=5074514",
+      "source": "www.newsinside.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:52:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8a2ef9",
+      "title": "충북도, SK하이닉스 등과 반도체 클러스터 지정 맞손",
+      "description": "충북도는 18일 도청에서 청주시, 괴산군, 음성군 등 4개 지방자치단체와 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 기업과 함께 ‘충북 반도체 클러스터 지정’을 위한 업무협약을 맺고 공동 건의문을...",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085424?sid=102",
+      "source": "www.inews24.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T17:35:00+09:00"
+    },
+    {
+      "id": "DB하이텍-1c2842",
+      "title": "충북 국가 반도체 클러스터 지정 총력전 선포",
+      "description": "이번 협약에는 도와 청주시, 괴산군, 음성군, SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네페스가 함께 했다. 이에 따라 참여 기관들은 반도체 클러스터 지정을 위해 공동 대응하고, 반도체 산업 혁신 생태계 조성에도...",
+      "url": "https://n.news.naver.com/mnews/article/079/0004221918?sid=102",
+      "source": "www.nocutnews.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T17:33:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6b3a26",
+      "title": "김기환 화재보험협회 이사장 '포용 금융 가치' 확산 릴레이 캠페인 동참",
+      "description": "협회는 '국민의 내일을 지키는 사람들'이라는 슬로건 아래 삼성화재, DB손해보험 등 국내 11개 손해보험회사와 공동으로 안전문화캠페인을 추진하며 화재 취약계층 보호 및 사회안전망 강화에 앞장서고 있다. 특히...",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307244",
+      "source": "www.todayenergy.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9bfc9c",
+      "title": "[주간 증권가] 코스피 한 주간 1.7% 오른 5150선...코스닥은 5.5% 급등",
+      "description": "종목별로는(14~17일 4거래일 기준, 순매수 수량에 종가를 곱해 추산) 외국인이 삼성전기(약 745억원), 삼성화재(약 699억원), GS(약 675억원), DB손해보험(약 434억원), 제일기획(약 425억원)을 많이 사들였다. 반면...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202612181710307472d0a8833aad_23",
+      "source": "www.thebigdata.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:26:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6830ed",
+      "title": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
+      "description": "2~10위는 삼성전기, 삼성화재, 심텍, 한미반도체, DB손해보험, 제일기획, 하나금융지주, 주성엔지니어링, 셀트리온이었다. 외국인의 순매도 상위 10개 종목은 삼성전자, SK하이닉스, 삼성전자우, 신한지주...",
+      "url": "https://n.news.naver.com/mnews/article/037/0000039359?sid=101",
+      "source": "weekly.donga.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:26:00+09:00"
+    },
+    {
+      "id": "DB하이텍-b1304d",
+      "title": "충북도 '반도체 클러스터' 지정 추진, SK하이닉스 등과 맞손",
+      "description": "충북도는 이날 청주시, 괴산군, 음성군, SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스와 반도체 클러스터 지정을 위한 업무협약을 체결했다. 이번 협약에는 충북도를 포함해 지자체 3곳과 반도체 기업 5곳 등 총 9개...",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889790",
+      "source": "www.gokorea.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T17:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8818f6",
+      "title": "[업앤다운]보험주 혼조세…인카금융서비스 2.09%↑",
+      "description": "에이플러스에셋과 DB손해보험은 전 거래일 1만4020원과 16만6200원에서 각각 60원(0.43%), 700원(0.42%) 상승한 1만4080원, 16만6900원을 기록했다. 한화손해보험·삼성화재·DB손해보험·롯데손해보험 등 4개 종목은...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=841457",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d88093",
+      "title": "미래에셋운용, 국내 월배당 ETF 2종 편입 종목 바꿔",
+      "description": "DB손해보험·NH투자증권을 편입하는 대신 삼성화재·한국금융지주를 뺐다. 한국거래소 자료를 보면 첫 번째 상품의 월 주당 분배금은 올해 1월 51원에서 3월 58원, 9월 66원으로 늘었다. 두 번째 상품도 1월 73원, 6월...",
+      "url": "http://www.bizwnews.com/news/articleView.html?idxno=155715",
+      "source": "www.bizwnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b548b3",
+      "title": "‘무배당’서 ‘고배당’으로…손보주 재평가 기대감 솔솔",
+      "description": "같은 기간 삼성화재(4.01%), 흥국화재(3.57%), DB손해보험(2.71%), 롯데손해보험(0.95%) 등의 상승률을 크게 웃돌았다. 일주일 새 현대해상과 한화손해보험의 시가총액은 각각 5925억원, 969억원 불어났다. 손보주를 끌어올린...",
+      "url": "https://www.etoday.co.kr/news/view/2662854",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ea5091",
+      "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부...",
+      "description": "양호 등급은 DB생명, DB손해보험, 삼성카드, 현대캐피탈로, 모두 보험·여전업권에서 나왔다. 이 가운데 카카오페이증권, 토스증권, NH저축은행 3곳은 평가 결과 자체가 미흡이었다. 나머지 6곳은 평가 결과 '보통...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276674",
+      "source": "www.asiaa.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T17:00:00+09:00"
+    },
+    {
+      "id": "DB생명-ea5091",
+      "title": "[A 주간 서머리] 경제·산업계 \"우리은행 개인정보 유출...삼성전자 DX부...",
+      "description": "양호 등급은 DB생명, DB손해보험, 삼성카드, 현대캐피탈로, 모두 보험·여전업권에서 나왔다. 이 가운데 카카오페이증권, 토스증권, NH저축은행 3곳은 평가 결과 자체가 미흡이었다. 나머지 6곳은 평가 결과 '보통...",
+      "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=276674",
+      "source": "www.asiaa.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-18T17:00:00+09:00"
+    },
+    {
+      "id": "DB증권-d5b45a",
+      "title": "[증권가] KB證, 스마트앱어워드 아이어워즈 특별대상 수상 등",
+      "description": "DB증권 목동금융센터, 투자 세미나 개최 DB증권 목동금융센터는 오는 19일 오후 4시에 오목교역 DB증권 목동금융센터 대회의실에서 김동욱 전문가를 초청해 투자 세미나를 개최한다고 밝혔다. 이번 세미나는 '피지컬...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114762",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T16:56:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2418c4",
+      "title": "미래에셋자산운용, TIGER ETF 분배금 하루 앞당긴다…월배당 2종에 NH투자...",
+      "description": "금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10은 DB손해보험을 추가하고 삼성화재와 한국금융지주를 제외했다. 한국거래소에 따르면 TIGER 코리아배당다우존스의 주당 월 분배금은 올해 1월 51원에서...",
+      "url": "https://sateconomy.co.kr/news/view/1065597573916269",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T16:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-cebabc",
+      "title": "해약환급금준비금 완화의 역설…이연법인세 우려에 손보사 셈법은",
+      "description": "대형 손보사 5곳(삼성화재·DB손해보험·현대해상·메리츠화재·KB손해보험 등)의 지난해 말 해약환급금준비금 관련 이연법인세부채는 약 4조9982억원으로 집계됐다. 2024년 말(약 3조5800억원)과 비교해 39.6% 증가한 규모다....",
+      "url": "https://www.topdaily.kr/articles/113541",
+      "source": "www.topdaily.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T16:50:00+09:00"
+    },
+    {
+      "id": "DB증권-cebabc",
+      "title": "해약환급금준비금 완화의 역설…이연법인세 우려에 손보사 셈법은",
+      "description": "이병건 DB증권 연구원은 지난 15일 보고서를 통해 “개편안 적용 시 손보사의 해약환급금준비금이 기존보다 70~80% 감소할 것”이라며 “이에 따른 대형 손보 5곳의 법인세 납부액은 약 4조원으로 회사당 7000억~9000억원...",
+      "url": "https://www.topdaily.kr/articles/113541",
+      "source": "www.topdaily.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T16:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c42943",
+      "title": "[오늘의 증권] KB증권·NH선물·미래에셋자산운용·한화자산운용",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 국내 은행주를 중심으로 배당 매력도가 높은 금융주 10개 종목에 투자하며, 이번 정기변경에서 DB손해보험과 NH투자증권을 새롭게 편입하고 삼성화재와 한국금융지주를...",
+      "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47297",
+      "source": "www.financialreview.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T16:48:00+09:00"
+    },
+    {
+      "id": "DB생명-638fe2",
+      "title": "내년 시행 기본자본 킥스비율 규제에 NH농협생명 가장 '취약'",
+      "description": "국내 생명보험업계 전반적으로 양호한 수준이나 경과조치 전∙후 킥스비율 차이가 크거나 신종자본증권 등... 교보생명, DB생명, ABL생명 등이다. 농협생명의 경우 경과조치 전 킥스비율은 49%인 반면 경과조치 후는 93%로...",
+      "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83289",
+      "source": "www.newsfc.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-18T16:38:00+09:00"
+    },
+    {
+      "id": "DB증권-fe759b",
+      "title": "보험사 배당 족쇄 푼다…주주 몫 늘리고 계약자 보호는 줄이나",
+      "description": "DB증권 이병건 리서치센터장은 하한을 두면 보험계약마진(CSM) 상각 이익이 그대로 배당가능이익으로 쌓이고, 신계약을 많이 팔수록 배당가능이익이 늘어나는 모순이 생길 수 있다고 지적했다. 보험사 입장에서는 영업...",
+      "url": "https://www.todayeconomic.com/news/article.html?no=33348",
+      "source": "www.todayeconomic.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T16:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4dbd7f",
+      "title": "신용한 지사, 반도체 클러스터 유치 본격화...\"충북은 대한민국 최고 수...",
+      "description": "com (왼쪽부터) 네패스 이창우 대표이사, 심텍 김영구 대표이사, SK키파운드리 장승호 부사장, SK하이닉스 윤재관 부사장, 신용한 충북지사, 이장섭 청주시장, 송인헌 괴산군수, DB하이텍 이상기 부사장, 조병옥 음성군수가...",
+      "url": "https://www.ajunews.com/view/20261218160139326",
+      "source": "www.ajunews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T16:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-6642db",
+      "title": "\"전주기에 물류망까지\"...충북, 반도체 클러스터 '승부수'",
+      "description": "[장소CG / 충북도청 여는마당(18일 오전)] 이에 발맞춰 충북도와 청주·음성·괴산 등 4개 지자체, 그리고 SK하이닉스와 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 선도기업이 한자리에 모였습니다. 업무협약을 맺은 이들은...",
+      "url": "https://ccn.hcn.co.kr/user/news/BD_newsView.do?news_category=01&story_id=NS2026121800041&story_seq=0&soCode=114&socttSn=NS2026121800041&socttSeq=0",
+      "source": "ccn.hcn.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T16:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1466c6",
+      "title": "미래에셋 TIGER 국내 월배당 ETF 2종 정기변경..분배금 연초 대비 최대 ...",
+      "description": "이번 정기변경에서는 DB손해보험과 NH투자증권을 새로 편입하고 삼성화재와 한국금융지주를 편출했다. 정의현 미래에셋자산운용 ETF운용본부 본부장은 \"국내...",
+      "url": "http://www.breaknews.com/1261697",
+      "source": "www.breaknews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T16:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-75d1b8",
+      "title": "충북도, '반도체 클러스터 지정' 위해 지자체·기업과 맞손",
+      "description": "충북도는 18일 청주시, 괴산군, 음성군, SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스와 '충북 반도체 클러스터 지정'을 위한 업무협약을 체결했다. 이들은 지역 반도체산업 혁신 생태계 조성과 국가 반도체산업 육성...",
+      "url": "https://n.news.naver.com/mnews/article/001/0016508077?sid=105",
+      "source": "www.yna.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T16:11:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5df0e2",
+      "title": "미래에셋운용, 국내 월배당 ETF 2종 종목 교체…배당 성장성 강화",
+      "description": "은행주를 비롯한 고배당 금융주 10개 종목으로 구성된 TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 신규 편입했다. 기존 구성 종목인 삼성화재와 한국금융지주는 편출했다. 정의현...",
+      "url": "https://n.news.naver.com/mnews/article/014/0005621503?sid=101",
+      "source": "www.fnnews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T16:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-49ee70",
+      "title": "[증권UP+] 금투업계, 시장 전망부터 사회공헌·배당상품까지 사업 다각...",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 추가하고 삼성화재와 한국금융지주를 편출했다. 두 ETF의 상장 이후 수정기준가 기준 수익률은 지난 17일 기준 각각 48.3%, 143.7%를 기록했다. 정의현...",
+      "url": "https://www.smartbizn.com/news/articleView.html?idxno=162945",
+      "source": "www.smartbizn.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T15:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-dba179",
+      "title": "외국인, 변동성 피해 보험·금융株로… 개인은 여전히 대형주 베팅",
+      "description": "같은 기간 셀트리온을 2079억원 순매수해 가장 많이 사들였으며, 삼성화재(1471억원·3위), DB손해보험(906억원·5위) 등 보험주와 KB금융(818억원·8위), 하나금융지주(497억원·14위), 메리츠금융지주(482억원·16위) 등...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212632?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T15:47:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b077ae",
+      "title": "[더밸류 브리핑] 오늘의 운용사 소식...미래에셋자산운용·신한자산운용...",
+      "description": "이번 12월 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오 재편을 통해 변화하는 기업별 배당 매력도를 포트폴리오에 반영하는 것이...",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204540",
+      "source": "www.thevaluenews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T15:44:00+09:00"
+    },
+    {
+      "id": "DB증권-bfd107",
+      "title": "[더밸류 브리핑] 오늘의 증권사 소식...DB증권·토스증권",
+      "description": "DB증권이 오는 19일 목동금융센터에서 김동욱 전문가를 초청해 투자 세미나를 개최한다. 또 토스증권이 장애인 일자리 창출과 경제적 자립을 지원하기 위해 밀알복지재단 굿윌스토어에 후원금 2000만원을 전달했다....",
+      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204544",
+      "source": "www.thevaluenews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T15:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9d9c87",
+      "title": "현대해상·한화손보 배당 재개 청신호…보험주 다시 뜨나",
+      "description": "보험주 전반으로 시선을 넓히면 삼성화재와 DB손해보험 등 이미 배당을 이어온 대형 손해보험사도 관련 흐름에서 주목받을 수 있다. 이들 기업은 배당 재개 자체보다는 보험업종 전반의 주주환원 기대가 높아지고, 배당...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515801",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T15:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-4002f8",
+      "title": "미래에셋, 국내 월배당 ETF 2종 리밸런싱…월 분배금 최대 42.5%↑",
+      "description": "국내 주요 은행주와 고배당 금융주 10개에 집중하는 'TIGER 은행고배당플러스TOP10'은 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재, 한국금융지주를 편출했다. 두 상품 모두 올해 들어 분배금이 가파르게...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014392910?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T15:36:00+09:00"
+    },
+    {
+      "id": "DB자산운용-7dc3bd",
+      "title": "DB손보 DB증권 지분율 30% 넘었다, DB그룹 명예회장 김남호 금융계열사 ...",
+      "description": "DB증권은 올해 6월 말 기준 DB자산운용 지분 100%와 DB저축은행 지분 49.98%를 보유하고 있다. 김 명예회장으로서는 개인 자금을 추가로 투입하지 않고도 DB손보의 회사 자금을 통해 증권과 자산운용, 저축은행 등...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454841",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-18T15:24:00+09:00"
+    },
+    {
+      "id": "DB저축은행-7dc3bd",
+      "title": "DB손보 DB증권 지분율 30% 넘었다, DB그룹 명예회장 김남호 금융계열사 ...",
+      "description": "DB증권은 올해 6월 말 기준 DB자산운용 지분 100%와 DB저축은행 지분 49.98%를 보유하고 있다. 김 명예회장으로서는 개인 자금을 추가로 투입하지 않고도 DB손보의 회사 자금을 통해 증권과 자산운용, 저축은행 등...",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454841",
+      "source": "www.businesspost.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-18T15:24:00+09:00"
+    },
+    {
+      "id": "DB저축은행-c59e04",
+      "title": "해킹에 뚫린 상상인플러스저축은행…통장 비밀번호까지 유출 우려",
+      "description": "올해 9월말 이후 예가람저축은행과 웰컴저축은행, DB저축은행, OK저축은행에서 정보 유출 사고가 발생했다. 또 지난달에는 하나저축은행과 한국투자저축은행에서도 해킹에 따른 개인정보 유출 사실이 드러났다. 이 가운데...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096837",
+      "source": "www.shinailbo.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-18T15:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c4031c",
+      "title": "금융권, 수상 성과 속... 고객 서비스 확대",
+      "description": "뒤의 ETF는 DB손해보험과 NH투자증권을 넣고 삼성화재와 한국금융지주를 뺐다. 한국거래소 자료 기준 월 주당 분배금은 연초 대비 각각 29.4%, 42.5% 늘었다. 신한은행은 18일부터 내년 1월 31일까지 '쏠편한 환전' 이용...",
+      "url": "https://www.pressman.kr/news/articleView.html?idxno=105035",
+      "source": "www.pressman.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T15:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-31efb6",
+      "title": "미래에셋자산운용, TIGER 월배당 ETF 2종 정기변경…배당주 재편",
+      "description": "이번 정기변경을 통해 DB손해보험과 NH투자증권을 신규 편입했으며, 삼성화재와 한국금융지주는 편출했다. 미래에셋자산운용은 정기적인 투자 종목 조정을 통해 기업별 배당 여건의 변화를 반영하고, 배당...",
+      "url": "https://www.intn.co.kr/news/articleView.html?idxno=3001105",
+      "source": "www.intn.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T14:54:00+09:00"
+    },
+    {
+      "id": "DB저축은행-3a9588",
+      "title": "상상인플러스저축은행, 해킹 사고 발생…저축銀. 내부통제 사각지대",
+      "description": "금융위원회가 지난 10월 14일 발표한 금융권 침해사고 점검 결과에 따르면 당시 침해사고가 확인된 금융회사 16곳 가운데 저축은행은 예가람저축은행과 웰컴저축은행, DB저축은행, OK저축은행 등 4곳이었다. 당시 금융권...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591864341517",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-18T14:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ae6703",
+      "title": "배당 족쇄 풀리는 보험株…현대해상·한화손보 3년 만에 주주환원 기대",
+      "description": "같은 기간 롯데손해보험이 40.0% 상승한 가운데 현대해상(11.9%), DB손해보험(10.9%), 한화손해보험(5.8%)도 강세를 나타냈다. 반면 서울보증보험(-21.1%), 삼성화재(-19.7%), 흥국화재(-12.1%)는 두 자릿수 하락률을 기록했다....",
+      "url": "https://www.newspim.com/news/view/20261217001043",
+      "source": "www.newspim.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T14:41:00+09:00"
+    },
+    {
+      "id": "DB손해보험-84413b",
+      "title": "미래에셋자산운용 'TIGER 월배당 ETF' 2종, 고배당·배당성장주로 재편",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 새로 담고 삼성화재와 한국금융지주를 뺐다. 국내 주요 은행주를 중심으로 배당 매력이 높은 금융주 10종목에 투자한다. 정기변경 때마다 종목별...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144761",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T14:40:00+09:00"
+    },
+    {
+      "id": "DB하이텍-4d3eb5",
+      "title": "음성군, 충북 반도체 클러스터 지정 공동 건의",
+      "description": "이날 협약식에는 신용한 충북도지사, 이장섭 청주시장, 송인헌 괴산군수와 SK하이닉스, DB하이텍, 네패스, 심텍, SK키파운드리 등 반도체 선도기업 5개사 대표가 함께했다. 참석한 지자체 및 기관은 클러스터 지정을 위한...",
+      "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365576",
+      "source": "www.ccreview.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T14:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-046bd6",
+      "title": "김기환 화재보험협회 이사장, '사람 살리는 금융' 캠페인 동참",
+      "description": "화재보험협회는 '국민의 내일을 지키는 사람들'이라는 슬로건 아래 삼성화재, DB손해보험 등 국내 11개 손해보험회사와 공동으로 안전문화캠페인을 추진하며 화재취약계층 보호와 사회안전망 강화에 앞장서고 있다....",
+      "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269883",
+      "source": "www.whitepaper.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T14:30:00+09:00"
+    },
+    {
+      "id": "DB증권-b8ecce",
+      "title": "DB증권 목동금융센터, 19일 '피지컬 AI' 투자 세미나",
+      "description": "|중앙이코노미뉴스 임이랑 기자|DB증권 목동금융센터 AI시대 투자 전략을 제시한다. [사진=DB증권]  DB증권 목동금융센터가 AI시대 투자 전략을 제시한다. DB증권 목동금융센터는 오는 19일 오후 4시 오목교역 2번 출구...",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=572129",
+      "source": "www.joongangenews.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T14:30:00+09:00"
+    },
+    {
+      "id": "DB저축은행-62b71a",
+      "title": "상상인플러스저축은행, 해킹에 계좌·비밀번호 유출",
+      "description": "앞서 △예가람저축은행 △OK저축은행 △웰컴저축은행 △DB저축은행 △하나저축은행 △한국투자저축은행에 이어 상상인플러스저축은행까지 해킹 피해를 입으면서 이번 금융권 연쇄 해킹사태에서 개인정보가 유출된...",
+      "url": "https://www.asiatime.co.kr/article/20261218500265",
+      "source": "www.asiatime.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-18T14:28:00+09:00"
+    },
+    {
+      "id": "DB하이텍-3ee519",
+      "title": "음성군, 감곡 상우산단 전력반도체 특화단지 육성",
+      "description": "협약에는 충북도와 음성군 등 지자체와 SK하이닉스·DB하이텍·네패스·심텍·SK키파운드리 등 반도체 기업 5개사가 참여했다. 참석 기관들은 공동건의문과 업무협약서에 서명하고, 메모리·파운드리·첨단패키징...",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085323?sid=102",
+      "source": "www.inews24.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T14:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e56e17",
+      "title": "[보험업계기상도]미래에셋생명 ‘흐림’…소비자보호 세부 평가 미흡",
+      "description": "종합 ‘양호’를 받은 DB손해보험은 기상도 대상 9개사 중 유일하게 ‘맑음’이었고 나머지 6개사는 ‘구름’으로 분류됐다. 금감원은 12월 16일 공표한 평가에서 ‘미흡’ 이하 등급을 받은 항목에 대해 해당...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=841277",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T14:18:00+09:00"
+    },
+    {
+      "id": "DB생명-e56e17",
+      "title": "[보험업계기상도]미래에셋생명 ‘흐림’…소비자보호 세부 평가 미흡",
+      "description": "평가 대상 보험사 12곳 중 종합 ‘양호’를 받은 곳은 DB손해보험과 DB생명 두 곳이었다. 두 회사가 받은 ‘양호’는 이번 평가에서 보험사가 받은 가장 높은 종합등급이다. 소비자보호 조직과 상품 개발·판매·사후관리...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=841277",
+      "source": "www.nspna.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-18T14:18:00+09:00"
+    },
+    {
+      "id": "DB하이텍-dc6d14",
+      "title": "충북도, 반도체클러스터 지정 위해 기업·지자체 공동 대응",
+      "description": "도와 청주시·괴산군·음성군 등 4개 지방자치단체, SK하이닉스·심텍·DB하이텍·SK키파운드리·네패스 등 5개 기업은 18일 충북도청에서 '충북 반도체 클러스터 지정 업무협약'을 체결하고 공동 건의문을 채택했다. 이날...",
+      "url": "https://n.news.naver.com/mnews/article/656/0000195925?sid=102",
+      "source": "www.daejonilbo.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T14:10:00+09:00"
+    },
+    {
+      "id": "DB증권-459a59",
+      "title": "유진투자증권, 순익 증가율 1위 찍고도 직원·점포 감소율 1위",
+      "description": "최근 3년간 점포 감소율은 유진투자증권이 55.6%로 가장 높았으며 iM증권(43.5%), DB증권(25.0%), 미래에셋증권(24.4%), 신한투자증권(24.0%) 등이 뒤를 이었다. 조사 대상 20개사의 전체 점포 감소율(16.2%)과 비교하면 약 3....",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=327392",
+      "source": "www.ppss.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T13:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-7f578c",
+      "title": "미래에셋운용, 배당 ETF 2종 정기변경…고배당·배당성장주로 재편",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 제외했다. 국내 은행주를 중심으로 배당 매력도가 높은 금융주 10개 종목에 투자하며, 정기적인 종목...",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=325305",
+      "source": "www.cnbizm.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T13:40:00+09:00"
+    },
+    {
+      "id": "DB하이텍-8c2997",
+      "title": "충북 지자체-반도체 기업 반도체 클러스터 유치 공동대응",
+      "description": "18일 충북도에 따르면 이날 도청에서 충북도, 청주시, 괴산군, 음성군 등 4개 지자체와 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 반도체 기업이 ‘충북 반도체 클러스터 지정’을 위한 업무협약을 체결하고...",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353071?sid=102",
+      "source": "www.news1.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T13:40:00+09:00"
+    },
+    {
+      "id": "DB하이텍-d72cdd",
+      "title": "충북, 반도체 클러스터 지정 총력전…민관 협력체계 가동",
+      "description": "[사진=충북도] 2026.12.18 baek3413@newspim.com 충북도는 18일 청주시·괴산군·음성군 등 4개 지자체와 SK하이닉스·심텍·DB하이텍·SK키파운드리·네패스 등 5개 기업이 참여한 가운데 업무협약을 체결하고 정부에 클러스터...",
+      "url": "https://www.newspim.com/news/view/20261218000743",
+      "source": "www.newspim.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T13:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cdd824",
+      "title": "'감곡을 전력반도체 특화단지로'…음성군, 충북 반도체 클러스터 지정 ...",
+      "description": "음성군은 18일 충북도청 여는마당에서 열린 '충북 반도체 클러스터 지정을 위한 자치단체-반도체 선도기업 협약식'에서 충북도, 청주시, 괴산군, SK하이닉스·DB하이텍·네패스·심텍·SK키파운드리 등 반도체 선도기업...",
+      "url": "https://www.jbnews.com/news/articleView.html?idxno=1518583",
+      "source": "www.jbnews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T13:32:00+09:00"
+    },
+    {
+      "id": "DB증권-174d92",
+      "title": "DB증권 목동금융센터, 19일 피지컬 AI 투자전략 세미나 개최",
+      "description": "DB증권 목동금융센터는 오는 19일 피지컬 AI 시대의 투자전략을 주제로 투자 세미나를 개최한다고 18일 밝혔다. 세미나는 19일 오후 4시 서울 오목교역 인근 DB증권 목동금융센터 대회의실에서 열린다. 김동욱 전문가가...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=2026121811265180469817d053b9_12",
+      "source": "www.lawissue.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T13:28:00+09:00"
+    },
+    {
+      "id": "DB증권-04922b",
+      "title": "부산대, 이차전지 연구인재 양성 위한 산학연 교류 행사 개최",
+      "description": "에코프로머티리얼즈·한국배터리산업협회·부산테크노파크·DB증권·넥스트배터리 등 이차전지 및 관련 산업 분야 기업들은 보유 기술과 연구개발 현황, 산업 현장의 애로사항을 공유하고 이차전지 산업의 발전 방향과...",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029141",
+      "source": "www.cnbnews.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T13:26:00+09:00"
+    },
+    {
+      "id": "DB하이텍-54d455",
+      "title": "충북 반도체 클러스터 지정 시동…충북 지자체·기업 업무협약",
+      "description": "협약 참여기관은 충북도, 청주시, 괴산군, 음성군 등 4개 지자체와 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 기업이다. 참여기관은 업무 협약서와 공동 건의문에 각각 서명하고 지역 반도체산업 혁신 생태계...",
+      "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365562",
+      "source": "www.ccreview.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T13:24:00+09:00"
+    },
+    {
+      "id": "DB하이텍-18e576",
+      "title": "'\"감곡을 전력반도체 특화단지로\" 음성군, 충북 반도체 클러스터 지정 ...",
+      "description": "이날 협약식에는 신용한 충북도지사, 이장섭 청주시장, 조병옥 음성군수, 송인헌 괴산군수와 SK하이닉스, DB하이텍, 네패스, 심텍, SK키파운드리 등 반도체 선도기업 5개사 대표가 함께했다.참석한 지자체 및 기관은...",
+      "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242427",
+      "source": "www.cctoday.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T13:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-98ab00",
+      "title": "미래에셋운용, 배당 ETF 2종 종목 교체…NH투자증권 동시 편입",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 국내 은행주를 중심으로 배당 관련 지표를 고려해 금융주 10개 종목에 투자한다. 두 ETF의 월...",
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315626",
+      "source": "www.fetv.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T13:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-baa3dc",
+      "title": "배당 재개 기대 커지며 보험사 주가 급등…낙관론 '경계'",
+      "description": "미래에셋생명(8.53%), 삼성생명(6.72%), DB손해보험(5.52%), 한화생명(5.02%) 등 주요 보험주도 동반 강세를 보였다. 이날 두 자릿수 상승률을 기록한 현대해상과 한화손해보험도 지난해까지 2년 연속 결산배당을 하지 못했다....",
+      "url": "https://www.naeil.com/news/read/612927?ref=naver",
+      "source": "www.naeil.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T13:06:00+09:00"
+    },
+    {
+      "id": "DB증권-baa3dc",
+      "title": "배당 재개 기대 커지며 보험사 주가 급등…낙관론 '경계'",
+      "description": "이병건 DB증권 연구원은 “음의 부채는 선지급 모집수수료가 큰 장기납 건강보험에서 주로 발생하므로, 효과는 손해보험사에 집중된다”며 “기존 준비금에도 개편 효과가 반영될 경우 주요 손해보험사의 준비금이 약...",
+      "url": "https://www.naeil.com/news/read/612927?ref=naver",
+      "source": "www.naeil.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T13:06:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e817f3",
+      "title": "김기환 화재보험협회 이사장, ‘사람 살리는 금융’ 캠페인 동참",
+      "description": "화재보험협회는 ‘국민의 내일을 지키는 사람들’이라는 슬로건 아래 삼성화재와 DB손해보험 등 국내 11개 손해보험회사와 공동으로 안전문화캠페인을 추진하고 있다. 특히 지방자치단체 및 손해보험업계와 협력해 경제적...",
+      "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065585077591714",
+      "source": "www.megaeconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T12:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-3038db",
+      "title": "[금융계 동향] 토스증권·KB증권·미래에셋자산운용",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 두 ETF의 지난 9월 월 주당 분배금은 연초 대비 각각 29.4%, 42.5% 증가했다. 이달 기준 연환산...",
+      "url": "http://www.iminju.net/news/articleView.html?idxno=174338",
+      "source": "www.iminju.net",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T12:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1c41df",
+      "title": "미래에셋운용, 배당 ETF 2종 정기변경",
+      "description": "이번에는 DB손해보험과 NH투자증권을 편입하고 삼성화재와 한국금융지주를 포트폴리오에서 제외했다. 정기적인 종목 교체를 통해 기업별 배당 여건 변화를 투자 전략에 반영하는 방식이다. 정의현...",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670309",
+      "source": "www.kfenews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T12:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9f2b7e",
+      "title": "미래에셋운용, 국내 월배당 ETF 2종 재편…배당성장주 투자 강화",
+      "description": "은행주를 중심으로 고배당 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 새롭게 편입하고 삼성화재와 한국금융지주를 편출했다. 두 ETF는 국내 기업의 배당 확대에...",
+      "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51577",
+      "source": "www.smarttimes.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T12:30:00+09:00"
+    },
+    {
+      "id": "DB자산운용-4b95c0",
+      "title": "미래에셋자산운용 펀드, 펀드 2026년 12월 브랜드평판 1위",
+      "description": "에셋플러스자산운용, DB자산운용, IBK자산운용, 신영자산운용, 알파자산운용, 이지스자산운용, 하이자산운용, NH아문디자산운용, 하나대체투자자산운용, 유진자산운용, 피델리티자산운용...",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230750",
+      "source": "www.energy-news.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-18T12:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-f41250",
+      "title": "미래에셋자산운용, 월급처럼 매달 받는 분배금…달라지는 자산관리 문화",
+      "description": "코리아배당다우존스 ETF에는 키움증권과 NICE평가정보, NH투자증권을 신규 편입했으며 은행고배당플러스TOP10 ETF에는 DB손해보험과 NH투자증권을 새롭게 포함했다. 지난 17일 기준 두 상품의 상장 이후 개인 순매수...",
+      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142628",
+      "source": "www.e-science.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T12:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5154a5",
+      "title": "미래에셋자산운용, 배당주·은행주 ETF에 NH투자증권 나란히 편입",
+      "description": "삼성화재와 한국금융지주를 빼고 DB손해보험과 NH투자증권을 편입했다. 한국거래소에 따르면 TIGER 코리아배당다우존스 ETF의 월 주당 분배금은 지난 1월 51원에서 9월 66원으로 29.4% 늘었다. 같은 기간 TIGER...",
+      "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=320102",
+      "source": "www.updownnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T12:02:00+09:00"
+    },
+    {
+      "id": "DB하이텍-2fd319",
+      "title": "'반도체 클러스터 도전' 충북도-시군-기업 원팀 구성",
+      "description": "SK하이닉스와 DB하이텍, 네패스와 심텍, SK키파운드리 등 5개사와 충북 지자체 4곳은 충북 반도체 클러스터 추진을 위한 업무협약을 체결하고, 정부에 지정을 요구하는 공동 건의문도 채택했습니다. 충북은 전남광주등과...",
+      "url": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261218&SEQUENCE=0112",
+      "source": "news.mbccb.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T11:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a28366",
+      "title": "[스톡포인트] 외국인 열흘 새 12조원 팔았다…'바이 코리아' 재개 조건은",
+      "description": "반면 삼성화재와 DB손해보험, 셀트리온 등은 최근 외국인의 순매수 종목에 이름을 올렸다. 반도체 대형주에 대한 매도세가 이어지는 상황에서도 일부 비반도체 종목에 대해서는 선별적인 투자가 이뤄지고 있는 것이다....",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89528",
+      "source": "www.pointe.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:48:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a525bf",
+      "title": "사이버보험에 보안 기술 접목…위험 관리체계 고도화",
+      "description": "DB손해보험은 중견·중소기업의 사이버 침해사고 대응과 피해 복구를 지원하기 위해 보안 전문기업과 협력하고 있다. DB손해보험은 2025년 8월 SK쉴더스와 사이버보안 위험 대응 및 보상 서비스 구축을 위한 업무협약을...",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2124463",
+      "source": "www.4th.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:34:00+09:00"
+    },
+    {
+      "id": "DB하이텍-df86d8",
+      "title": "음성군, 충북 반도체 클러스터 지정 공동 건의…감곡 특화단지 육성",
+      "description": "신용한 충북도지사, 이장섭 청주시장, 송인헌 괴산군수와 반도체 기업 5개사인 SK하이닉스, DB하이텍, 네패스, 심텍, SK키파운드리 대표도 참석했다. 참석 지자체와 기관은 업무협약서 및 공동건의문에 서명하고 지정 기원...",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785702",
+      "source": "www.gukjenews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T11:34:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0194e5",
+      "title": "미래에셋자산운용, 국내 월배당 ETF 2종 정기변경…배당성장 투자 강화",
+      "description": "이번 정기변경을 통해 DB손해보험과 NH투자증권을 신규 편입했으며, 삼성화재와 한국금융지주를 편출했다. 두 상품 모두 정기적인 포트폴리오 재편을 통해 기업별 배당 경쟁력과 변화하는 시장 환경을 투자...",
+      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160286",
+      "source": "www.koreaittimes.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:22:00+09:00"
+    },
+    {
+      "id": "DB증권-41de4d",
+      "title": "4대 금융 시총 일주일 새 17.8조 증발⋯'금리 인상 후폭풍' 경계",
+      "description": "나민욱 DB증권 연구원은 \"4분기 은행 NIM은 전 분기에 이어 대부분의 은행이 하락할 것으로 예상한다\"면서도 \"내년 1분기 중 NIM은 상승 전환할 것으로 예상한다\"고 내다봤다. 대출 부실에 따른 비용 부담도 제한적일...",
+      "url": "https://n.news.naver.com/mnews/article/031/0001085225?sid=101",
+      "source": "www.inews24.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T11:21:00+09:00"
+    },
+    {
+      "id": "DB손해보험-4c1542",
+      "title": "미래에셋운용, 배당 ETF 2종 정기변경...NH투자증권 동시 편입",
+      "description": "이달 삼성화재·한국금융지주가 제외되고 DB손해보험·NH투자증권이 새로 편입됐다. 한국거래소에 따르면 올해 1~9월 월 주당 분배금은 코리아배당다우존스가 51원에서 66원으로 29.4%, 은행고배당플러스TOP10이...",
+      "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108947",
+      "source": "www.womentimes.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-96a47f",
+      "title": "[금융권 이모저모]교보생명, 퇴직연금 평가 보험업계 1위…고용노동부...",
+      "description": "국내 은행주와 배당 매력도가 높은 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 신규 편입했다. 대신 삼성화재와 한국금융지주는 구성 종목에서 뺐다. 분배금 추이를 보면...",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121698",
+      "source": "www.businessplus.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:16:00+09:00"
+    },
+    {
+      "id": "DB하이텍-3ce5c5",
+      "title": "충북도·지자체·반도체 5개사 '반도체 클러스터 지정' 공동 대응",
+      "description": "18일 충북도와 청주시, 음성군, 괴산군 등 4개 지자체와 SK하이닉스, DB하이텍, SK키파운드리, 심텍, 네패스 등 반도체 5개 기업은 충북도청 여는마당에서 '충북 반도체 클러스터 지정 공동 대응을 위한 업무협약'을 체결했다....",
+      "url": "https://www.jbnews.com/news/articleView.html?idxno=1518576",
+      "source": "www.jbnews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T11:12:00+09:00"
+    },
+    {
+      "id": "DB손해보험-78cc1f",
+      "title": "[증권브리핑] 미래운용, 국내 고배당 ETF 2종 정기변경 실시 외",
+      "description": "이번 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 현대차증권은 연말을 맞아 오는 31일까지 마스코트 '레오'를 활용한 인스타그램 인증샷 이벤트를 진행한다고...",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646194",
+      "source": "www.seoulfn.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:11:00+09:00"
+    },
+    {
+      "id": "DB손해보험-14a5c6",
+      "title": "미래에셋 배당 ETF 2종, 12월 정기변경..'NH투자증권' 동시 편입",
+      "description": "이번 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 미래에셋자산운용 ETF운용본부 정의현 본부장은 “국내 기업들의 주주환원 확대 기조를 바탕으로...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114742",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:08:00+09:00"
+    },
+    {
+      "id": "DB손해보험-45d432",
+      "title": "김기환 화재보험협회 이사장, '사람 살리는 금융' 캠페인 동참",
+      "description": "협회는 '국민의 내일을 지키는 사람들'이라는 슬로건 아래 삼성화재, DB손해보험 등 국내 11개 손해보험회사와 공동으로 안전문화캠페인을 추진하며 화재취약계층 보호와 사회안전망 강화에 앞장서고 있다. 특히 지자체 및...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858286?sid=101",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T11:01:00+09:00"
+    },
+    {
+      "id": "DB하이텍-fac1b9",
+      "title": "충북도, 국가 반도체산업 핵심 거점 도약 시동…민관 공동전선 구축",
+      "description": "충북도는 18일 도청 여는마당에서 청주시, 괴산군, 음성군과 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 반도체 기업이 참여한 가운데 '충북 반도체 클러스터 지정'을 위한 업무협약을 체결하고 공동 건의문을...",
+      "url": "https://n.news.naver.com/mnews/article/030/0003498498?sid=102",
+      "source": "www.etnews.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T11:01:00+09:00"
+    },
+    {
+      "id": "DB하이텍-64d252",
+      "title": "아이에이·하나마이크론·리노공업 주가 상승…시스템반도체 관련주 DB...",
+      "description": "아이에이가 3%대 상승률을 기록하고 하나마이크론과 아이텍도 2% 넘게 오른 반면 DB하이텍과 이오테크닉스는 1%대 하락세를 보이고 있다. 18일 오전 장중 아이에이는 전 거래일보다 90원(3.26%) 오른 2850원에...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637411",
+      "source": "www.cbci.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T10:56:00+09:00"
+    },
+    {
+      "id": "DB손해보험-1afb11",
+      "title": "미래운용, 국내 월배당 ETF 2종 12월 정기변경 시행",
+      "description": "국내 대표 은행주를 중심으로 배당 매력도가 높은 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10은 DB손해보험과 NH투자증권을 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오...",
+      "url": "https://n.news.naver.com/mnews/article/001/0016507236?sid=101",
+      "source": "www.yna.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:55:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e353bb",
+      "title": "한화손해보험·삼성생명·한화생명 주가 상승…흥국화재 하락",
+      "description": "코리안리는 1만1980원(-1.07%), DB손해보험은 16만5500원(-0.42%), 롯데손해보험은 2640원(-0.38%), 삼성화재는 56만1000원(-0.18%)에 각각 거래되고 있다. 보험업은 보험계약에서 발생하는 손익과 보유 자산의 운용 성과가...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637408",
+      "source": "www.cbci.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:52:00+09:00"
+    },
+    {
+      "id": "DB증권-f64641",
+      "title": "부산대, 이차전지 연구인재 양성 산학협력데이 개최…공동연구 확대",
+      "description": "행사에는 대학 교수진과 연구자를 비롯해 ㈜에코프로머티리얼즈, 한국배터리산업협회, 부산테크노파크, DB증권, ㈜넥스트배터리 등 이차전지 및 관련 산업의 주요 기관과 기업 관계자들이 참석했습니다. 각 기관과 기업이...",
+      "url": "https://www.inthenews.co.kr/news/article.html?no=96114",
+      "source": "www.inthenews.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T10:48:00+09:00"
+    },
+    {
+      "id": "DB하이텍-23c7ef",
+      "title": "충북도, SK하이닉스 등 5개 기업과 반도체 클러스터 지정 협약",
+      "description": "◆ 지자체 4곳·반도체 기업 5곳 참여…산업 생태계 구축 협력 충북도는 18일 도청 여는마당에서 청주시, 괴산군, 음성군 등 4개 지방자치단체와 SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 5개 기업이 참여한...",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=734840",
+      "source": "www.newstnt.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T10:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6b5423",
+      "title": "미래에셋운용, 월배당 ETF 2종 분배금 올해 최대 42% 늘어",
+      "description": "넣고 기업은행·교보증권·더블유게임즈를 뺐다. 금융주 10곳에 투자하는 은행고배당플러스TOP10은 DB손해보험과 NH투자증권을 담고 삼성화재와 한국금융지주를 덜어냈다.",
+      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199542",
+      "source": "weekly.hankooki.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:38:00+09:00"
+    },
+    {
+      "id": "DB손해보험-2d5662",
+      "title": "미래에셋운용, TIGER 월배당 ETF 2종 정기변경",
+      "description": "국내 은행주를 중심으로 고배당 금융주 10종목에 투자하는 TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 새로 편입하고 삼성화재와 한국금융지주를 편출했다. 두 상품의 월 분배금도 증가세를...",
+      "url": "http://www.finomy.com/news/articleView.html?idxno=270411",
+      "source": "www.finomy.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e4950f",
+      "title": "김기환 화재보험협회 이사장, '사람 살리는 금융' 동참",
+      "description": "현재 화재보험협회는 삼성화재, DB손해보험 등 국내 11개 손해보험사와 함께 안전문화 캠페인을 전개하고 있다. 특히 경제적 여건상 화재보험 가입이 어려운 취약계층이 화재 발생시 경제적 부담을 덜고 일상으로 복귀할 수...",
+      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252206",
+      "source": "www.safetynews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:36:00+09:00"
+    },
+    {
+      "id": "DB손해보험-bbf465",
+      "title": "미래에셋운용, 배당 ETF 2종 정기변경",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험·NH투자증권을 편입하고 삼성화재·한국금융지주를 편출했다. 두 ETF의 월 주당 분배금은 연초 대비 증가했다. 한국거래소에 따르면 TIGER 코리아배당다우존스 ETF는...",
+      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505952",
+      "source": "www.enewstoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9e6a0c",
+      "title": "미래에셋운용, 국내 배당 ETF 2종 정기변경",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 편입하고 삼성화재와 한국금융지주를 편출했다. 국내 은행주를 중심으로 배당 매력이 높은 금융주 10개 종목에 투자하는 상품으로, 정기적인 종목...",
+      "url": "https://www.lawissue.co.kr/view.php?ud=2026121810182440959817d053b9_12",
+      "source": "www.lawissue.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-fca6fe",
+      "title": "미래에셋운용, TIGER 배당 ETF 2종 정기변경...배당 성장주 포트폴리오 ...",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 이번 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오 재편을 통해 변화하는 기업별 배당 매력도를...",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246280",
+      "source": "www.job-post.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-0b7ec9",
+      "title": "스타트업 육성 힘준 보험사...삼성금융·교보생명·DB손보, '신성장동력...",
+      "description": "18일 보험업계에 따르면 최근 DB손해보험은 경산시와 함께 딥테크 스타트업 발굴 및 지역 창업 생태계 활성화에 힘을 합치기로 했다. 이에 따라 양 기관은 딥테크 분야 스타트업 발굴·육성 및 후속 성장을 지원하고, 특화...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357892",
+      "source": "www.greened.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:20:00+09:00"
+    },
+    {
+      "id": "DB손해보험-5c2384",
+      "title": "미래에셋, 'TIGER 코리아배당다우존스·은행고배당플러스TOP10 ETF' 12월 정...",
+      "description": "이번 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정의현 미래에셋자산운용 ETF운용본부장은 \"국내 기업들의 주주환원 확대 기조를 바탕으로 중장기적인...",
+      "url": "https://www.etoday.co.kr/news/view/2662604",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:18:00+09:00"
+    },
+    {
+      "id": "DB증권-2fd217",
+      "title": "부산대, ‘이차전지 연구인재 양성 산학협력데이’ 개최",
+      "description": "㈜에코프로머티리얼즈·한국배터리산업협회·부산테크노파크·DB증권·㈜넥스트배터리 등 이차전지 및 관련 산업 분야 주요 기업들은 보유 기술과 연구개발 현황, 산업 현장의 애로사항을 공유하고 이차전지 산업의 발전...",
+      "url": "https://n.news.naver.com/mnews/article/082/0001412407?sid=102",
+      "source": "www.busan.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T10:17:00+09:00"
+    },
+    {
+      "id": "DB손해보험-621a04",
+      "title": "미래에셋자산운용, 'TIGER 코리아배당다우존스·은행고배당플러스TOP10 E...",
+      "description": "이번 변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오 재편을 통해 기업별 배당 매력도의 변화를 반영하는 것이 특징이다. 정의현...",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127031",
+      "source": "www.delighti.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-494639",
+      "title": "미래에셋운용, TIGER 배당 ETF 2종 정기변경…키움증권·NH투자증권 등 ...",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 새롭게 편입하고 삼성화재와 한국금융지주를 편출했다. 국내 은행주를 중심으로 배당 매력도가 높은 금융주 10개 종목에 투자하는 상품이다. 두 ETF의...",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032731",
+      "source": "www.m-i.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T10:10:00+09:00"
+    },
+    {
+      "id": "DB증권-7aab89",
+      "title": "피지컬 AI시대 투자전략은...DB증권 목동금융센터, 투자 세미나 개최",
+      "description": "DB증권 목동금융센터는 투자 세미나를 개최한다고 18일 밝혔다. 이번 세미나는 오는 19일 오후 4시에 오목교역 2번출구 CBS건물 1층 DB증권 목동금융센터 대회의실에서 열린다. DB증권은 김동욱 전문가를 초청해 '피지컬...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372370",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T10:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6ba097",
+      "title": "외국인, 코스피서 10거래일 연속 13조원 매도…반도체 덜고 2차전지·바...",
+      "description": "삼성화재(1324억원)와 DB손해보험(614억원) 등 손해보험사를 중심으로 메리츠금융지주(359억원), KB금융(289억원), 하나금융지주(217억원), 삼성카드(188억원) 등이 순매수 상위권에 포진했다. 증시의 하방 압력이 커진...",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306636",
+      "source": "www.widedaily.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:58:00+09:00"
+    },
+    {
+      "id": "DB손해보험-33c561",
+      "title": "미래에셋운용, TIGER 배당 ETF 2종에 NH투자증권 신규 편입",
+      "description": "은행고배당플러스TOP10은 DB손해보험을 추가 편입하고 삼성화재와 한국금융지주를 제외했다. 한국거래소에 따르면 두 ETF의 월 주당 분배금은 올해 1월 각각 51원, 73원에서 9월 66원, 104원으로 29.4%, 42.5% 증가했다....",
+      "url": "https://www.press9.kr/news/articleView.html?idxno=90473",
+      "source": "www.press9.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:56:00+09:00"
+    },
+    {
+      "id": "DB손해보험-9cd984",
+      "title": "'TIGER 코리아배당다우존스·은행고배당플러스TOP10 ETF', 12월 정기변경...",
+      "description": "이번 12월 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오 재편을 통해 변화하는 기업별 배당 매력도를 포트폴리오에 반영하는 것이...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858206?sid=101",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:55:00+09:00"
+    },
+    {
+      "id": "DB손해보험-394cc4",
+      "title": "화재보험협회, 취약계층 안전망 넓힌다…‘사람 살리는 금융’ 캠페인 ...",
+      "description": "민관 손잡고 보험 사각지대 메운다…11개 손보사와 공동 행보 협회는 ‘국민의 내일을 지키는 사람들’이라는 슬로건 아래 삼성화재, DB손해보험 등 국내 11개 손해보험회사와 공동으로 안전문화캠페인을 전개하며...",
+      "url": "https://www.globalepic.co.kr/view.php?ud=2026121809493285077cc35ccc5c_29",
+      "source": "www.globalepic.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:52:00+09:00"
+    },
+    {
+      "id": "DB손해보험-fcb8e4",
+      "title": "미래에셋자산운용, 배당 ETF 2종 정기변경…증권·금융주 편입 확대",
+      "description": "이번 변경에서는 DB손해보험과 NH투자증권을 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적으로 종목을 조정해 기업별 배당 여건 변화를 포트폴리오에 반영한다. 정의현 미래에셋자산운용...",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=157507",
+      "source": "www.ziksir.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:50:00+09:00"
+    },
+    {
+      "id": "DB손해보험-a6877c",
+      "title": "현대해상, 선박 사이버보험 추진...보험업계, 사이버 위험 보장 확대",
+      "description": "DB손해보험은 지난 10월 SK쉴더스, 이노비즈협회와 중소기업의 사이버 위험 대응 역량 강화를 위한 협력에 나섰다. 3사는 업무협약을 통해 이노비즈협회 회원사 등을 대상으로 보안 서비스와 보험 보상을 연계하는 방안을...",
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174144",
+      "source": "www.choicenews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:44:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ab9003",
+      "title": "미래에셋운용, 국내 배당 ETF 2종 종목 교체…NH투자증권 동시 편입",
+      "description": "은행고배당플러스TOP10은 삼성화재와 한국금융지주를 제외하는 대신 DB손해보험과 NH투자증권을 편입했다. 국내 주요 은행주를 비롯해 배당 매력이 높은 금융주 10개 종목에 투자하는 상품이다. 두 상품의...",
+      "url": "https://www.viva100.com/article/20261218500097",
+      "source": "www.viva100.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ad4ab1",
+      "title": "TIGER 배당 ETF 2종 정기변경…배당 성장주 포트폴리오 재편",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 새롭게 담고 삼성화재와 한국금융지주를 편출했다. 두 ETF는 분배금 성장세를 이어가고 있다. 한국거래소에 따르면 TIGER 코리아배당다우존스 ETF의...",
+      "url": "https://www.g-enews.com/view.php?ud=202612180939171184153ddfb15a_1",
+      "source": "www.g-enews.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:42:00+09:00"
+    },
+    {
+      "id": "DB손해보험-b3cb52",
+      "title": "미래에셋, TIGER 배당 ETF 2종 정기변경…월 분배금 29~42%↑",
+      "description": "DB손해보험과 NH투자증권을 편입하고 삼성화재, 한국금융지주를 편출했다. 정의현 미래에셋자산운용 ETF운용본부장은 \"주주환원 확대 기조 속에 중장기 분배금 성장과 가치 재평가가 기대된다\"며 \"정기...",
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=124722",
+      "source": "www.newsdream.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:40:00+09:00"
+    },
+    {
+      "id": "DB하이텍-39b69a",
+      "title": "코스닥 750선 회복…로봇·조선주 강세 속 반도체 혼조 [이 시각 시황]",
+      "description": "DB하이텍도 약보합권 그리고 삼성전자는 보합권에서 방향성 찾고 있습니다. 중국의 빅테크가 삼성전자와 SK하이닉스 LTA 재협상 요구에 관한 보도가 나오고 있습니다. 일부 기업들이 가격 인하를 요구했다는 소식이 다소...",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550116?sid=101",
+      "source": "biz.sbs.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T09:39:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e5ebb6",
+      "title": "13조 던진 외국인, 반도체 팔고 2차전지·바이오·손보주 담았다",
+      "description": "삼성화재(1324억 원)와 DB손해보험(614억 원) 등 손해보험사들을 중심으로 메리츠금융지주(359억 원), KB금융(289억 원), 하나금융지주(217억 원), 삼성카드(188억 원) 등이 순매수 상위권에 이름을 올렸다. 증시 하방...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014391813?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:33:00+09:00"
+    },
+    {
+      "id": "DB하이텍-cbc5fc",
+      "title": "충북 반도체 기업·지자체, 국가 클러스터 지정 '총력전'",
+      "description": "충북도와 청주시, 괴산군, 음성군, SK하이닉스, 심텍, DB하이텍, SK키파운드리, 네패스 등 9개 기관·기업은 18일 도청 여는 마당에서 업무협약을 맺고 반도체 클러스터 지정을 위한 공동 건의문을 채택했다. 이들은...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014391817?sid=102",
+      "source": "www.newsis.com",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-18T09:33:00+09:00"
+    },
+    {
+      "id": "DB손해보험-fdb6c3",
+      "title": "보험주 뒤흔든 배당 규제 완화…손보사 최대 수혜 기대 [주가동향]",
+      "description": "17일 유가증권시장에서 현대해상이 15.14% 오른 4만4500원에 마감한 가운데 한화손해보험(11.33%), 삼성화재(8.49%), DB손해보험(5.52%)이 동반 상승했다. 미래에셋생명(8.53%), 삼성생명(6.72%), 한화생명(5.02%) 등 생명보험주도...",
+      "url": "https://n.news.naver.com/mnews/article/123/0002396460?sid=101",
+      "source": "www.joseilbo.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:31:00+09:00"
+    },
+    {
+      "id": "DB증권-fdb6c3",
+      "title": "보험주 뒤흔든 배당 규제 완화…손보사 최대 수혜 기대 [주가동향]",
+      "description": "DB증권은 이번 제도 개선으로 현대해상, 한화손해보험, 한화생명, 미래에셋생명 등이 배당을 재개할 수 있을 것으로 내다봤다. 다만 준비금 환입에 따른 법인세 부담 증가가 실제 주주환원 규모를 결정할 변수로...",
+      "url": "https://n.news.naver.com/mnews/article/123/0002396460?sid=101",
+      "source": "www.joseilbo.com",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T09:31:00+09:00"
+    },
+    {
+      "id": "DB손해보험-031266",
+      "title": "미래에셋운용, TIGER 월배당 ETF 2종 정기변경 실시",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는 이번 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오 재편을 통해 변화하는 기업별 배당 매력도를...",
+      "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372366",
+      "source": "www.ftoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-885c2f",
+      "title": "\"매달 분배금 42% 늘었다?\"…미래운용, 월배당 ETF 재편",
+      "description": "국내 대표 은행주를 중심으로 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10은 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정의현 미래에셋자산운용...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003167915?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:25:00+09:00"
+    },
+    {
+      "id": "DB손해보험-082d72",
+      "title": "[증권가로수] 미래에셋운용/한화운용",
+      "description": "TIGER 은행고배당플러스TOP10 ETF는DB손해보험과 NH투자증권을편입하고 삼성화재와 한국금융지주를 편출했다. ◆한화운용, K-방산·제조업 ETF 유럽 출시 한화자산운용은 한국 자산운용사 최초로 유럽...",
+      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612180900282020898",
+      "source": "www.dnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-68389f",
+      "title": "금융권, TIGER 국내 월배당 2종 ETF 12월 정기변경 진행...'스마트앱어워...",
+      "description": "이번 12월 정기변경에서는 DB손해보험과 NH투자증권을 신규 편입하고 삼성화재와 한국금융지주를 편출했다. 정기적인 포트폴리오 재편을 통해 변화하는 기업별 배당 매력도를 포트폴리오에 반영하는 것이...",
+      "url": "https://www.wsobi.com/news/articleView.html?idxno=400622",
+      "source": "www.wsobi.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:22:00+09:00"
+    },
+    {
+      "id": "DB손해보험-314adb",
+      "title": "미래에셋자산운용 국내 월배당 ETF 2종 12월 정기변경 실시",
+      "description": "은행고배당플러스TOP10은 DB손해보험과 NH투자증권을 새로 편입하고 삼성화재와 한국금융지주를 편출했습니다. 정의현 미래에셋자산운용 ETF운용본부장은 \"국내 기업들의 주주환원 확대 기조를 바탕으로...",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087566",
+      "source": "www.newsclaim.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:16:00+09:00"
+    },
+    {
+      "id": "DB손해보험-295f4e",
+      "title": "월 분배금 연초 대비 최대 42.5% 성장…미래에셋, 국내 배당 ETF 2종 포트...",
+      "description": "국내 대표 은행주 중심으로 배당 매력이 높은 금융주 10개 종목에 투자하는 TIGER 은행고배당플러스TOP10 ETF는 DB손해보험과 NH투자증권을 새로 편입하고 삼성화재와 한국금융지주를 편출했다. 정의현...",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98080",
+      "source": "www.thefairnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-54e227",
+      "title": "돈 벌어도 배당 못하는 보험사… 당국, 해약환급금준비금 개선",
+      "description": "지난해 결산 기준으로 국내 상장 보험사 10곳(재보험사 제외) 가운데 배당을 한 곳은 삼성생명·삼성화재·DB손해보험 3곳뿐이었다. 당국도 손을 놓고 있던 것은 아니다. 2024년 지급 여력 비율(K-ICS)이 일정 수준 이상인...",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212495?sid=101",
+      "source": "biz.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-18T09:01:00+09:00"
+    },
+    {
+      "id": "DB자산운용-8198b6",
+      "title": "미래에셋자산운용, 12월 펀드 평판 1281만 점 '1위'…KB자산운용 4위로 ...",
+      "description": "에셋플러스자산운용, DB자산운용, IBK자산운용, 신영자산운용, 알파자산운용, 이지스자산운용, 하이자산운용, NH아문디자산운용, 하나대체투자자산운용, 유진자산운용, 피델리티자산운용, 한국투자밸류자산운용...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144667",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-18T08:40:00+09:00"
+    },
+    {
+      "id": "DB자산운용-eb0089",
+      "title": "펀드 브랜드평판, 미래에셋운용 선두…삼성운용 2위",
+      "description": "이어 유리자산운용, 플러스자산운용, 삼성액티브자산운용, 키움투자자산운용, 에셋플러스자산운용, DB자산운용, IBK자산운용, 신영자산운용, 알파자산운용, 이지스자산운용 펀드가 11~20위를 차지했다. 21...",
+      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330508",
+      "source": "www.pointdaily.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-18T08:38:00+09:00"
+    },
+    {
+      "id": "DB증권-81ea27",
+      "title": "[클릭 e종목]\"바이오포트, 식품 유통망 타고 K뷰티 진출…내년 화장품 ...",
+      "description": "김지은 DB증권 연구원은 18일 보고서에서 바이오포트가 기존 거래관계와 물류 인프라를 활용해 화장품 사업에 진출한 점에 주목했다. 김 연구원은 \"바이오포트는 지난 3월 필리핀 창고형 할인점 에스앤알쇼핑(S&R Shopping)에...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858108?sid=101",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T08:27:00+09:00"
+    },
+    {
+      "id": "DB자산운용-fd8248",
+      "title": "미래에셋자산운용, 12월 펀드 브랜드평판 빅데이터 1위...삼성자산운용...",
+      "description": "11~20위는 유리자산운용, 플러스자산운용, 삼성액티브자산운용, 키움투자자산운용, 에셋플러스자산운용, DB자산운용, IBK자산운용, 신영자산운용, 알파자산운용, 이지스자산운용이 차지했다. 21~30위는...",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=20261218081712891d0a8833aad_23",
+      "source": "www.thebigdata.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-18T08:18:00+09:00"
+    },
+    {
+      "id": "DB증권-1f0a9e",
+      "title": "DB증권 \"내년 초 회사채 시장에 자금 몰린다…3년물 강세 기대\"",
+      "description": "DB증권은 18일 \"은행 대출과 단기 금융시장에 집중됐던 기업들의 자금 조달 수요가 내년 초 회사채 시장으로 일부 돌아올 것\"으로 전망했다. 단기 금융상품에 머물던 시중 유동성도 회사채 시장으로 유입되면서 3년물을...",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144651",
+      "source": "www.popcornnews.net",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-18T08:10:00+09:00"
+    },
     {
       "id": "DB손해보험-0e3afb",
       "title": "[NEXT 인사이트] [DB손해보험] '손해율 쇼크' 딛고 지급 거절 줄였다",
@@ -37,15 +1297,6 @@ const NEWS_DATA = {
       "source": "www.pinpointnews.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-18T06:48:00+09:00"
-    },
-    {
-      "id": "DB손해보험-c7cdf4",
-      "title": "\"배당 못한 53조 풀린다\"…'하루새 15% 급등' 개미 환호 [종목+]",
-      "description": "같은 날 한화손해보험(11.33%), 삼성화재(8.49%), 미래에셋생명(8.53%), 삼성생명(6.72%), DB손해보험(5.52%), 한화생명(5.02%) 등 주요 보험주도 동반 강세를 보였다. 김도하 한화투자증권 연구원은 \"당국이 연내 해약환급금준비금...",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367159?sid=101",
-      "source": "www.hankyung.com",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-18T06:31:00+09:00"
     },
     {
       "id": "DB증권-c7cdf4",
@@ -181,15 +1432,6 @@ const NEWS_DATA = {
       "source": "www.hansbiz.co.kr",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-17T17:56:00+09:00"
-    },
-    {
-      "id": "DB손해보험-f3ff90",
-      "title": "보험주, 배당 재개 기대에 강세···법인세 부담은 '변수'",
-      "description": "한화손해보험(11.33%)과 삼성화재(8.49%), DB손해보험(5.52%) 등 손해보험주가 일제히 상승했다. 미래에셋생명(8.53%), 삼성생명(6.72%), 한화생명(5.02%) 등 생명보험주도 강세를 보였다. ◆해약환급금준비금 53조원···보험사별...",
-      "url": "http://www.finomy.com/news/articleView.html?idxno=270318",
-      "source": "www.finomy.com",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T17:50:00+09:00"
     },
     {
       "id": "DB증권-f3ff90",
@@ -516,15 +1758,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T16:10:00+09:00"
     },
     {
-      "id": "DB증권-ddc429",
-      "title": "저평가 탈출 기대에 밸류업주 들썩…금융·반도체주 노려라",
-      "description": "금융주에서는 미래에셋증권을 비롯해 키움증권과 DB증권, 유안타증권이 상승했다. 메리츠금융지주와 JB금융지주, iM금융지주, 신한지주, KB금융, BNK금융지주, 기업은행, 하나금융지주도 오름세를 나타냈다. 금융지주들은...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515330",
-      "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-17T16:06:00+09:00"
-    },
-    {
       "id": "DB하이텍-ddc429",
       "title": "저평가 탈출 기대에 밸류업주 들썩…금융·반도체주 노려라",
       "description": "반도체와 전자 분야에서는 SK하이닉스와 SK스퀘어, ISC, 이수페타시스, DB하이텍 등이 상승 흐름을 보였다. AI 반도체 수요 확대와 관련 부품 시장의 성장 기대가 투자심리에 반영된 것으로 보인다. LG이노텍과 LG디스플레이...",
@@ -624,24 +1857,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T15:52:00+09:00"
     },
     {
-      "id": "DB손해보험-7bd138",
-      "title": "DB하이텍, 계열사 강남 부동산 간접투자 전환…감정평가·증액 내역엔 \"...",
-      "description": "약 650만 주, DB하이텍 160만 주, DB손해보험 420만 주, DB증권 212만 주와 비상장 계열사 지분을 담보로 제공했다. 동부제철이 2019년 KG그룹에 매각된 뒤에도 기존 채무가 남아 담보권은 유지됐으며, 김 창업회장이 2023년...",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889571",
-      "source": "www.gokorea.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T15:50:00+09:00"
-    },
-    {
-      "id": "DB증권-7bd138",
-      "title": "DB하이텍, 계열사 강남 부동산 간접투자 전환…감정평가·증액 내역엔 \"...",
-      "description": "약 650만 주, DB하이텍 160만 주, DB손해보험 420만 주, DB증권 212만 주와 비상장 계열사 지분을 담보로 제공했다. 동부제철이 2019년 KG그룹에 매각된 뒤에도 기존 채무가 남아 담보권은 유지됐으며, 김 창업회장이 2023년...",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889571",
-      "source": "www.gokorea.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-17T15:50:00+09:00"
-    },
-    {
       "id": "DB하이텍-7bd138",
       "title": "DB하이텍, 계열사 강남 부동산 간접투자 전환…감정평가·증액 내역엔 \"...",
       "description": "경기도 부천에 본사를 둔 DB하이텍이 인공지능(AI) 데이터센터 신사업을 추진하면서 계열사 소유의 서울 강남 부동산 취득 방식을 펀드 간접투자로 변경하고 투입 자금을 1천600억원으로 늘렸다. 본업인 반도체...",
@@ -678,12 +1893,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T15:46:00+09:00"
     },
     {
-      "id": "DB손해보험-5768ae",
+      "id": "DB하이텍-5768ae",
       "title": "삼성화재·티씨케이 폭주…반도체·금융주 맞물린 밸류업 몸값 재평가",
-      "description": "DB손해보험과 메리츠금융지주, 미래에셋증권도 상승했다. 증권업종에서는 키움증권과 삼성증권, 한국금융지주가 오름세를 보였고, 신한지주와 KB금융, JB금융지주, 하나금융지주도 상승 흐름을 이어갔다. 반면...",
+      "description": "DB하이텍과 솔브레인, 동진쎄미켐, 한솔케미칼도 오름세를 보였다. LG이노텍과 솔루스첨단소재, 이녹스첨단소재는 서로 다른 주가 흐름을 나타냈다. LG이노텍과 솔루스첨단소재는 상승했지만 이녹스첨단소재는...",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515309",
       "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB손해보험",
+      "subsidiary": "DB하이텍",
       "publishedAt": "2026-12-17T15:42:00+09:00"
     },
     {
@@ -696,15 +1911,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T15:42:00+09:00"
     },
     {
-      "id": "DB하이텍-5768ae",
-      "title": "삼성화재·티씨케이 폭주…반도체·금융주 맞물린 밸류업 몸값 재평가",
-      "description": "DB하이텍과 솔브레인, 동진쎄미켐, 한솔케미칼도 오름세를 보였다. LG이노텍과 솔루스첨단소재, 이녹스첨단소재는 서로 다른 주가 흐름을 나타냈다. LG이노텍과 솔루스첨단소재는 상승했지만 이녹스첨단소재는...",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515309",
-      "source": "www.pinpointnews.co.kr",
-      "subsidiary": "DB하이텍",
-      "publishedAt": "2026-12-17T15:42:00+09:00"
-    },
-    {
       "id": "DB증권-6fc0f2",
       "title": "[특징주] 해약환급금준비금 제도 완화 관측에 보험주 강세 마감(종합)",
       "description": "이병건 DB증권 연구원(리서치센터장)은 \"현행 제도는 '신계약비를 회수하기 전엔 배당하지 말라'는 장치 역할을 해왔으나, 하한을 두면 이 장치가 없어져 보험계약마진(CSM) 상각 이익이 배당가능 이익으로 쌓인다\"면서...",
@@ -712,15 +1918,6 @@ const NEWS_DATA = {
       "source": "www.yna.co.kr",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-17T15:38:00+09:00"
-    },
-    {
-      "id": "DB손해보험-9cd1b2",
-      "title": "금융위, 보험사 해약환급금준비금 완화 추진…\"배당 늘지만 보호 약화 ...",
-      "description": "49% 오른 56만2,000원에 거래를 마쳤다. 삼성생명은 6.72% 오른 26만2,000원, DB손해보험은 5.52%, 한화생명은 5.02% 상승했다. 금융위가 배당 확대와 계약자 보호 사이에서 어떤 균형점을 찾을지 주목된다.",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889605",
-      "source": "www.gokorea.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T15:36:00+09:00"
     },
     {
       "id": "DB증권-9cd1b2",
@@ -738,15 +1935,6 @@ const NEWS_DATA = {
       "url": "https://n.news.naver.com/mnews/article/018/0006427100?sid=101",
       "source": "www.edaily.co.kr",
       "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T15:34:00+09:00"
-    },
-    {
-      "id": "DB저축은행-a08439",
-      "title": "DB하이텍, AI 데이터센터 투자 구조 변경… 부동산펀드에 1600억원 출자",
-      "description": "앞서 DB하이텍은 지난달 계열사인 DB저축은행이 보유한 신사동 일대 2247.9㎡ 규모의 토지와 건물을 취득해 추론용 엣지 AI 데이터센터를 구축하겠다는 계획을 발표했다. 대규모 AI 모델 학습에 특화된 데이터센터와 달리...",
-      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364591",
-      "source": "www.biztribune.co.kr",
-      "subsidiary": "DB저축은행",
       "publishedAt": "2026-12-17T15:34:00+09:00"
     },
     {
@@ -894,15 +2082,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T15:00:00+09:00"
     },
     {
-      "id": "DB손해보험-d1f5ff",
-      "title": "보험사 해약환급금준비금 개편… '주주환원·계약자 보호' 사이 고민",
-      "description": "손해보험사 중에서는 삼성화재가 5조6972억원, DB손해보험이 5조5355억원을 적립하고 있다. 주요 보험사들이 3조원에서 7조원대에 이르는 자금을 준비금으로 적립하고 있다. 해약환급금준비금 규모 역시 증가하는 추세다....",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032391",
-      "source": "www.m-i.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T14:56:00+09:00"
-    },
-    {
       "id": "DB증권-d1f5ff",
       "title": "보험사 해약환급금준비금 개편… '주주환원·계약자 보호' 사이 고민",
       "description": "이병건 DB증권 리서치센터장은 \"하한을 두면 이 장치가 없어져 보험계약마진(CSM) 상각 이익이 배당가능 이익으로 쌓인다\"면서 \"신계약을 많이 팔수록 배당가능 이익이 늘어날 수 있다\"라고 분석했다. 반면 제도 개편이...",
@@ -937,15 +2116,6 @@ const NEWS_DATA = {
       "source": "news.tf.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-17T14:52:00+09:00"
-    },
-    {
-      "id": "DB증권-983796",
-      "title": "DB자산운용, 전주사무소 개소…국민연금과 협력 확대",
-      "description": "소통을 강화해 신뢰받는 협력 관계를 구축하고, 전주가 글로벌 금융 중심지로 성장하는 데 기여하겠다\"고 밝혔다. 한편 DB자산운용은 DB그룹의 금융 계열사로 DB증권이 지분 100%를 보유한 자회사다.",
-      "url": "https://n.news.naver.com/mnews/article/003/0014390197?sid=101",
-      "source": "www.newsis.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-17T14:44:00+09:00"
     },
     {
       "id": "DB자산운용-983796",
@@ -1065,21 +2235,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T14:08:00+09:00"
     },
     {
-      "id": "DB손해보험-9bf0c5",
+      "id": "DB증권-9bf0c5",
       "title": "배당 확대?..삼성생명·삼성화재·한화생명·현대해상 '장중 급등'",
-      "description": "같은 시각 손해보험사 중에선 삼성화재(+7.53%), 현대해상(+16.43%), DB손해보험(+5.46%), 한화손해보험(+12.25%), 흥국화재(+3.53%) 등이 급등세로 움직이는 중이다. 금융권에 따르면 금융위원회는 연내 해약환급금준비금 적립...",
+      "description": "이병건 DB증권 리서치센터장은 \"현행 제도는 '신계약비를 회수하기 전엔 배당하지 말라'는 장치 역할을 해왔으나, 하한을 두게 되면 보험계약마진(CSM) 상각 이익이 배당가능 이익으로 쌓이게 된다\"면서 \"신계약을...",
       "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174116",
       "source": "www.choicenews.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T14:06:00+09:00"
-    },
-    {
-      "id": "DB손해보험-0e0840",
-      "title": "동양생명, 소비자보호 강화 공언 '무색'...금감원 평가서 나홀로 '양호'...",
-      "description": "'양호'를 받은 곳은 DB생명과 DB손해보험뿐이었다. 다만 8개 세부 평가 항목에서 모두 '보통'을 기록한 보험사는 동양생명이 유일했다. 동양생명으로선 종합등급을 유지하고도 자체 목표에서 오히려 멀어진 셈이다....",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=357817",
-      "source": "www.greened.kr",
-      "subsidiary": "DB손해보험",
+      "subsidiary": "DB증권",
       "publishedAt": "2026-12-17T14:06:00+09:00"
     },
     {
@@ -1092,15 +2253,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T14:06:00+09:00"
     },
     {
-      "id": "DB증권-9bf0c5",
-      "title": "배당 확대?..삼성생명·삼성화재·한화생명·현대해상 '장중 급등'",
-      "description": "이병건 DB증권 리서치센터장은 \"현행 제도는 '신계약비를 회수하기 전엔 배당하지 말라'는 장치 역할을 해왔으나, 하한을 두게 되면 보험계약마진(CSM) 상각 이익이 배당가능 이익으로 쌓이게 된다\"면서 \"신계약을...",
-      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174116",
-      "source": "www.choicenews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-17T14:06:00+09:00"
-    },
-    {
       "id": "DB생명-60bf7c",
       "title": "DB생명, 보험 가입부터 민원처리까지 소비자 보호…실태평가 2회 연속 '...",
       "description": "DB생명은 2022년에 이어 생명보험사 최초로 2회 연속 양호 등급을 받았으며 올해 평가 대상 생명보험사 중에서도 유일하게 해당 등급을 획득했다. 소비자의 목소리를 경영에 전달하는 소통체계도 우수사례로 선정됐다....",
@@ -1108,15 +2260,6 @@ const NEWS_DATA = {
       "source": "www.e-science.co.kr",
       "subsidiary": "DB생명",
       "publishedAt": "2026-12-17T14:02:00+09:00"
-    },
-    {
-      "id": "DB손해보험-36be38",
-      "title": "[특징주] 해약환급금준비금 완화 기대에…현대해상·한화손보 '강세'",
-      "description": "이밖에 보험주로 묶이는 ▲삼성화재(7.72%) ▲DB손해보험(5.71%) ▲삼성화재우(4.20%) 등도 일제히 오름세를 보이고 있다. 금융권에 따르면 금융위원회는 연내 해햑환급금준비금 제도 완화 방안을 발표할 예정으로...",
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=907148",
-      "source": "www.newsworks.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-17T14:00:00+09:00"
     },
     {
       "id": "DB증권-36be38",
@@ -1362,12 +2505,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-17T11:02:00+09:00"
     },
     {
-      "id": "DB손해보험-11c180",
+      "id": "DB증권-11c180",
       "title": "[특징주] 한화손해보험, 당국 배당 규제 완화 추진에 손해보험 테마 1위...",
-      "description": "테마 내에서 배당 규제 완화 기대감과 함께 최근 2년 연속 결산배당 미실시 배경 등이 부각된 주도주 현대해상이 15.65% 급등하며 업종 분위기를 이끄는 가운데, 한화손해보험을 비롯해 삼성화재(5.60%), DB손해보험(4.06...",
+      "description": "반면 이병건 DB증권 리서치센터장은 시가부채에 하한을 설정하면 보험계약마진(CSM) 상각이익이 배당가능이익으로 축적돼 신계약 판매를 확대할 유인이 커질 수 있다며, 기존 신계약비 부담에 법인세 납부와 배당금...",
       "url": "https://www.widedaily.com/news/articleView.html?idxno=306565",
       "source": "www.widedaily.com",
-      "subsidiary": "DB손해보험",
+      "subsidiary": "DB증권",
       "publishedAt": "2026-12-17T11:00:00+09:00"
     },
     {
@@ -1385,15 +2528,6 @@ const NEWS_DATA = {
       "description": "이병건 DB증권 리서치센터장은 “현행 제도는 ‘신계약비를 회수하기 전엔 배당하지 말라’는 장치 역할을 해왔으나, 하한을 두면 이 장치가 없어져 보험계약마진(CSM) 상각 이익이 배당가능 이익으로 쌓인다”며...",
       "url": "https://www.m-economynews.com/news/article.html?no=74510",
       "source": "www.m-economynews.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-17T11:00:00+09:00"
-    },
-    {
-      "id": "DB증권-11c180",
-      "title": "[특징주] 한화손해보험, 당국 배당 규제 완화 추진에 손해보험 테마 1위...",
-      "description": "반면 이병건 DB증권 리서치센터장은 시가부채에 하한을 설정하면 보험계약마진(CSM) 상각이익이 배당가능이익으로 축적돼 신계약 판매를 확대할 유인이 커질 수 있다며, 기존 신계약비 부담에 법인세 납부와 배당금...",
-      "url": "https://www.widedaily.com/news/articleView.html?idxno=306565",
-      "source": "www.widedaily.com",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-17T11:00:00+09:00"
     },
