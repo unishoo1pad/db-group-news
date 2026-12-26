@@ -1,7 +1,97 @@
-// 자동 생성 파일 — 2026-12-26
+// 자동 생성 파일 — 2026-12-27
 const NEWS_DATA = {
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "articles": [
+    {
+      "id": "DB저축은행-b97b4e",
+      "title": "[아듀 2026] 전 국민이 해킹 대상… 줄줄이 뚫린 금융권",
+      "description": "하나·OK·DB저축은행도 피해를 봤다. 상상인플러스저축은행은 고객 계좌번호와 통장 비밀번호 4자리까지 유출됐다. 해킹 피해가 전 업권으로 번지면서 금융당국과 유관기관도 대책을 잇달아 내놓고 있다. 금감원은...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003094",
+      "source": "it.chosun.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-27T06:30:00+09:00"
+    },
+    {
+      "id": "DB저축은행-e66f3f",
+      "title": "12개월 최고 연 6.00%…청주저축은행 '단비 정기적금'[이주의 저축은행...",
+      "description": "DB저축은행의 'DB행복씨앗적금'과 'M-DB행복씨앗적금'은 기본금리 4.00%에 최고 6.00%, 고려저축은행의 '자녀와 행복 PLUS 정기 적금'은 기본금리 3.00%에 최고 6.00%, 웰컴저축은행의 '웰뱅 든든적금'은 기본금리 2.00%에...",
+      "url": "https://www.fntimes.com/html/view.php?ud=2026122600164062477c96e79780_18",
+      "source": "www.fntimes.com",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2026-12-27T06:02:00+09:00"
+    },
+    {
+      "id": "DB증권-75fb41",
+      "title": "DB증권·한양증권·IBK투자증권, 주식파생 시장조성 합류…신한투자증권...",
+      "description": "한국거래소, 시장조성 증권사 19곳서 21곳으로 확대 375개 상품 유동성 공급…신규 수익원 확보·위험관리 과제 DB증권과 한양증권, IBK투자증권이 내년부터 주식·주가지수 파생상품 시장조성에 새로 참여한다. 올해...",
+      "url": "https://sateconomy.co.kr/news/view/1065545644377420",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-27T02:00:00+09:00"
+    },
+    {
+      "id": "DB증권-ad5d85",
+      "title": "DB증권, 내년 주식·주가지수 파생상품 시장조성자 신규 참여",
+      "description": "한양·IBK투자증권도 합류…21개 증권사 375개 상품 담당 매수·매도 호가 상시 제시해 거래 활성화 ▲ DB증권 [토요경제] DB증권(대표 곽봉석)이 내년부터 주식·주가지수 파생상품 시장조성자로 참여해 파생상품 사업...",
+      "url": "https://sateconomy.co.kr/news/view/1065542395293191",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-27T01:02:00+09:00"
+    },
+    {
+      "id": "DB증권-d8adea",
+      "title": "미래에셋·삼성·NH·한국투자증권 등 고객 주총 정보 제공 의무화 추진",
+      "description": "한화투자증권, 교보증권, 현대차증권, 우리투자증권, 유안타증권, 유진투자증권, DB증권, 신영증권, SK증권, LS증권, IBK투자증권, BNK투자증권, iM증권, 다올투자증권, 부국증권, 한양증권, 케이프투자증권, 상상인증권과...",
+      "url": "https://sateconomy.co.kr/news/view/1065621593390961",
+      "source": "sateconomy.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-26T23:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-918d7b",
+      "title": "커지는 해킹·정보유출…5대 손보사 사이버보험료 ↑",
+      "description": "26일 보험업계에 따르면 1~11월 5개 대형 손해보험사(삼성화재·KB손해보험·DB손해보험·현대해상·메리츠화재)의 개인형을 제외한 사이버보험 원수보험료는 597억원으로 집계됐다. 이는 지난해 연간 보험료(525억원)를...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898471",
+      "source": "www.hansbiz.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-26T11:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-adff6a",
+      "title": "현대해상·한화손해보험 2%대 하락…손해보험주 약세 우위, 흥국화재 1%...",
+      "description": "DB손해보험(005830)은 175,000원으로 1,400원(0.79%) 내린 뒤 애프터마켓에서 175,700원으로 700원(0.40%) 하락했다. 롯데손해보험(000400)은 2,660원으로 20원(0.75%) 밀린 뒤 애프터마켓에서도 2,660원으로 변동이...",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=639298",
+      "source": "www.cbci.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-26T11:26:00+09:00"
+    },
+    {
+      "id": "DB증권-7b9b99",
+      "title": "\"20% 뛰었다\" 산타 찾아온 이 업종...반도체주는 울었다[김근희의 증시...",
+      "description": "남주신 DB증권 연구원은 \"자동차주를 끌어올린 것은 로봇\"이라며 \"내년에는 1월 CES 로봇 발표, 2월 초 그룹사 자율주행 전략 공개 발표 등이 추가적인 주가 상승 모멘텀으로 작용할 것\"이라고 전망했다....",
+      "url": "https://n.news.naver.com/mnews/article/008/0005460345?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-26T09:30:00+09:00"
+    },
+    {
+      "id": "DB손해보험-6415a3",
+      "title": "[보험사 이모저모] 보험중개사, 거세지는 '손해보험 쏠림' 흐름",
+      "description": "실제로 삼성화재·DB손해보험·현대해상·KB손해보험·메리츠화재 등 국내 주요 손보사 5곳의 올해 1~9월 기업성 사이버보험 원수보험료는 522억1천639만원으로 전년 동기보다 39.8% 늘었다. 현대해상의 경우 국내 선박...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451346",
+      "source": "news.einfomax.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-26T09:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-e57fbd",
+      "title": "엔비디아 GPU 사들이는 보험사들…해킹대응부터 AI비서까지",
+      "description": "DB손해보험도 2019년부터 GPU를 직접 구매하기 시작했다. 다만 최근에는 보험사들이 GPU를 바라보는 관점이 달라지고 있다. 과거에는 방대한 데이터를 분석해 위험을 예측하거나 특정 업무의 효율성을 높이는 데 초점을...",
+      "url": "https://n.news.naver.com/mnews/article/008/0005460337?sid=101",
+      "source": "www.mt.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-26T08:10:00+09:00"
+    },
     {
       "id": "DB손해보험-0b28fa",
       "title": "진단비 한 번으론 부족… 손보사, 반복 보장 확대",
