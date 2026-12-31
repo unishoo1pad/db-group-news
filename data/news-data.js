@@ -1,15 +1,276 @@
-// 자동 생성 파일 — 2026-12-31
+// 자동 생성 파일 — 2027-01-01
 const NEWS_DATA = {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "articles": [
     {
-      "id": "DB증권-44c48a",
-      "title": "[인사] DB증권, 최종천 WM·지원 총괄 선임…각자대표 체제 추진",
-      "description": "DB증권(대표이사 곽봉석)은 최종천 전 DB자산운용 CFO를 WM·지원 총괄(부사장)로 신규 선임했다고 30일 밝혔다. 최종천 DB증권 WM·지원 총괄. [사진=DB증권] DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석...",
-      "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204904",
-      "source": "www.thevaluenews.co.kr",
+      "id": "DB저축은행-2e7612",
+      "title": "[통장잔GO] 30만원·연 7%, 2억원·연 3.3%…새해 여윳돈 어디 파킹통장...",
+      "description": "DB저축은행은 파킹통장 상품인 ‘드림빅 보통예금’에서 최고금리를 받을 수 있는 한도를 1억원에서 2억원으로 늘렸다. 급여이체나 카드 실적 같은 조건 없이 2억원까지 연 3.3%를 준다. 2억원을 1년간 넣어두면...",
+      "url": "https://n.news.naver.com/mnews/article/119/0003173101?sid=101",
+      "source": "www.dailian.co.kr",
+      "subsidiary": "DB저축은행",
+      "publishedAt": "2027-01-01T07:04:00+09:00"
+    },
+    {
+      "id": "DB증권-5c62f5",
+      "title": "AI, 글로벌 증시 키 플레이어…\"투자 경쟁에서 수익 증명으로\" [2027 증시...",
+      "description": "DB증권 이진경 연구원은 'AI CapEx 전망 하향 조정의 현실화' 리포트에서 \"CapEx 감속에 따른 이익 하향 위험은 물량보다 가격에 집중한다\"며 \"하이퍼스케일러와 전략, 냉각 업종을 상대적으로 선호한다\"고 설명했다....",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612312159593638179ad43907_18",
+      "source": "www.fntimes.com",
       "subsidiary": "DB증권",
-      "publishedAt": "2026-12-31T08:40:00+09:00"
+      "publishedAt": "2027-01-01T06:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-49639a",
+      "title": "삼성화재·DB손보, 해외 특화보험에 33억달러 투입…장기 수익은 '불투명...",
+      "description": "DB손해보험이 미국 포테그라를 인수한 데 이어 삼성화재가 올해 영국 캐노피우스의 경영권을 넘겨받으면 두 회사가 해외 특화보험사 인수에 투입하는 돈이 33억달러를 넘어선다. 두 보험사가 진출한 미국과...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519517",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-c692cc",
+      "title": "日 도쿄해상, 美 보험사 인수 뒤 수익 3분의 2 해외서 얻는다",
+      "description": "보험연구원은 해외 특화보험사 인수에 나선 DB손해보험과 삼성화재도 현지 경영진의 자율성을 보장하면서 자회사의 전문성을 그룹 차원에서 활용할 방안을 마련해야 한다고 제안했다.",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519489",
+      "source": "www.pinpointnews.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "id": "DB증권-47fec2",
+      "title": "2027년 증시는 'AI 2막'이자 '오디세이'…센터장 24인의 키워드",
+      "description": "이병건 DB증권 리서치센터장은 사실에 근거해 진리를 탐구한다는 뜻의 '실사구시'를 꼽았다. AI 산업의 장기 성장 스토리는 이어지겠지만 기대감보다는 기업이익과 현금흐름, 실적의 지속성이 기업가치를 결정하는 기준이...",
+      "url": "https://n.news.naver.com/mnews/article/421/0009375945?sid=101",
+      "source": "www.news1.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "id": "DB증권-98d22f",
+      "title": "\"4천피 추락 가능\" \"반도체 실적 확인시 1만피\"…증권가도 엇갈려",
+      "description": "반면 이병건 DB증권 리서치센터장은 '상고하저'를 예상했다. 그는 \"상반기에는 과도한 밸류에이션 조정의 정상화, 국내 자본시장 제도 개선 효과 등으로 반등할 것\"이라며 \"하반기에는 메모리 공급 확대에 따른 가격 조정...",
+      "url": "https://n.news.naver.com/mnews/article/421/0009375928?sid=101",
+      "source": "www.news1.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2027-01-01T06:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-ddc4b7",
+      "title": "[2026 보험업권 10대 뉴스] 성장의 방식도, 경쟁의 기준도 달라졌다",
+      "description": "DB손해보험(대표 정종표)은 지난해 9월 미국 특화보험사 포테그라 지분 100%를 16억5000만달러(계약 당시 약 2조3000억원)에 인수하는 계약을 체결하고 지난 5월 인수 절차를 마무리했다. 국내 보험사 최초의 미국 보험사...",
+      "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143748",
+      "source": "www.newslock.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T18:58:00+09:00"
+    },
+    {
+      "id": "DB증권-377a77",
+      "title": "IB 흔들리고 WM도 주춤…DB증권, 투톱 승부수",
+      "description": "아시아투데이 김소라 기자 = DB증권이 창립 이래 처음으로 각자대표 체제 전환을 추진한다. 그동안 실적을 견인해 온 기업금융(IB) 부문이 적자로 돌아선 데다 자산관리(WM) 부문마저 증시 조정 여파로 수익성이 크게...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012372",
+      "source": "www.asiatoday.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T18:00:00+09:00"
+    },
+    {
+      "id": "DB자산운용-377a77",
+      "title": "IB 흔들리고 WM도 주춤…DB증권, 투톱 승부수",
+      "description": "두 사업부문의 합산 영업이익이 불과 두 분기 만에 95% 급감한 만큼 경영 권한을 나눠 맡게 될 두 사람의 수익성 회복 성과에 관심이 쏠린다.31일 금융투자업계에 따르면 DB증권은 전날 최종천 전 DB자산운용...",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012372",
+      "source": "www.asiatoday.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-31T18:00:00+09:00"
+    },
+    {
+      "id": "DB증권-383507",
+      "title": "코로나 백신 '스카이코비원' 허가 반납한 SK바이오사이언스… 실적 반등...",
+      "description": "이명선 DB증권 연구원은 지난 11월 30일 발간한 보고서에서 \"(GBP410) 백신의 임상 성공률은 다른 신약보다 높다는 점과 영유아·소아 백신의 강자인 사노피와 개발 및 상업화를 한다는 점\"을 긍정적으로 평가했다....",
+      "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527333",
+      "source": "www.ilyoseoul.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T17:32:00+09:00"
+    },
+    {
+      "id": "DB증권-495a9b",
+      "title": "DB증권, 곽봉석·최종천 각자대표 체제로…WM 경쟁력 강화 시험대",
+      "description": "DB증권이 곽봉석 단독대표 체제에서 곽봉석·최종천 각자대표 체제로 바뀐다. 사업 부문별 전문성과 책임경영을 강화하려는 DB그룹의 결정으로, 최 내정자가 맡을 자산관리(WM) 부문의 경쟁력을 얼마나...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197292",
+      "source": "www.wikileaks-kr.org",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T17:02:00+09:00"
+    },
+    {
+      "id": "DB자산운용-495a9b",
+      "title": "DB증권, 곽봉석·최종천 각자대표 체제로…WM 경쟁력 강화 시험대",
+      "description": "31일 금융투자업계에 따르면 DB증권은 최근 인사를 통해 최종천 DB자산운용 CFO를 WM·지원 총괄(부사장)으로 내정해 각자대표 체제 전환을 공식화했다. 곽봉석·최종천 각자대표 체제는 내년 3월 주총과 이사회를 거쳐...",
+      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197292",
+      "source": "www.wikileaks-kr.org",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-31T17:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-19a9e5",
+      "title": "[보험업계기상도]한화생명·DB손보 ‘맑음’…민원처리·주주환원 성과",
+      "description": "한화생명 민원처리 단축·DB손보 자사주 소각 완료 현대해상 법률서비스 협약·KB손보 군보험 적격심사 한화생명이 신속민원 처리기간을 줄인 성과를 공개하고 DB손해보험은 자사주 소각을 마쳤다. 12월 다섯째주...",
+      "url": "https://www.nspna.com/news/?mode=view&newsid=842947",
+      "source": "www.nspna.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T16:40:00+09:00"
+    },
+    {
+      "id": "DB손해보험-591eec",
+      "title": "김철회 NH농협손보 대표 취임…현장경영·수익성·AI 혁신 정조준",
+      "description": "삼성화재와 DB손해보험, 현대해상, KB손해보험 등 주요 손해보험사 역시 최근 사업 전략과 조직 개편을 통해 장기·자동차보험의 손해율 관리를 강화하는 한편, 인수심사(언더라이팅)와 보상 청구 과정에 생성형 AI와...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=221822",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T16:04:00+09:00"
+    },
+    {
+      "id": "DB손해보험-97950a",
+      "title": "연 4회→17회로 증가한 케이펫페어·메가주..회당 관람객은 감소",
+      "description": "DB손해보험, 메리츠화재, 현대해상, 삼성화재 등이 부스를 냈다.“전시 횟수보다 전시별 성과를 따질 때”전시가 늘면서 업체들은 전국의 소비자를 만날 기회를 얻었다. 동시에 어느 지역에, 몇 번 참가할지...",
+      "url": "https://www.dailyvet.co.kr/news/industry/310270",
+      "source": "www.dailyvet.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T15:52:00+09:00"
+    },
+    {
+      "id": "DB증권-d4a641",
+      "title": "美 합작공장 홀로서기 나선 K배터리…위기? 기회?",
+      "description": "안회수 DB증권 연구원은 23일 삼성SDI의 ESS 수주 확대와 신규 사업 진출 성과를 긍정적으로 평가하면서도 전기차 배터리 사업의 본격적인 실적 회복에는 시간이 필요하다고 분석했다. 대형 배터리 셀을 통한 원가...",
+      "url": "http://www.4th.kr/news/articleView.html?idxno=2125325",
+      "source": "www.4th.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T15:32:00+09:00"
+    },
+    {
+      "id": "DB손해보험-13f81b",
+      "title": "올해 영업 끝···손보사, 4분기 호실적 거둘까",
+      "description": "31일 금융정보업체 에프앤가이드에 따르면 삼성화재·DB손해보험·현대해상 등 주식시장에 상장된 대형 손보사의 올해 4분기 순이익 예상치의 합은 1조572억원이다. 지난해 4분기 4958억원과 비교하면 113% 급증한다는...",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426152",
+      "source": "www.sisajournal-e.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T15:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-fd7c7e",
+      "title": "[보험 규제 손질] 준비금 풀고, 수수료 조이고…손보 빅5 '사업비 시험대...",
+      "description": "신계약 확보 경쟁을 벌이고 있는 손보 빅5(삼성화재·DB손해보험·메리츠화재·KB손해보험·현대해상)는 준비금 부담이 완화되는 가운데 사업비 지출을 직접 관리해야 하는 과제를 안게 됐다. 30일 금융권에 따르면...",
+      "url": "https://dealsite.co.kr/articles/175557",
+      "source": "dealsite.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T15:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-4fcc2a",
+      "title": "[보험업 재편②] GA에 영업하는 보험사들…달라지는 수수료 경쟁",
+      "description": "한화생명과 삼성생명, 신한라이프, 삼성화재, DB손해보험, 현대해상 등이 자회사형 GA를 운영하고 있다. 그렇다고 외부 GA에 대한 의존도를 낮추기가 쉬운 일도 아니다. 자회사형 GA를 설립하더라도 설계사들에게 자사...",
+      "url": "https://www.smarttoday.co.kr/ko-kr/articles/115006",
+      "source": "www.smarttoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T14:34:00+09:00"
+    },
+    {
+      "id": "DB생명-c2ec97",
+      "title": "올해 생보사 배타적사용권 2배 증가…삼성생명·한화손보 업권 최다",
+      "description": "흥국생명과 라이나생명, DB생명, AIA생명은 각각 2건을 획득했다. 신한라이프와 동양생명은 각각 1건을 기록했다. 손보사 중에서는 한화손보가 7건으로 가장 많은 배타적사용권을 획득했다. 여성보험과 어린이보험...",
+      "url": "https://n.news.naver.com/mnews/article/003/0014417463?sid=101",
+      "source": "www.newsis.com",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-31T14:26:00+09:00"
+    },
+    {
+      "id": "DB증권-219cc0",
+      "title": "[기획] \"알아서 불려줘\" AI에 맡긴 내 돈…수고는 덜어도 위험은 그대로",
+      "description": "DB증권은 오픈API를 신청한 신규·휴면 고객에게 31일까지 국내주식 수수료를 0.01%로 우대한다. 거래가 늘면 증권사의 수수료 수입은 커지지만, 투자자에게는 그만큼 비용이 쌓인다. 일임형 연금 서비스도 비용에서...",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612300077",
+      "source": "www.sentv.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T14:14:00+09:00"
+    },
+    {
+      "id": "DB손해보험-faa546",
+      "title": "[2026 포용금융 결산] ㊦ 폭염·휴업·금융사기까지···사각지대 메우...",
+      "description": "DB손해보험·현대해상·한화손해보험·NH농협손해보험도 참여했다. 대상은 공사비 1억원 이상 공공공사 현장에서 일하는 건설근로자 퇴직공제에 가입한 일용직 노동자다. 오전에 4시간 이상 근무하고, 오후 1시 이전...",
+      "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262856",
+      "source": "www.womaneconomy.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T13:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-91f3b8",
+      "title": "[2027 금융 대전환⑥] IFRS18 도입…보험사 영업이익 판도 달라진다",
+      "description": "DB손해보험의 3분기 누적 투자손익은 9,044억원으로 전년 동기 대비 11.7% 감소했고, 메리츠화재도 7,425억원으로 20.1% 줄었다. 현대해상의 투자손익은 780억원으로 76.1% 감소했다. 한화생명은 환율과 주식시장 변동 등에...",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220564",
+      "source": "www.srtimes.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T12:06:00+09:00"
+    },
+    {
+      "id": "DB증권-9de754",
+      "title": "사업 다각화에 '투톱' 내세우는 증권사들…2027년 전문·책임경영 강화",
+      "description": "31일 금융투자업계에 따르면 올해 단독대표에서 각자대표 체제로 전환했거나 전환을 추진 중인 증권사는 NH투자증권, 신영증권, 하나증권, 신한투자증권, DB증권 등 5곳이다. 지난해 말 국내 대형 증권사 10곳 가운데...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=359141",
+      "source": "www.greened.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T11:24:00+09:00"
+    },
+    {
+      "id": "DB손해보험-d229b5",
+      "title": "[인사] DB손해보험·DB생명",
+      "description": "◇ 부사장 승진 ▲ 신사업부문 심재철 ◇ 부문장·실장 승진 ▲ 전략사업부문 현열석 ▲ 개인사업부문 송민호 ◇ 상무 승진 ▲ 법인2사업본부 이민우 ▲ 충청호남사업본부 박정호 ▲ 부산사업본부 김승철...",
+      "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75254",
+      "source": "www.babytimes.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2026-12-31T11:00:00+09:00"
+    },
+    {
+      "id": "DB생명-d229b5",
+      "title": "[인사] DB손해보험·DB생명",
+      "description": "◇ 부사장 승진 ▲ 신사업부문 심재철 ◇ 부문장·실장 승진 ▲ 전략사업부문 현열석 ▲ 개인사업부문 송민호 ◇ 상무 승진 ▲ 법인2사업본부 이민우 ▲ 충청호남사업본부 박정호 ▲ 부산사업본부 김승철...",
+      "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75254",
+      "source": "www.babytimes.co.kr",
+      "subsidiary": "DB생명",
+      "publishedAt": "2026-12-31T11:00:00+09:00"
+    },
+    {
+      "id": "DB증권-97964b",
+      "title": "[증권가H] 거래소, 내달 4일 개장식…주식 정규장 10시 시작 등",
+      "description": "◆ DB증권은 최종천 전 DB자산운용 CFO를 WM·지원 총괄(부사장)로 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표(본사영업·리스크관리 총괄)와 최 부사장(WM·지원 총괄)의...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900161",
+      "source": "www.hansbiz.co.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2026-12-31T10:28:00+09:00"
+    },
+    {
+      "id": "DB자산운용-97964b",
+      "title": "[증권가H] 거래소, 내달 4일 개장식…주식 정규장 10시 시작 등",
+      "description": "◆ DB증권은 최종천 전 DB자산운용 CFO를 WM·지원 총괄(부사장)로 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표(본사영업·리스크관리 총괄)와 최 부사장(WM·지원 총괄)의...",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900161",
+      "source": "www.hansbiz.co.kr",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2026-12-31T10:28:00+09:00"
+    },
+    {
+      "id": "DB하이텍-461d1d",
+      "title": "DB하이텍 개발 이미지 센서 특허, 美서 애플과 소송전",
+      "description": "DB하이텍과 팅크웨어가 과거 개발한 이미지센서 및 무선통신 관련 특허가 미국에서 애플을 상대로 한 특허권 침해 소송에 활용되고 있는 것으로 확인됐다. 애플이 해당 특허들의 유효성에 문제를 제기하며 미국...",
+      "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603302",
+      "source": "www.autodaily.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-31T09:56:00+09:00"
+    },
+    {
+      "id": "DB하이텍-266f72",
+      "title": "팅크웨어, 애플 특허료 수백억 기대…美 기업과 로봇 시장 진출",
+      "description": "나머지 1건은 동부하이텍(현 DB하이텍)에서 유래한 이미지센서 화질 개선 관련 특허(US 8129809)다. 팅크웨어가 과거 보유했던 특허는 메신저 기반 위치정보 공유 기술(US 8483948)과 무선통신 기반 콘텐츠 연동 기술(US 8996708)...",
+      "url": "https://dealsite.co.kr/articles/175593",
+      "source": "dealsite.co.kr",
+      "subsidiary": "DB하이텍",
+      "publishedAt": "2026-12-31T09:02:00+09:00"
     },
     {
       "id": "DB자산운용-44c48a",
@@ -57,15 +318,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-31T07:02:00+09:00"
     },
     {
-      "id": "DB손해보험-e32ef0",
-      "title": "[기획] 올해 보험사 배타적사용권 살펴보니…한화손보·삼성생명 1위",
-      "description": "지난해 1위였던 DB손해보험은 2건을 얻었다. 삼성화재, 현대해상, 흥국화재도 각각 2건을 기록했다. 생보사 중에서는 삼성생명이 7건으로 1위를 차지했다. 삼성생명은 가족건강보험과 퇴직연금 상장지수펀드(ETF), 암 치료...",
-      "url": "http://www.newswatch.kr/news/articleView.html?idxno=82523",
-      "source": "www.newswatch.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-31T06:00:00+09:00"
-    },
-    {
       "id": "DB생명-e32ef0",
       "title": "[기획] 올해 보험사 배타적사용권 살펴보니…한화손보·삼성생명 1위",
       "description": "흥국생명과 라이나생명, DB생명, AIA생명이 각각 2건을 획득했다. 신한라이프와 동양생명은 각각 1건을 기록했다. 한화손해보험과 삼성생명은 고객에게 도움이 될 수 있는 상품을 확대하며 경쟁력을 강화해 나갈...",
@@ -102,15 +354,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T23:10:00+09:00"
     },
     {
-      "id": "DB증권-8fd070",
-      "title": "[12월30일 인사종합] 행정안전부 외",
-      "description": "김광훈 ◆DB증권·DB자산운용 ◇ DB증권 [임원 선임] <총괄(부사장)> △ WM·지원 총괄 최종천 [보임] <부문장> △ WM부문장 김태수 <본부장> △ 2지역본부장 서경훈 △ IB2본부장 강명복 △ 고객자산운용센터장 정유진 <지점장...",
-      "url": "https://n.news.naver.com/mnews/article/029/0003067151?sid=102",
-      "source": "www.dt.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T22:56:00+09:00"
-    },
-    {
       "id": "DB자산운용-8fd070",
       "title": "[12월30일 인사종합] 행정안전부 외",
       "description": "김광훈 ◆DB증권·DB자산운용 ◇ DB증권 [임원 선임] <총괄(부사장)> △ WM·지원 총괄 최종천 [보임] <부문장> △ WM부문장 김태수 <본부장> △ 2지역본부장 서경훈 △ IB2본부장 강명복 △ 고객자산운용센터장 정유진 <지점장...",
@@ -138,15 +381,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T21:54:00+09:00"
     },
     {
-      "id": "DB증권-de83d4",
-      "title": "[인사] 교육부 외",
-      "description": "상무 DB증권·DB자산운용 ◆임원 선임 △WM·지원 총괄 최종천 ◆보임 △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 ◆전보 △고객자산부문장 이병진 ◆임원 선임...",
-      "url": "https://n.news.naver.com/mnews/article/022/0004187036?sid=102",
-      "source": "www.segye.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T21:26:00+09:00"
-    },
-    {
       "id": "DB자산운용-de83d4",
       "title": "[인사] 교육부 외",
       "description": "DB증권·DB자산운용 ◆임원 선임 △WM·지원 총괄 최종천 ◆보임 △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 ◆전보 △고객자산부문장 이병진 ◆임원 선임 △경영지원부문장...",
@@ -154,15 +388,6 @@ const NEWS_DATA = {
       "source": "www.segye.com",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T21:26:00+09:00"
-    },
-    {
-      "id": "DB증권-b284e6",
-      "title": "DB증권, 곽봉석·최종천 각자대표 체제 추진",
-      "description": "DB증권이 단독대표 체제에서 각자대표 체제로 전환을 추진한다. 본사영업과 자산관리(WM) 부문의 역할을 구분해 사업별 전문성을 높이고 책임경영을 강화한다는 방침이다. DB증권은 최종천 전 DB자산운용...",
-      "url": "https://www.press9.kr/news/articleView.html?idxno=91284",
-      "source": "www.press9.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T20:40:00+09:00"
     },
     {
       "id": "DB자산운용-b284e6",
@@ -174,15 +399,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T20:40:00+09:00"
     },
     {
-      "id": "DB증권-b0cd55",
-      "title": "DB증권, WM·지원 총괄에 최종천 부사장 선임… 각자대표 체제 추진",
-      "description": "DB증권(대표이사 곽봉석)은 최종천 전 DB자산운용 CFO를 WM·지원 총괄 부사장으로 신규 선임했다고 30일 밝혔다. DB증권은 곽봉석 대표가 본사영업과 리스크관리를, 최 부사장이 WM과 지원 부문을 총괄하는 각자대표...",
-      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46937",
-      "source": "www.s-journal.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T19:32:00+09:00"
-    },
-    {
       "id": "DB자산운용-b0cd55",
       "title": "DB증권, WM·지원 총괄에 최종천 부사장 선임… 각자대표 체제 추진",
       "description": "DB증권(대표이사 곽봉석)은 최종천 전 DB자산운용 CFO를 WM·지원 총괄 부사장으로 신규 선임했다고 30일 밝혔다. DB증권은 곽봉석 대표가 본사영업과 리스크관리를, 최 부사장이 WM과 지원 부문을 총괄하는 각자대표...",
@@ -192,15 +408,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T19:32:00+09:00"
     },
     {
-      "id": "DB증권-1c5e30",
-      "title": "[인사] 교육부 ; 기후에너지환경부 ; 지식재산처 등",
-      "description": "윤정선◇HL에코텍◎승진<상무>▷유재언◇HL인재개발원◎승진<상무>▷유종헌◇만도브로제◎신규선임<상무보>▷이남훈 ◈DB증권◎선임<부사장>▷WM·지원 총괄 최종천◎전보<부문장>▷고객자산부문장 이병진...",
-      "url": "https://n.news.naver.com/mnews/article/015/0005371611?sid=102",
-      "source": "www.hankyung.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T18:19:00+09:00"
-    },
-    {
       "id": "DB자산운용-1c5e30",
       "title": "[인사] 교육부 ; 기후에너지환경부 ; 지식재산처 등",
       "description": "이병진 ◈DB자산운용◎선임<부문장>▷경영지원부문장(CFO) 김찬구 ◈교보증권◎승진<담당>▷크로스에셋담당 신정우▷투자금융담당 홍정권 ◎신임<담당>▷Equity영업담당 강승훈 ◈산은캐피탈◎승진<전무...",
@@ -208,15 +415,6 @@ const NEWS_DATA = {
       "source": "www.hankyung.com",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T18:19:00+09:00"
-    },
-    {
-      "id": "DB증권-870668",
-      "title": "DB證, 최종천 부사장 신규 선임…각자대표 체제 전환",
-      "description": "DB증권(016610)이 곽봉석 대표와 최종천(사진) 신임 부사장의 각자 대표 체제로 전환한다. DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄 부사장으로 신규 선임했다고 30일 밝혔다....",
-      "url": "https://n.news.naver.com/mnews/article/011/0004698173?sid=101",
-      "source": "www.sedaily.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T18:03:00+09:00"
     },
     {
       "id": "DB자산운용-870668",
@@ -246,15 +444,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T17:50:00+09:00"
     },
     {
-      "id": "DB증권-9ce50f",
-      "title": "12월31일 인사",
-      "description": "김광훈 ⊙ DB증권 ◇선임 <부사장> △WM·지원 총괄 최종천 ◇보임 △WM부문장 김태수 <본부장> △2지역 서경훈 △IB2 강명복 △고객자산운용센터장 정유진 <지점장> △목동금융센터장 윤태경 △부산〃 한정호 △전략금융팀장...",
-      "url": "https://n.news.naver.com/mnews/article/028/0002839263?sid=102",
-      "source": "www.hani.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:50:00+09:00"
-    },
-    {
       "id": "DB자산운용-9ce50f",
       "title": "12월31일 인사",
       "description": "신혜정 DB자산운용 ◇선임 △경영지원부문장(CFO) 김찬구 ⊙ 중흥토건 △부사장 정정길 △외주구매실 상무이사 대우 조연호 ⊙ HL그룹 ◇승진 HL만도 △수석부사장 배홍용 △부사장 김평용 △전무 김경래 남궁현 이병득...",
@@ -262,15 +451,6 @@ const NEWS_DATA = {
       "source": "www.hani.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T17:50:00+09:00"
-    },
-    {
-      "id": "DB증권-f31df8",
-      "title": "DB증권, 최종천 WM·지원 총괄 선임…각자대표 전환 추진",
-      "description": "최종천 DB증권 신임 WM·지원 총괄 부사장. 사진=DB증권 DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄 부사장으로 신규 선임했다고 30일 밝혔다. 회사는 분야별 전문성과 책임경영을 강화하기...",
-      "url": "http://www.bizwnews.com/news/articleView.html?idxno=157031",
-      "source": "www.bizwnews.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:46:00+09:00"
     },
     {
       "id": "DB자산운용-f31df8",
@@ -291,15 +471,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T17:44:00+09:00"
     },
     {
-      "id": "DB증권-576002",
-      "title": "[인사] DB증권",
-      "description": "◆DB증권 ▷총괄 △WM·지원 최종천 <보임> ▷부문장 △WM부문 김태수 ▷본부장 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 ▷지점장/팀장 △목동금융센터장 윤태경 △부산금융센터장...",
-      "url": "https://n.news.naver.com/mnews/article/215/0001278036?sid=101",
-      "source": "www.wowtv.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:44:00+09:00"
-    },
-    {
       "id": "DB자산운용-576002",
       "title": "[인사] DB증권",
       "description": "김동선 <전보> ▷부문장 △고객자산부문장 이병진 ▷지점장 △영업부장 공우진 △DB알파클럽센터장 이의현 △강남금융센터장 신혜정 ◆DB자산운용 <신규 선임> ▷부문장 △경영지원부문장(CFO) 김찬구",
@@ -307,15 +478,6 @@ const NEWS_DATA = {
       "source": "www.wowtv.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T17:44:00+09:00"
-    },
-    {
-      "id": "DB손해보험-a2169f",
-      "title": "보험업계 고객신뢰 회복 경쟁…민원 처리 단축부터 약관 개선까지",
-      "description": "DB손해보험은 외부 소비자보호 전문가를 소비자정책 자문위원으로 선임했다. 영업조직의 성과보상체계에서 소비자보호 관련 평가 지표의 비중도 확대했다. 보험 판매 실적뿐 아니라 소비자보호 활동을 임직원 평가에...",
-      "url": "http://www.4th.kr/news/articleView.html?idxno=2125263",
-      "source": "www.4th.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-30T17:42:00+09:00"
     },
     {
       "id": "DB생명-a2169f",
@@ -345,15 +507,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T17:40:00+09:00"
     },
     {
-      "id": "DB증권-d6a254",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◆DB증권 ◇부사장 ▲WM·지원총괄 최종천 <보임> ◇부문장 ▲WM부문장 김태수 ◇본부장 ▲2지역본부장 서경훈 ▲IB2본부장 강명복 ▲고객자산운용센터장 정유진 ◇지점장·팀장 ▲목동금융센터장 윤태경...",
-      "url": "https://www.econovill.com/news/articleView.html?idxno=762902",
-      "source": "www.econovill.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:36:00+09:00"
-    },
-    {
       "id": "DB자산운용-d6a254",
       "title": "[인사] DB증권·DB자산운용",
       "description": "김동선 <전보> ◇부문장 ▲고객자산부문장 이병진 ◇지점장 ▲영업부장 공우진 ▲DB알파클럽센터장 이의현 ▲강남금융센터장 신혜정 ◆DB자산운용 <임원 선임> ◇부문장 ▲경영지원부문장(CFO) 김찬구",
@@ -363,15 +516,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T17:36:00+09:00"
     },
     {
-      "id": "DB증권-a0d108",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "부문장 ▲ 고객자산부문장 이병진 ◇ 지점장 ▲ 영업부장 공우진 ▲ DB알파클럽센터장 이의현 ▲ 강남금융센터장 신혜정 ◆ 임원 선임 ◇ 부문장 ▲ 경영지원부문장(CFO) 김찬구 ※ 2027년 1월 1일자. 【 청년일보= 】",
-      "url": "https://www.youthdaily.co.kr/news/article.html?no=231832",
-      "source": "www.youthdaily.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:24:00+09:00"
-    },
-    {
       "id": "DB자산운용-a0d108",
       "title": "[인사] DB증권·DB자산운용",
       "description": "고객자산운용센터장 정유진 ◇ 지점장·팀장 ▲ 목동금융센터장 윤태경 ▲ 부산금융센터장 한정호 ▲ 전략금융팀장 김동선 ◆ 전보 ◇ 부문장 ▲ 고객자산부문장 이병진 ◇ 지점장 ▲ 영업부장 공우진 ▲ DB알파클...",
@@ -379,15 +523,6 @@ const NEWS_DATA = {
       "source": "www.youthdaily.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T17:24:00+09:00"
-    },
-    {
-      "id": "DB증권-d8e039",
-      "title": "DB증권, 최종천 부사장 선임…각자대표 체제 추진",
-      "description": "컨슈머타임스=김지훈 기자 | DB증권이 최종천 전 DB자산운용 CFO를 WM(자산관리)·지원 총괄(부사장)로 신규 선임하며 곽봉석 대표와 각자대표 체제로 전환을 추진한다. DB증권은 내년 1월 1일자 인사를 발표하며 이같은...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=733880",
-      "source": "www.cstimes.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:22:00+09:00"
     },
     {
       "id": "DB자산운용-d8e039",
@@ -405,24 +540,6 @@ const NEWS_DATA = {
       "url": "https://www.nspna.com/news/?mode=view&newsid=842948",
       "source": "www.nspna.com",
       "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-30T17:02:00+09:00"
-    },
-    {
-      "id": "DB증권-0a896d",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "□ DB증권 ◇임원 선임 △WM·지원 총괄 부사장 최종천 ◇보임 △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장 한정호...",
-      "url": "https://www.cstimes.com/news/articleView.html?idxno=733878",
-      "source": "www.cstimes.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:02:00+09:00"
-    },
-    {
-      "id": "DB증권-c0bf4a",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◇ DB증권 ▲ WM·지원 총괄 최종천 [보임] <부문장> ▲ WM부문장 김태수 <본부장> ▲ 2지역본부장 서경훈 ▲ IB2본부장 강명복 ▲ 고객자산운용센터장 정유진 <지점장/팀장> ▲ 목동금융센터장 윤태경 ▲ 부산금융센터장...",
-      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294994",
-      "source": "www.goodkyung.com",
-      "subsidiary": "DB증권",
       "publishedAt": "2026-12-30T17:02:00+09:00"
     },
     {
@@ -444,15 +561,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T17:02:00+09:00"
     },
     {
-      "id": "DB증권-7b8ed1",
-      "title": "[인사종합·30일] 기후에너지환경부·교육부·헌법재판소 등",
-      "description": "배병욱 ■ DB증권·DB자산운용 ◇DB증권 [임원 선임] <총괄(부사장)> ▲WM·지원 총괄 최종천 [보임] <부문장> ▲WM부문장 김태수 <본부장> ▲2지역본부장 서경훈 ▲IB2본부장 강명복 ▲고객자산운용센터장 정유진 <지점장/팀장...",
-      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249100",
-      "source": "www.safetimes.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T17:00:00+09:00"
-    },
-    {
       "id": "DB자산운용-7b8ed1",
       "title": "[인사종합·30일] 기후에너지환경부·교육부·헌법재판소 등",
       "description": "DB증권·DB자산운용 ◇DB증권 [임원 선임] <총괄(부사장)> ▲WM·지원 총괄 최종천 [보임] <부문장> ▲WM부문장 김태수 <본부장> ▲2지역본부장 서경훈 ▲IB2본부장 강명복 ▲고객자산운용센터장 정유진 <지점장/팀장...",
@@ -460,15 +568,6 @@ const NEWS_DATA = {
       "source": "www.safetimes.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T17:00:00+09:00"
-    },
-    {
-      "id": "DB증권-76d815",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "김동선 ◇ 전보 <부문장> △고객자산부문장 이병진 <지점장> △영업부장 공우진 △DB알파클럽센터장 이의현 △강남금융센터장 신혜정 [DB자산운용] ◇ 임원 선임 <부문장> △경영지원부문장(CFO) 김찬구",
-      "url": "https://www.ngetnews.com/news/articleView.html?idxno=557574",
-      "source": "www.ngetnews.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:58:00+09:00"
     },
     {
       "id": "DB자산운용-76d815",
@@ -489,24 +588,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T16:56:00+09:00"
     },
     {
-      "id": "DB증권-3db6a1",
-      "title": "오늘의 인사 종합",
-      "description": "배병욱 ●DB증권 ◇임원선임 △WM·지원 총괄 최종천 ◇보임 △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장 한정호 △전략금융팀장...",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432923?sid=102",
-      "source": "www.edaily.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:51:00+09:00"
-    },
-    {
-      "id": "DB증권-5da991",
-      "title": "[인사] 교육부 외",
-      "description": "김종관 ◆DB증권·DB자산운용 ◇DB증권 <임원 선임> △WM·지원 총괄 최종천 <보임> △WM부문장 김태수 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 △목동금융센터장 윤태경 △부산금융센터장...",
-      "url": "https://n.news.naver.com/mnews/article/469/0000974571?sid=102",
-      "source": "www.hankookilbo.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:51:00+09:00"
-    },
-    {
       "id": "DB자산운용-3db6a1",
       "title": "오늘의 인사 종합",
       "description": "신혜정 ●DB자산운용 ◇임원선임 △경영지원부문장(CFO) 김찬구 ●연세대학교 의료원 ◇본부장 △송도세브란스병원 건립추진본부장 정재호 ◇부원장 △세브란스병원 간호부원장 신혜경 ◇국장 △세브란스병원 약무국장...",
@@ -523,15 +604,6 @@ const NEWS_DATA = {
       "source": "www.hankookilbo.com",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T16:51:00+09:00"
-    },
-    {
-      "id": "DB증권-03e3e1",
-      "title": "[프로필] 최종천 DB증권 WM·지원 총괄…각자대표 체제로",
-      "description": "DB증권이 각자대표 체제로의 전환을 추진하며 최종천 신임 WM·지원 총괄(부사장)을 선임했다. 최 부사장은 증권과 자산운용을 두루 거친 30년 넘은 정통 'DB맨'으로 꼽힌다. “각자대표, 분야 별 전문성...",
-      "url": "https://www.fntimes.com/html/view.php?ud=2026123013582215330f4390e77d_18",
-      "source": "www.fntimes.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:44:00+09:00"
     },
     {
       "id": "DB자산운용-03e3e1",
@@ -552,15 +624,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T16:42:00+09:00"
     },
     {
-      "id": "DB증권-98772d",
-      "title": "DB증권, 첫 각자대표 체제 추진…DB운용과 시너지 주목",
-      "description": "최종천 전 DB자산운용 CFO, DB증권 부사장으로 신규 선임 DB증권이 출범 이후 처음으로 각자대표 체제를 추진한다. DB증권 출신인 최종천 전 DB자산운용 CFO가 DB증권 WM·지원 부문 총괄로 복귀하면서다. 증권과...",
-      "url": "https://dealsite.co.kr/articles/175576",
-      "source": "dealsite.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:42:00+09:00"
-    },
-    {
       "id": "DB자산운용-98772d",
       "title": "DB증권, 첫 각자대표 체제 추진…DB운용과 시너지 주목",
       "description": "최종천 전 DB자산운용 CFO, DB증권 부사장으로 신규 선임 DB증권이 출범 이후 처음으로 각자대표 체제를 추진한다. DB증권 출신인 최종천 전 DB자산운용 CFO가 DB증권 WM·지원 부문 총괄로 복귀하면서다. 증권과...",
@@ -568,15 +631,6 @@ const NEWS_DATA = {
       "source": "dealsite.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T16:42:00+09:00"
-    },
-    {
-      "id": "DB증권-89edcd",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◇ DB증권 ▲ WM·지원 총괄 최종천 [보임] <부문장> ▲ WM부문장 김태수 <본부장> ▲ 2지역본부장 서경훈 ▲ IB2본부장 강명복 ▲ 고객자산운용센터장 정유진 <지점장/팀장> ▲ 목동금융센터장 윤태경 ▲ 부산금융센터장...",
-      "url": "https://www.mediapen.com/news/view/1148098",
-      "source": "www.mediapen.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:28:00+09:00"
     },
     {
       "id": "DB자산운용-89edcd",
@@ -594,15 +648,6 @@ const NEWS_DATA = {
       "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030878",
       "source": "www.cnbnews.com",
       "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-30T16:20:00+09:00"
-    },
-    {
-      "id": "DB증권-512dd7",
-      "title": "DB증권, 최종천 부사장 선임…곽봉석·최종천 각자대표 체제 추진",
-      "description": "매일일보 = 한민석 기자   |  DB증권이 사업 부문별 전문성과 책임경영을 강화하기 위해 각자대표 체제로의 전환을 추진한다. 30일 금융투자업계에 따르면 DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를...",
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2037009",
-      "source": "www.m-i.kr",
-      "subsidiary": "DB증권",
       "publishedAt": "2026-12-30T16:20:00+09:00"
     },
     {
@@ -624,29 +669,11 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T16:04:00+09:00"
     },
     {
-      "id": "DB증권-6dd68f",
+      "id": "DB자산운용-6dd68f",
       "title": "DB증권, 최종천 부사장 선임…각자대표 체제 추진",
-      "description": "곽봉석 본사영업·리스크관리, 최종천 WM·지원 총괄 DB증권이 곽봉석 대표이사 단독대표 체제에서 최종천 신임 부사장과의 각자대표 체제로 전환을 추진한다. 본사영업과 자산관리(WM) 부문의 경영 책임을 나눠...",
+      "description": "DB증권은 30일 최종천 전 DB자산운용 최고재무책임자(CFO)를 내년 1월 1일자로 WM·지원 총괄 부사장에 선임한다고 밝혔다. 각자대표 체제로 전환하면 곽 대표는 본사영업과 리스크관리를, 최 부사장은 WM과 경영지원을...",
       "url": "https://news.dealsitetv.com/articles/180727",
       "source": "news.dealsitetv.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:02:00+09:00"
-    },
-    {
-      "id": "DB증권-f37f13",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "한정호 ▲ 전략금융팀장 김동선 <전보> ◇ 부문장 ▲ 고객자산부문장 이병진 ◇ 지점장 ▲ 영업부장 공우진 ▲ DB알파클럽센터장 이의현 ▲ 강남금융센터장 신혜정 <임원선임> ◇ 부문장 ▲ 경영지원부문장(CFO) 김찬구",
-      "url": "https://news.dealsitetv.com/articles/180723",
-      "source": "news.dealsitetv.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T16:02:00+09:00"
-    },
-    {
-      "id": "DB자산운용-edef53",
-      "title": "급증하는 '1원 분배' ETF···운용사별로 1원 분배 기준 '들쑥날쑥'",
-      "description": "키움투자자산운용의 KIWOOM 200선물인버스2X와 DB자산운용의 마이티 국고채10년액티브도 1원씩 분배한다. 21개 가운데 12개는 내년 1월4일, 나머지 9개는 5일 분배금을 지급할 예정이다. 1년 새 1원 분배 ETF가 급증한...",
-      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426107",
-      "source": "www.sisajournal-e.com",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T16:02:00+09:00"
     },
@@ -660,22 +687,13 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T16:02:00+09:00"
     },
     {
-      "id": "DB자산운용-6dd68f",
-      "title": "DB증권, 최종천 부사장 선임…각자대표 체제 추진",
-      "description": "DB증권은 30일 최종천 전 DB자산운용 최고재무책임자(CFO)를 내년 1월 1일자로 WM·지원 총괄 부사장에 선임한다고 밝혔다. 각자대표 체제로 전환하면 곽 대표는 본사영업과 리스크관리를, 최 부사장은 WM과 경영지원을...",
-      "url": "https://news.dealsitetv.com/articles/180727",
-      "source": "news.dealsitetv.com",
+      "id": "DB자산운용-edef53",
+      "title": "급증하는 '1원 분배' ETF···운용사별로 1원 분배 기준 '들쑥날쑥'",
+      "description": "키움투자자산운용의 KIWOOM 200선물인버스2X와 DB자산운용의 마이티 국고채10년액티브도 1원씩 분배한다. 21개 가운데 12개는 내년 1월4일, 나머지 9개는 5일 분배금을 지급할 예정이다. 1년 새 1원 분배 ETF가 급증한...",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426107",
+      "source": "www.sisajournal-e.com",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T16:02:00+09:00"
-    },
-    {
-      "id": "DB증권-5891b9",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "[인사] DB증권·DB자산운용 ◇ 임원선임 <총괄> ▲ WM·지원 총괄 최종천 ◇ 보임 <부문장> ▲ WM부문장 김태수 <본부장> ▲ 2지역본부장 서경훈 ▲ IB2본부장 강명복 ▲ 고객자산운용센터장 정유진 <지점장/팀장...",
-      "url": "https://www.fntimes.com/html/view.php?ud=2026123011111240250f4390e77d_18",
-      "source": "www.fntimes.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:56:00+09:00"
     },
     {
       "id": "DB자산운용-5891b9",
@@ -705,15 +723,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T15:44:00+09:00"
     },
     {
-      "id": "DB증권-be0312",
-      "title": "증권사 각자대표 전성시대…DB증권, 창립 후 첫 투톱 체제로",
-      "description": "올 들어 신영증권과 NH투자증권, 하나증권, 신한투자증권에 이어 DB증권도 각자대표 체제 도입에 나섰다. 정부의 생산적 금융 확대 기조에 발맞춰 기업금융(IB) 역량을 키우는 동시에, 갈수록 치열해지는 자산관리(WM)...",
-      "url": "https://n.news.naver.com/mnews/article/015/0005371442?sid=101",
-      "source": "www.hankyung.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:33:00+09:00"
-    },
-    {
       "id": "DB자산운용-be0312",
       "title": "증권사 각자대표 전성시대…DB증권, 창립 후 첫 투톱 체제로",
       "description": "DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄 부사장으로 신규 선임했다고 30일 밝혔다. 내년 임원후보추천위원회와 정기주주총회, 이사회를 거쳐 최 부사장을 대표이사로 선임할 계획이다....",
@@ -732,15 +741,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T15:30:00+09:00"
     },
     {
-      "id": "DB증권-0828c5",
-      "title": "DB증권, 각자대표 체제 추진…최종천 신임 부사장 선임",
-      "description": "▲최종천 DB증권 부사장 [DB증권] DB증권이 곽봉석 대표이사와 최종천 신임 부사장의 각자대표 체제로 전환을 추진한다. DB증권은 30일 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄(부사장)로...",
-      "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83536",
-      "source": "www.newsfc.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:28:00+09:00"
-    },
-    {
       "id": "DB자산운용-0828c5",
       "title": "DB증권, 각자대표 체제 추진…최종천 신임 부사장 선임",
       "description": "DB증권은 30일 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄(부사장)로 신규 선임했다고 밝혔다. 이로써 기존에 본사영업과 리스크관리를 총괄해온 곽봉석 대표와 최 부사장(WM·지원 총괄)의...",
@@ -748,15 +748,6 @@ const NEWS_DATA = {
       "source": "www.newsfc.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T15:28:00+09:00"
-    },
-    {
-      "id": "DB증권-ab1580",
-      "title": "﻿DB증권, '곽봉석·최종천' 각자대표 체제로…전문성·속도전 승부수",
-      "description": "DB증권이 사업 부문별 전문성과 책임경영을 강화하기 위해 각자대표 체제 전환을 추진하기로 했다. DB증권은 30일 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄 부사장으로 신규 선임했다고...",
-      "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634348",
-      "source": "www.mdtoday.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:12:00+09:00"
     },
     {
       "id": "DB자산운용-ab1580",
@@ -768,15 +759,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T15:12:00+09:00"
     },
     {
-      "id": "DB증권-31b3b9",
-      "title": "DB증권, 최종천 부사장 선임… 각자대표 체제 추진",
-      "description": "DB증권이 최종천 전 DB자산운용 CFO를 WM(자산관리)·지원 총괄(부사장)로 신규 선임하며 곽봉석 대표와 '투톱' 체제로 전환한다. DB증권은 내년 1월1일자 인사를 발표하며 이같은 내용을 30일 밝혔다....",
-      "url": "https://n.news.naver.com/mnews/article/008/0005462004?sid=101",
-      "source": "www.mt.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:08:00+09:00"
-    },
-    {
       "id": "DB자산운용-31b3b9",
       "title": "DB증권, 최종천 부사장 선임… 각자대표 체제 추진",
       "description": "DB증권이 최종천 전 DB자산운용 CFO를 WM(자산관리)·지원 총괄(부사장)로 신규 선임하며 곽봉석 대표와 '투톱' 체제로 전환한다. DB증권은 내년 1월1일자 인사를 발표하며 이같은 내용을 30일 밝혔다....",
@@ -784,15 +766,6 @@ const NEWS_DATA = {
       "source": "www.mt.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T15:08:00+09:00"
-    },
-    {
-      "id": "DB증권-2f795b",
-      "title": "[인사] 기후에너지환경부 외",
-      "description": "임영희 ◆DB증권·DB자산운용 ◇DB증권 ◇임원 선임 <총괄(부사장)> △WM·지원 총괄 최종천 ◇보임 <부문장> △WM부문장 김태수 <본부장> △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 <지점장/팀장...",
-      "url": "https://www.viva100.com/article/20261230500792",
-      "source": "www.viva100.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:02:00+09:00"
     },
     {
       "id": "DB자산운용-2f795b",
@@ -813,15 +786,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T15:00:00+09:00"
     },
     {
-      "id": "DB증권-baa6d7",
-      "title": "DB증권, 최종천 부사장 선임 및 각자대표 체제 전환 추진",
-      "description": "DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄 부사장으로 선임했다고 30일 밝혔다. DB증권에 따르면 곽봉석 대표이사가 본사영업과 리스크관리를 담당하고 최 부사장이 WM과 지원 업무를...",
-      "url": "https://www.lawissue.co.kr/view.php?ud=2026123011501940989817d053b9_12",
-      "source": "www.lawissue.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T15:00:00+09:00"
-    },
-    {
       "id": "DB자산운용-baa6d7",
       "title": "DB증권, 최종천 부사장 선임 및 각자대표 체제 전환 추진",
       "description": "DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄 부사장으로 선임했다고 30일 밝혔다. DB증권에 따르면 곽봉석 대표이사가 본사영업과 리스크관리를 담당하고 최 부사장이 WM과 지원 업무를...",
@@ -829,15 +793,6 @@ const NEWS_DATA = {
       "source": "www.lawissue.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T15:00:00+09:00"
-    },
-    {
-      "id": "DB증권-79a65c",
-      "title": "DB증권 CFO 최종천 WM·지원 총괄 부사장 맡아, 각자대표 체제 전환",
-      "description": "DB증권이 분야별 전문성과 책임경영을 강화하기 위해 각자대표 체제로 전환한다. DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)가 자산관리(WM)·지원 총괄 부사장으로 신규 선임돼 긱지대표 체제를 구축한다고...",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455609",
-      "source": "www.businesspost.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:58:00+09:00"
     },
     {
       "id": "DB자산운용-79a65c",
@@ -858,12 +813,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:52:00+09:00"
     },
     {
-      "id": "DB증권-a20b83",
+      "id": "DB자산운용-a20b83",
       "title": "DB증권, 최종천 총괄 선임…각자대표 추진",
       "description": "DB증권은 최종천 전 DB자산운용 CFO를 WM·지원 총괄 부사장으로 선임했다고 30일 밝혔다. 사진=DB증권 한국금융경제신문=박상민 기자 | DB증권은 WM·지원 총괄 부사장에 최종천 전 DB자산운용 최고재무책임자(CFO)를...",
       "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670948",
       "source": "www.kfenews.co.kr",
-      "subsidiary": "DB증권",
+      "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T14:50:00+09:00"
     },
     {
@@ -876,15 +831,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:50:00+09:00"
     },
     {
-      "id": "DB자산운용-a20b83",
-      "title": "DB증권, 최종천 총괄 선임…각자대표 추진",
-      "description": "DB증권은 최종천 전 DB자산운용 CFO를 WM·지원 총괄 부사장으로 선임했다고 30일 밝혔다. 사진=DB증권 한국금융경제신문=박상민 기자 | DB증권은 WM·지원 총괄 부사장에 최종천 전 DB자산운용 최고재무책임자(CFO)를...",
-      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670948",
-      "source": "www.kfenews.co.kr",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-12-30T14:50:00+09:00"
-    },
-    {
       "id": "DB손해보험-e85372",
       "title": "금감원·22개 금융사, 구세군에 16억원 전달… 사회적 상생 눈길",
       "description": "보험업계에서는 코리안리재보험, KB손해보험, SGI서울보증보험, 한화생명, 삼성생명, 교보생명, 삼성화재, DB손해보험, 메리츠화재가 이름을 올렸다. 증권사는 미래에셋·NH투자·KB증권, 카드사는 KB국민·신한카드가...",
@@ -892,15 +838,6 @@ const NEWS_DATA = {
       "source": "www.srtimes.kr",
       "subsidiary": "DB손해보험",
       "publishedAt": "2026-12-30T14:48:00+09:00"
-    },
-    {
-      "id": "DB증권-a6ee3e",
-      "title": "DB증권, 최종천 WM·지원 총괄 선임…각자대표 체제 추진",
-      "description": "DB증권은 최종천 전 DB자산운용 CFO를 WM·지원 총괄(부사장)로 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표(본사영업·리스크관리 총괄)와 최 부사장(WM·지원 총괄)의...",
-      "url": "https://n.news.naver.com/mnews/article/421/0009372822?sid=102",
-      "source": "www.news1.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:46:00+09:00"
     },
     {
       "id": "DB자산운용-a6ee3e",
@@ -921,15 +858,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:42:00+09:00"
     },
     {
-      "id": "DB증권-8c7f86",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "▶DB증권 ▷WM·지원 총괄 최종천 <보임> ▷WM부문장 김태수 ▷2지역본부장 서경훈 ▷IB2본부장 강명복 ▷고객자산운용센터장 정유진 ▷목동금융센터장 윤태경 ▷부산금융센터장 한정호 ▷전략금융팀장 김동선 <전보...",
-      "url": "https://n.news.naver.com/mnews/article/016/0002743475?sid=101",
-      "source": "biz.heraldcorp.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:36:00+09:00"
-    },
-    {
       "id": "DB자산운용-8c7f86",
       "title": "[인사] DB증권·DB자산운용",
       "description": "한정호 ▷전략금융팀장 김동선 <전보> ▷고객자산부문장 이병진 ▷영업부장 공우진 ▷DB알파클럽센터장 이의현 ▷강남금융센터장 신혜정 ▶DB자산운용 <임원선임> ▷경영지원부문장(CFO) 김찬구",
@@ -937,15 +865,6 @@ const NEWS_DATA = {
       "source": "biz.heraldcorp.com",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T14:36:00+09:00"
-    },
-    {
-      "id": "DB증권-179c4e",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◆DB증권 ▷총괄 △WM·지원 최종천 <보임> ▷부문장 △WM부문 김태수 ▷본부장 △2지역본부장 서경훈 △IB2본부장 강명복 △고객자산운용센터장 정유진 ▷지점장/팀장 △목동금융센터장 윤태경 △부산금융센터장...",
-      "url": "https://n.news.naver.com/mnews/article/421/0009372764?sid=102",
-      "source": "www.news1.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:29:00+09:00"
     },
     {
       "id": "DB자산운용-179c4e",
@@ -957,21 +876,12 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:29:00+09:00"
     },
     {
-      "id": "DB증권-bf8704",
+      "id": "DB자산운용-bf8704",
       "title": "DB증권, 최종천 부사장 선임… 각자대표 체제로 전환",
-      "description": "곽봉석 대표와 최 부사장 각자대표 체제로 전문성·책임경영 강화 취지 DB증권이 곽봉석 대표이사, 최종천 신임 부사장 각자 대표 체제로 전환한다고 30일 밝혔다. 이날 DB증권은 최종천 전 DB자산운용...",
+      "description": "이날 DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄(부사장)로 신규 선임했다고 밝혔다. DB증권은 분야별 전문성과 책임 경영을 강화하기 위해 곽봉석 대표(본사 영업·리스크 관리 총괄)와 최...",
       "url": "https://n.news.naver.com/mnews/article/366/0001214898?sid=101",
       "source": "biz.chosun.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:28:00+09:00"
-    },
-    {
-      "id": "DB증권-db4ed5",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◇ DB증권 ▲ WM·지원 총괄 최종천 [보임] <부문장> ▲ WM부문장 김태수 <본부장> ▲ 2지역본부장 서경훈 ▲ IB2본부장 강명복 ▲ 고객자산운용센터장 정유진 <지점장/팀장> ▲ 목동금융센터장 윤태경 ▲ 부산금융센터장...",
-      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316196",
-      "source": "www.fetv.co.kr",
-      "subsidiary": "DB증권",
+      "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T14:28:00+09:00"
     },
     {
@@ -982,24 +892,6 @@ const NEWS_DATA = {
       "source": "www.fetv.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T14:28:00+09:00"
-    },
-    {
-      "id": "DB자산운용-bf8704",
-      "title": "DB증권, 최종천 부사장 선임… 각자대표 체제로 전환",
-      "description": "이날 DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄(부사장)로 신규 선임했다고 밝혔다. DB증권은 분야별 전문성과 책임 경영을 강화하기 위해 곽봉석 대표(본사 영업·리스크 관리 총괄)와 최...",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214898?sid=101",
-      "source": "biz.chosun.com",
-      "subsidiary": "DB자산운용",
-      "publishedAt": "2026-12-30T14:28:00+09:00"
-    },
-    {
-      "id": "DB증권-bf9ed6",
-      "title": "DB증권, 최종천 WM 지원 총괄 선임… 각자대표 체제 추진",
-      "description": "곽봉석 대표 영업·리스크관리 최 부사장 WM·지원 총괄 맡아 DB증권이 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄(부사장)로 신규 선임했다고 30일 밝혔다. 2024년 DB자산운용으로 자리를...",
-      "url": "https://n.news.naver.com/mnews/article/009/0005784690?sid=101",
-      "source": "www.mk.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:24:00+09:00"
     },
     {
       "id": "DB자산운용-bf9ed6",
@@ -1016,15 +908,6 @@ const NEWS_DATA = {
       "description": "윤태경 ▲부산금융센터장 한정호 ▲전략금융팀장 김동선 ◇ 전보 <부문장> ▲고객자산부문장 이병진 <지점장> ▲영업부장 공우진 ▲DB알파클럽센터장 이의현 ▲강남금융센터장 신혜정",
       "url": "https://n.news.naver.com/mnews/article/366/0001214893?sid=101",
       "source": "biz.chosun.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:20:00+09:00"
-    },
-    {
-      "id": "DB증권-92e92c",
-      "title": "'곽봉석·최종천 투톱' 띄운다…DB증권, 각자대표 체제 승부수",
-      "description": "|중앙이코노미뉴스 임이랑 기자|최종천 전 DB자산운용 CFO가 DB증권 WM·지원 총괄 부사장으로 신규 선임됐다. [사진=DB증권] DB증권이 경영의 두 축을 나눠 맡는 각자대표 체제로 전환을 추진한다. DB증권은 최종천 전...",
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=574284",
-      "source": "www.joongangenews.com",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-30T14:20:00+09:00"
     },
@@ -1047,15 +930,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:18:00+09:00"
     },
     {
-      "id": "DB증권-8a5e77",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◇ DB증권 ▲ WM·지원 총괄 최종천 [보임] <부문장> ▲ WM부문장 김태수 <본부장> ▲ 2지역본부장 서경훈 ▲ IB2본부장 강명복 ▲ 고객자산운용센터장 정유진 <지점장/팀장> ▲ 목동금융센터장 윤태경 ▲ 부산금융센터장...",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026123013392497940",
-      "source": "www.newsway.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:18:00+09:00"
-    },
-    {
       "id": "DB자산운용-8a5e77",
       "title": "[인사] DB증권·DB자산운용",
       "description": "전략금융팀장 김동선 [전보] <부문장> ▲ 고객자산부문장 이병진 <지점장> ▲ 영업부장 공우진 ▲ DB알파클럽센터장 이의현 ▲ 강남금융센터장 신혜정 ◇ DB자산운용 [임원선임] <부문장> ▲ 경영지원부문장(CFO) 김찬구",
@@ -1063,15 +937,6 @@ const NEWS_DATA = {
       "source": "www.newsway.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T14:18:00+09:00"
-    },
-    {
-      "id": "DB증권-f794c6",
-      "title": "DB증권, 곽봉석·최종천 투톱 체제 추진… 부문별 책임경영 강화",
-      "description": "최종천 WM·지원 총괄 부사장 ㅣ DB증권 DB증권이 각자대표 체제 도입을 추진하며 부문별 경영 전문성을 강화한다. 본사영업과 자산관리(WM) 부문의 책임경영 체계를 구축하는 한편, 디지털 채널을 통한 고객 접점...",
-      "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365328",
-      "source": "www.biztribune.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:12:00+09:00"
     },
     {
       "id": "DB자산운용-f794c6",
@@ -1083,15 +948,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:12:00+09:00"
     },
     {
-      "id": "DB증권-ce1775",
-      "title": "DB증권, 최종천 부사장 선임…각자대표 체제 추진",
-      "description": "DB증권이 자산관리(WM)와 지원 부문을 담당할 총괄 부사장을 신규 선임하고 각자대표 체제로 전환을 추진한다. 사업 영역별 전문성과 책임경영을 강화하기 위해서다. DB증권은 최종천 전 DB자산운용 최고재무책임자...",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053890?sid=101",
-      "source": "news.bizwatch.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:08:00+09:00"
-    },
-    {
       "id": "DB자산운용-ce1775",
       "title": "DB증권, 최종천 부사장 선임…각자대표 체제 추진",
       "description": "DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄 부사장으로 선임했다고 30일 밝혔다. 1969년생인 최 부사장은 고려대 법학과를 졸업하고 1994년 DB증권에 입사했다. WM지원본부장과 영남지역본부장...",
@@ -1101,15 +957,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T14:08:00+09:00"
     },
     {
-      "id": "DB증권-7adc58",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "한정호 ▲전략금융팀장 김동선 ◇ 부문장 전보 ▲고객자산부문장 이병진 ◇ 지점장 전보 ▲영업부장 공우진 ▲DB알파클럽센터장 이의현 ▲강남금융센터장 신혜정 ◇ 임원 선임 ▲경영지원부문장(CFO) 김찬구",
-      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52447",
-      "source": "www.1conomynews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:06:00+09:00"
-    },
-    {
       "id": "DB자산운용-7adc58",
       "title": "[인사] DB증권·DB자산운용",
       "description": "고객자산운용센터장 정유진 ◇ 지점장·팀장 보임 ▲목동금융센터장 윤태경 ▲부산금융센터장 한정호 ▲전략금융팀장 김동선 ◇ 부문장 전보 ▲고객자산부문장 이병진 ◇ 지점장 전보 ▲영업부장 공우진 ▲DB알파클...",
@@ -1117,15 +964,6 @@ const NEWS_DATA = {
       "source": "www.1conomynews.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T14:06:00+09:00"
-    },
-    {
-      "id": "DB증권-b83389",
-      "title": "[인사] DB증권",
-      "description": "한정호 △ 전략금융팀장 김동선 <전보> ◇부문장 △ 고객자산부문장 이병진 △ 영업부장 공우진 △ DB알파클럽센터장 이의현 △ 강남금융센터장 신혜정 [DB자산운용] <임원선임> ◇부문장 △ 경영지원부문장(CFO) 김찬구",
-      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92539",
-      "source": "www.industrynews.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T14:04:00+09:00"
     },
     {
       "id": "DB자산운용-b83389",
@@ -1155,15 +993,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T13:58:00+09:00"
     },
     {
-      "id": "DB증권-96114e",
-      "title": "[인사]DB증권·DB자산운용",
-      "description": "◆DB증권 ▷총괄 △최종천 WM·지원 총괄 <보임> ▷부문장 △김태수 WM부문장 ▷본부장 △서경훈 2지역본부장 △강명복 IB2본부장 △정유진 고객자산운용센터장 ▷지점장/팀장 △윤태경 목동금융센터장 △한정호...",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461943?sid=102",
-      "source": "www.mt.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:52:00+09:00"
-    },
-    {
       "id": "DB자산운용-96114e",
       "title": "[인사]DB증권·DB자산운용",
       "description": "전략금융팀장 <전보> ▷부문장 △이병진 고객자산부문장 ▷지점장 △공우진 영업부장 △이의현 DB알파클럽센터장 △신혜정 강남금융센터장 ◆DB자산운용 <임원선임> ▷부문장 △김찬구 경영지원부문장(CFO)",
@@ -1182,15 +1011,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T13:48:00+09:00"
     },
     {
-      "id": "DB증권-11b21f",
-      "title": "DB증권, 최종천 WM·지원 총괄 부사장 선임⋯각자대표 체제 추진",
-      "description": "이투데이=임하은 기자 | DB증권이 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄(부사장)로 신규 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표와 최종천...",
-      "url": "https://www.etoday.co.kr/news/view/2666907",
-      "source": "www.etoday.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:42:00+09:00"
-    },
-    {
       "id": "DB자산운용-11b21f",
       "title": "DB증권, 최종천 WM·지원 총괄 부사장 선임⋯각자대표 체제 추진",
       "description": "이투데이=임하은 기자 | DB증권이 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄(부사장)로 신규 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표와 최종천...",
@@ -1198,15 +1018,6 @@ const NEWS_DATA = {
       "source": "www.etoday.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T13:42:00+09:00"
-    },
-    {
-      "id": "DB증권-86a107",
-      "title": "DB증권, 곽봉석·최종천 투톱 체제 추진···WM 책임경영 강화",
-      "description": "DB증권이 곽봉석 대표와 최종천 부사장의 각자대표 체제로 전환을 추진한다. 올해 기업금융 부문과 자산관리(WM) 부문의 실적이 엇갈린 가운데 본사영업과 WM의 경영 책임을 나누기로 했다. 30일 DB증권은 최종천...",
-      "url": "https://www.newsway.co.kr/news/view?ud=2026123011362444676",
-      "source": "www.newsway.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:36:00+09:00"
     },
     {
       "id": "DB자산운용-86a107",
@@ -1227,15 +1038,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T13:34:00+09:00"
     },
     {
-      "id": "DB증권-ebdbf9",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "◇ DB증권 ▲ WM·지원 총괄 최종천 [보임] <부문장> ▲ WM부문장 김태수 <본부장> ▲ 2지역본부장 서경훈 ▲ IB2본부장 강명복 ▲ 고객자산운용센터장 정유진 <지점장/팀장> ▲ 목동금융센터장 윤태경 ▲ 부산금융센터장...",
-      "url": "https://www.globalepic.co.kr/view.php?ud=2026123013261228197cc35ccc5c_29",
-      "source": "www.globalepic.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:28:00+09:00"
-    },
-    {
       "id": "DB자산운용-ebdbf9",
       "title": "[인사] DB증권·DB자산운용",
       "description": "고객자산부문장 이병진 <지점장> ▲ 영업부장 공우진 ▲ DB알파클럽센터장 이의현 ▲ 강남금융센터장 신혜정 ◇ DB자산운용 [임원선임] <부문장> ▲ 경영지원부문장(CFO) 김찬구 [글로벌에픽 성기환 CP / ]",
@@ -1243,33 +1045,6 @@ const NEWS_DATA = {
       "source": "www.globalepic.co.kr",
       "subsidiary": "DB자산운용",
       "publishedAt": "2026-12-30T13:28:00+09:00"
-    },
-    {
-      "id": "DB증권-d0d5fd",
-      "title": "DB증권, 각자대표 체제 추진…최종천 신임 부사장 선임",
-      "description": "최종천 신임 부사장[사진: DB증권 제공] DB증권이 곽봉석 현 대표이사와 최종천 신임 부사장의 각자대표 체제로 전환을 추진한다. DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 자산관리(WM)·지원 총괄...",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451920",
-      "source": "news.einfomax.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:26:00+09:00"
-    },
-    {
-      "id": "DB증권-4470ef",
-      "title": "[인사] DB증권·DB자산운용",
-      "description": "김동선 <전보> ◇부문장 ▲고객자산부문장 이병진 ◇지점장 ▲영업부장 공우진 ▲DB알파클럽센터장 이의현 ▲강남금융센터장 신혜정 [DB자산운용] <임원선임> ◇부문장 ▲경영지원부문장(CFO) 김찬구 (서울=연합인포맥스)",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451921",
-      "source": "news.einfomax.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:26:00+09:00"
-    },
-    {
-      "id": "DB증권-efc2ab",
-      "title": "DB증권, 공채 첫 CEO 나온다",
-      "description": "DB증권이 대졸 신입 공채(공개채용) 출신을 새 사령탑으로 맞는다. 30일 DB증권에 따르면 이날 실시된 새해 1월1일자 인사에서 최종천 전 DB자산운용 CFO가 WM·지원 총괄 부사장에 선임됐다. 최 총괄은 앞으로...",
-      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114984",
-      "source": "www.smarttoday.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:26:00+09:00"
     },
     {
       "id": "DB자산운용-d0d5fd",
@@ -1299,15 +1074,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-30T13:26:00+09:00"
     },
     {
-      "id": "DB증권-6c67ca",
-      "title": "DB증권, 최종천 WM·지원 총괄 선임…각자대표 체제 추진",
-      "description": "DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄(부사장)로 신규 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표(본사영업·리스크관리 총괄)와 최...",
-      "url": "https://n.news.naver.com/mnews/article/015/0005371386?sid=101",
-      "source": "www.hankyung.com",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:16:00+09:00"
-    },
-    {
       "id": "DB자산운용-6c67ca",
       "title": "DB증권, 최종천 WM·지원 총괄 선임…각자대표 체제 추진",
       "description": "DB증권은 최종천 전 DB자산운용 최고재무책임자(CFO)를 WM·지원 총괄(부사장)로 신규 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표(본사영업·리스크관리 총괄)와 최...",
@@ -1333,15 +1099,6 @@ const NEWS_DATA = {
       "source": "www.hankyung.com",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-30T13:13:00+09:00"
-    },
-    {
-      "id": "DB증권-d63ce3",
-      "title": "[대표 인사] DB증권, 곽봉석 단독체제서 각자대표 전환 추진…최종천 부...",
-      "description": "IB 출신 곽봉석 대표, 본사영업·리스크관리 총괄 최종천 전 DB자산운용 CFO, WM·지원 부문 맡아 WM 부문, 3분기 누적 영업익 307억원으로 흑자 전환 최종천 DB증권 신임 WM·지원 총괄 부사장. [사진=DB증권]...",
-      "url": "https://www.news2day.co.kr/article/20261230500114",
-      "source": "www.news2day.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-30T13:10:00+09:00"
     },
     {
       "id": "DB자산운용-d63ce3",
@@ -1756,15 +1513,6 @@ const NEWS_DATA = {
       "source": "www.seoultimes.news",
       "subsidiary": "DB하이텍",
       "publishedAt": "2026-12-30T08:57:00+09:00"
-    },
-    {
-      "id": "DB저축은행-321cde",
-      "title": "[핀포인트] [DB하이텍] 1600억 AIDC 투자…계열사 지원용 전락",
-      "description": "DB저축은행 1473억 현금화·DB월드 신규 수주 기대 DB하이텍이 1600억원을 투입하는 인공지능(AI) 데이터센터 사업이 계열사 지원용이라는 지적이 나온다. 신사업의 수익성이 검증되기도 전에 그룹 계열사들이 재무...",
-      "url": "https://news.dealsitetv.com/articles/180492",
-      "source": "news.dealsitetv.com",
-      "subsidiary": "DB저축은행",
-      "publishedAt": "2026-12-30T08:02:00+09:00"
     },
     {
       "id": "DB하이텍-321cde",
