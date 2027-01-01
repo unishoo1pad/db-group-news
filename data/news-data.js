@@ -1,7 +1,70 @@
-// 자동 생성 파일 — 2027-01-01
+// 자동 생성 파일 — 2027-01-02
 const NEWS_DATA = {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "articles": [
+    {
+      "id": "DB손해보험-82305b",
+      "title": "선택이 아닌 필수…보험업계 AX 바람",
+      "description": "현대해상은 지난달 디지털전략본부를 AX본부로 바꿨고, 같은 달 DB손해보험도 디지털혁신본부를 AX혁신본부로 변경했다. 이 같은 보험사들의 AX 강화 행보는 업무 생산성을 끌어올려 수익성을 지키려는 전략으로...",
+      "url": "https://news.dealsitetv.com/articles/180571",
+      "source": "news.dealsitetv.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-02T07:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-181434",
+      "title": "해약환급금준비금 67.6조원→28.8조원 급감…배당 재개 보험주, ‘진짜...",
+      "description": "대신증권은 커버리지 5사(삼성화재·삼성생명·DB손해보험·현대해상·메리츠화재)의 올해 3분기 말 합산 해준금 23조3160억원 가운데 12조7100억원이 줄어들 것으로 추정했다. 올해 결산부터 자발적으로 감소분의 20%씩...",
+      "url": "https://www.etoday.co.kr/news/view/2667418",
+      "source": "www.etoday.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-02T07:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-85ff6d",
+      "title": "변호사 선임도 보험사가… 운전자보험 지원 확대",
+      "description": "DB손해보험은 같은 해 8월부터 제공하고 있다. 도입 후 10월까지 사고 접수 후 법무법인 회신을 받는 데 평균 2영업일이 걸렸다. 흥국화재도 지난해 12월 'SMILE 운전자 종합보험'에 제휴 변호사를 선택할 수 있는 담보를...",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004595",
+      "source": "it.chosun.com",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-02T07:00:00+09:00"
+    },
+    {
+      "id": "DB증권-f7fe79",
+      "title": "리서치센터장 24인이 꼽은 '올해 빗나갈 전망'…AI·반도체 엇갈린 시선",
+      "description": "이병건 DB증권 리서치센터장은 \"자금 조달이 AI 밸류체인 성장의 병목구간이 된 만큼 반도체, 네트워크 등 동일 분야 내에서도 차별화가 진행될 것\"이라며 \"올해는 AI 산업의 성장 자체보다 AI 투자로 누가 실질적인 이익을...",
+      "url": "https://n.news.naver.com/mnews/article/421/0009377148?sid=101",
+      "source": "www.news1.kr",
+      "subsidiary": "DB증권",
+      "publishedAt": "2027-01-02T06:00:00+09:00"
+    },
+    {
+      "id": "DB자산운용-bbf40d",
+      "title": "금리 전망 10년간 6번 적중…그러나 투자수익은 달랐다",
+      "description": "45%) 수준에서 평가한 가상 사례이며, 거래비용과 세금은 반영하지 않았습니다. 윤세정 ● 1980년 출생 ● 美 Boston University 경영학과 졸업 ● 前 메리츠증권, 한화생명 근무 ● 現 DB자산운용 채권운용본부 채권운용3팀장",
+      "url": "https://n.news.naver.com/mnews/article/262/0000019970?sid=101",
+      "source": "shindonga.donga.com",
+      "subsidiary": "DB자산운용",
+      "publishedAt": "2027-01-01T17:02:00+09:00"
+    },
+    {
+      "id": "DB손해보험-70b1d0",
+      "title": "[보험·카드 라운지] 생활비 할인부터 펫보험 온라인 가입까지…소비자...",
+      "description": "DB손해보험은 이마트 반려동물 전문 브랜드와 협업한 펫보험의 온라인 가입 서비스를 시작했다. KB국민카드는 생활비 혜택과 프리미엄 서비스를 결합한 'KB PRIME 체크카드'를 출시했다. 이 카드는 주유·대형마트, 학원...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101296",
+      "source": "www.shinailbo.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-01T15:00:00+09:00"
+    },
+    {
+      "id": "DB손해보험-8852a1",
+      "title": "해외서 성장동력 찾는 보험사들…새해 과제는 '인수 이후'",
+      "description": "지난해 5월 미국 특화보험사 포테그라 인수를 마무리한 DB손해보험 역시 포테그라가 보유한 보험인수 역량과 판매 네트워크를 바탕으로 미국 및 유럽 시장에서 사업 확대를 추진하고 있다. 포테그라는 보증보험...",
+      "url": "https://n.news.naver.com/mnews/article/277/0005863303?sid=101",
+      "source": "view.asiae.co.kr",
+      "subsidiary": "DB손해보험",
+      "publishedAt": "2027-01-01T10:30:00+09:00"
+    },
     {
       "id": "DB저축은행-2e7612",
       "title": "[통장잔GO] 30만원·연 7%, 2억원·연 3.3%…새해 여윳돈 어디 파킹통장...",
@@ -66,15 +129,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-31T18:58:00+09:00"
     },
     {
-      "id": "DB증권-377a77",
-      "title": "IB 흔들리고 WM도 주춤…DB증권, 투톱 승부수",
-      "description": "아시아투데이 김소라 기자 = DB증권이 창립 이래 처음으로 각자대표 체제 전환을 추진한다. 그동안 실적을 견인해 온 기업금융(IB) 부문이 적자로 돌아선 데다 자산관리(WM) 부문마저 증시 조정 여파로 수익성이 크게...",
-      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012372",
-      "source": "www.asiatoday.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-31T18:00:00+09:00"
-    },
-    {
       "id": "DB자산운용-377a77",
       "title": "IB 흔들리고 WM도 주춤…DB증권, 투톱 승부수",
       "description": "두 사업부문의 합산 영업이익이 불과 두 분기 만에 95% 급감한 만큼 경영 권한을 나눠 맡게 될 두 사람의 수익성 회복 성과에 관심이 쏠린다.31일 금융투자업계에 따르면 DB증권은 전날 최종천 전 DB자산운용...",
@@ -91,15 +145,6 @@ const NEWS_DATA = {
       "source": "www.ilyoseoul.co.kr",
       "subsidiary": "DB증권",
       "publishedAt": "2026-12-31T17:32:00+09:00"
-    },
-    {
-      "id": "DB증권-495a9b",
-      "title": "DB증권, 곽봉석·최종천 각자대표 체제로…WM 경쟁력 강화 시험대",
-      "description": "DB증권이 곽봉석 단독대표 체제에서 곽봉석·최종천 각자대표 체제로 바뀐다. 사업 부문별 전문성과 책임경영을 강화하려는 DB그룹의 결정으로, 최 내정자가 맡을 자산관리(WM) 부문의 경쟁력을 얼마나...",
-      "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197292",
-      "source": "www.wikileaks-kr.org",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-31T17:02:00+09:00"
     },
     {
       "id": "DB자산운용-495a9b",
@@ -219,15 +264,6 @@ const NEWS_DATA = {
       "publishedAt": "2026-12-31T11:24:00+09:00"
     },
     {
-      "id": "DB손해보험-d229b5",
-      "title": "[인사] DB손해보험·DB생명",
-      "description": "◇ 부사장 승진 ▲ 신사업부문 심재철 ◇ 부문장·실장 승진 ▲ 전략사업부문 현열석 ▲ 개인사업부문 송민호 ◇ 상무 승진 ▲ 법인2사업본부 이민우 ▲ 충청호남사업본부 박정호 ▲ 부산사업본부 김승철...",
-      "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75254",
-      "source": "www.babytimes.co.kr",
-      "subsidiary": "DB손해보험",
-      "publishedAt": "2026-12-31T11:00:00+09:00"
-    },
-    {
       "id": "DB생명-d229b5",
       "title": "[인사] DB손해보험·DB생명",
       "description": "◇ 부사장 승진 ▲ 신사업부문 심재철 ◇ 부문장·실장 승진 ▲ 전략사업부문 현열석 ▲ 개인사업부문 송민호 ◇ 상무 승진 ▲ 법인2사업본부 이민우 ▲ 충청호남사업본부 박정호 ▲ 부산사업본부 김승철...",
@@ -235,15 +271,6 @@ const NEWS_DATA = {
       "source": "www.babytimes.co.kr",
       "subsidiary": "DB생명",
       "publishedAt": "2026-12-31T11:00:00+09:00"
-    },
-    {
-      "id": "DB증권-97964b",
-      "title": "[증권가H] 거래소, 내달 4일 개장식…주식 정규장 10시 시작 등",
-      "description": "◆ DB증권은 최종천 전 DB자산운용 CFO를 WM·지원 총괄(부사장)로 선임했다고 30일 밝혔다. DB증권은 분야별 전문성과 책임경영을 강화하기 위해 곽봉석 대표(본사영업·리스크관리 총괄)와 최 부사장(WM·지원 총괄)의...",
-      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900161",
-      "source": "www.hansbiz.co.kr",
-      "subsidiary": "DB증권",
-      "publishedAt": "2026-12-31T10:28:00+09:00"
     },
     {
       "id": "DB자산운용-97964b",
